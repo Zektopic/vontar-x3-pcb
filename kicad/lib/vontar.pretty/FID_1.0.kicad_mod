@@ -1,0 +1,6 @@
+(footprint "FID_1.0" (version 20241229) (generator "pcbnew") (generator_version "9.0") (layer "F.Cu")
+(descr "")
+(attr smd)
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness 0.08))))(property "Value" "FID_1.0" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 0.6 0.6) (thickness 0.08))))
+(pad "1" smd circle (at 0 0) (size 1 1) (layers "F.Cu" "F.Mask") (solder_mask_margin 0.5) (clearance 0.56))
+(embedded_fonts no))

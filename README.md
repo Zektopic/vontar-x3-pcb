@@ -1,160 +1,211 @@
-# Vontar X3 (`HK1_S905X3_4BIT_V11`) 1:1 Hardware Reverse-Engineering Package
+# Vontar X3 board, six-layer design on the photographed layout
 
-Complete 1:1 scale mechanical and ECAD reverse-engineering package for the **Vontar X3 Android TV Box** mainboard (silkscreen revision **`HK1_S905X3_4BIT_V11`**, date **`2019-11-05`**, configuration **4 GB DDR3L + 128 GB eMMC + HS2735F Wi-Fi/BT + Gigabit Ethernet**).
+A complete KiCad 10 design, a FreeCAD model and JLCPCB factory files for a board the size and shape of the main board in the Vontar X3 / HK1 Box
+TV box: Amlogic S905X3, 4 GB DDR3L, eMMC, gigabit Ethernet, Wi-Fi, HDMI, USB 3.0.
 
-> **Reference Source**: Photogrammetrically reconstructed from top, bottom, and macro PCB photographs published in [`ophub/amlogic-s9xxx-armbian#1006`](https://github.com/ophub/amlogic-s9xxx-armbian/issues/1006).
+![Render of the board, rear connectors](docs/images/render-connectors.png)
 
----
+*Pictures of the board in this repository are renders of the 3D model, not photos.*
 
-## Repository Structure
+> **This is our own circuit and our own wiring, not the maker's.** The outline, connectors and part positions come from the photos in
+> [ophub/amlogic-s9xxx-armbian issue 1006](https://github.com/ophub/amlogic-s9xxx-armbian/issues/1006). Photos show no inner layers and almost no values, so every
+> connection, value and inner layer here was designed from datasheets and published schematics of related boards. Do not use it to repair a real box.
+>
+> **Nobody has built or simulated it.** It passes KiCad's checks against JLCPCB's limits, which does not prove that it starts up. See [Before you order](#before-you-order).
 
-```text
-vontar-x3-pcb/
-├── freecad/
-│   ├── vontar-x3-pcb.FCStd           # Full 1:1 FreeCAD 1.0 assembly (441 objects, named tree)
-│   └── vontar-x3-pcb.step            # ISO-10303 AP214 colored STEP assembly (114 products)
-├── kicad/
-│   ├── vontar-x3-pcb.kicad_pro       # KiCad 9.0 project configuration (4-layer FR-4 stackup)
-│   ├── vontar-x3-pcb.kicad_sch       # Complete A1 multi-block schematic (59 annotated symbols)
-│   ├── vontar-x3-pcb.kicad_pcb       # 1:1 4-layer PCB (263 footprints, 124 trace segments, zones)
-│   ├── vontar-x3-pcb-schematic.pdf   # Printable schematic PDF export
-│   ├── sym-lib-table
-│   └── fp-lib-table
-├── gerbers/
-│   ├── vontar-x3-pcb-F_Cu.gtl        # Top copper
-│   ├── vontar-x3-pcb-In1_Cu.g1       # Inner Layer 1 (GND plane)
-│   ├── vontar-x3-pcb-In2_Cu.g2       # Inner Layer 2 (VDDAO_3V3 plane)
-│   ├── vontar-x3-pcb-B_Cu.gbl        # Bottom copper
-│   ├── vontar-x3-pcb-F_Mask.gts      # Top solder mask
-│   ├── vontar-x3-pcb-B_Mask.gbs      # Bottom solder mask
-│   ├── vontar-x3-pcb-F_Paste.gtp     # Top solder paste
-│   ├── vontar-x3-pcb-B_Paste.gbp     # Bottom solder paste
-│   ├── vontar-x3-pcb-F_Silkscreen.gto# Top silkscreen
-│   ├── vontar-x3-pcb-B_Silkscreen.gbo# Bottom silkscreen
-│   ├── vontar-x3-pcb-Edge_Cuts.gm1   # Board outline & RJ45 cutout
-│   ├── vontar-x3-pcb.drl             # Excellon drill file
-│   ├── vontar-x3-pcb-drl_map.gbr     # Gerber X2 drill map
-│   ├── vontar-x3-pcb-job.gbrjob      # Gerber job metadata
-│   └── vontar-x3-pcb-gerbers.zip     # Production-ready ZIP archive
-└── README.md
-```
+Looking for only what the photos show, with nothing invented? That is commit
+[`dcafcbc`](https://github.com/Zektopic/vontar-x3-pcb/tree/dcafcbccb677d4896d95458817ca7a15d5845d24).
 
----
+## State of the design
 
-## 1:1 Scale Calibration & Dimensions
+| Check | Result |
+| :-- | :-- |
+| Schematic (ERC) | 0 errors, 0 warnings |
+| Board (DRC, JLCPCB limits) | 0 errors, 0 open links, 307 warnings: 301 about crowded silkscreen, 6 short track or via ends in the memory wiring |
+| Schematic against board | no differences |
+| Connections | 312, all routed: 208 follow a named source, 72 partly, 32 are our own choice |
+| Lines with a length limit | 159, all inside their window |
+| Memory pins against the standard ball map | 624 of 624 agree |
 
-> **Important Geometry Note**: Unlike generic square S905X3 TV box boards, the Vontar X3 (`HK1_S905X3_4BIT_V11`) uses an **oblong rounded-corner PCB** matching the oval-rectangular enclosure, featuring a **rear U-shaped cutout** for the drop-in mid-mount RJ45 jack and an **angled 40° USB 2.0 OTG Type-A connector** along the rear-right corner arc.
+Goals that were missed, and what fixing them would take, are in [docs/high-speed.md](docs/high-speed.md).
 
-### Calibration Methodology
-Dimensions were calibrated using a first-order bilinear perspective scale field $s(x, y)$ fitted independently on both top and bottom photographs against **33 known JEDEC / IEC package and pitch standards**:
+## Before you order
 
-| Reference Anchor | Standard Dimension | Role |
-| :--- | :--- | :--- |
-| HDMI Type-A shell & 19-pin pitch | `15.00 mm` outer / `14.50 mm` shield / `0.50 mm` pitch | Rear I/O edge calibration |
-| USB 3.0 Type-A shield tabs | `13.14 mm` tab span | Right edge calibration |
-| 8× Micron `D9PQL` TFBGA-78 RAM (`U2..U9`) | `10.50 mm × 9.00 mm` body | Left / full-length cross-check |
-| Micron `JZ159` eMMC BGA-153 (`U10`) | `11.50 mm × 13.00 mm` body | Center-front calibration |
-| Amlogic `S905X3` BGA-169 (`U1`) | `14.00 mm × 14.00 mm` body | Center calibration |
-| `TFS5009` SOP-24 Magnetics (`T1`) | `1.27 mm` pin pitch (`13.97 mm` span) | Upper-center calibration |
-| `RTL8211F` QFN-40 (`U11`) | `5.00 mm × 5.00 mm` body | Mid-right calibration |
-| `HS2735F` Wi-Fi/BT Module (`U12`) | `12.00 mm × 12.00 mm` body (`1.00 mm` pitch) | Front-right calibration |
-| `FD6551` SOP-16 (`U13`, Bottom) | `1.27 mm` pin pitch (`8.89 mm` span) | Bottom front calibration |
-| 12-pin LED Display Header (`DS1`) | `2.54 mm` pitch (`27.94 mm` span) | Bottom-wide X calibration |
-| 4-pin UART Header (`J8`, `V R T G`) | `2.54 mm` pitch (`7.62 mm` span) | Bottom-left X calibration |
+This is not ready to order as a finished product. As a trial of a few boards it is reasonable, once these points are settled:
 
-Residual fit error across the 33 anchors was **≤ 0.40 mm** locally (typical overall feature tolerance **±0.20 mm**).
+1. **Memory strobes.** Each strobe pair serves two four-bit chips, as the photographed chips force. Whether the S905X3 reads that reliably is not documented anywhere we could find. This is the largest risk.
+2. **Memory address timing.** The lines reach single chips up to 41 ps early or late. It should work at 1600 MT/s on paper. Start slower.
+3. **Pin orders to check against the parts you buy:** RJ45 `J1`, AV jack `J2`, DC jack `J9`, optical socket `J7`, LED display `DS1`, transformer `T1` and the 44-pin Wi-Fi module `U12`. Their footprints were measured from photos.
+4. **JLCPCB's review.** 155 spots leave 0.17 to 0.20 mm between a via hole and a track on the outer layers, mostly under the processor and memory. JLCPCB lists 0.2 mm. The board also uses 0.15 mm vias, some of them in pads, so choose filled and capped vias. Ask them before you pay.
+5. **Isolation.** The network lines run through the bare pads `J12` between transformer and jack. No surge or safety test was done.
+6. **A second pair of eyes** on the supplies and memory, ideally with a signal simulation.
 
-### Key Board Dimensions (Top-View `F.Cu` Local Frame)
-Origin `(0, 0)` is the top-left corner of the bounding rectangle (`Y = 0` = Rear I/O edge, `Y = 72.50` = Front Display edge; `X = 0` = DDR3L RAM edge, `X = 110.00` = USB3/MicroSD/UART edge).
+Software is not part of this. The board needs a boot loader with memory settings for this layout and a device tree for the changed display driver.
 
-| Feature | Dimension / Coordinate | Basis |
-| :--- | :--- | :--- |
-| **PCB Length (`X`)** | `110.00 mm` | Calibrated (multi-anchor bilinear fit) |
-| **PCB Width (`Y`)** | `72.50 mm` | Calibrated (multi-anchor bilinear fit) |
-| **PCB Thickness (`Z`)** | `1.60 mm` (4-layer FR-4, green solder mask) | Standard consumer TV box stackup (estimated) |
-| **Corner Radius (×4)** | `R = 16.50 mm` | Measured along all 4 outer arcs |
-| **RJ45 Rear Cutout** | `X = 71.30..87.30 mm` (`16.00 mm` wide) × `Y = 0.00..10.40 mm` deep, `R = 0.80 mm` inner fillets | Calibrated from `B.Cu` cutout photo |
-| **Overall 3D Bounding Box** | `111.65 mm (X) × 78.00 mm (Y) × 13.93 mm (Z)` | Includes I/O connector overhangs & heatsink |
-| **Mounting Hole `MH1`** | `(91.50, 13.10) mm`, `Ø2.20 mm` drill / `Ø4.00 mm` pad | Calibrated |
-| **Mounting Hole `MH2`** | `(95.50, 59.30) mm`, `Ø2.20 mm` drill / `Ø4.00 mm` pad | Calibrated |
-| **Mounting Hole `MH3`** | `(26.20, 12.10) mm`, `Ø2.20 mm` drill / `Ø3.80 mm` pad | Calibrated |
-| **Angled `USB2` (`J6`)** | Center `(101.80, 10.80) mm`, rotated `40°` outward normal | Measured from corner tangent & THT ovals |
+## What is in here
 
----
+| Folder | Content |
+| :-- | :-- |
+| `kicad/` | KiCad 10 project: overview and ten sheets, six-layer board, rules file, symbol and footprint library |
+| `gerbers/` | Gerber and drill files for six layers, all in `vontar-x3-pcb-gerbers.zip` |
+| `freecad/` | `vontar-x3-pcb.FCStd` (FreeCAD 1.1) and `vontar-x3-pcb.step`, every part a named body. The STEP file leaves out the copper under the solder mask to stay small |
+| `docs/schematic.pdf` | The schematic as a PDF |
+| `docs/high-speed.md` | Stack-up, impedance, goals and results for every fast group, voltage loss in the supplies |
+| `docs/connections.csv` | All 312 connections: source of each, and whether it is ours |
+| `docs/changes.csv` | Every part moved, added, changed or left out against the photos, and why |
+| `docs/bom.csv` | Parts list with values and part numbers |
+| `docs/parts.csv` | All 588 positions with side, place, value and the reason for the value |
+| `docs/pick-and-place.csv` | Position file for the 473 fitted parts |
 
-## Named FreeCAD 3D Model Tree & Production Markings
+| Top | Bottom |
+| :-: | :-: |
+| ![Render, top](docs/images/render-top.png) | ![Render, bottom](docs/images/render-bottom.png) |
 
-Every major mechanical and electronic sub-assembly is explicitly named in `freecad/vontar-x3-pcb.FCStd` and preserved as an ISO-10303 AP214 `PRODUCT` in `freecad/vontar-x3-pcb.step`:
+![Render, memory and processor side](docs/images/render-memory.png)
 
-| FreeCAD Node | Ref | Side | Part / Visible Markings | Package / Profile (mm) |
-| :--- | :---: | :---: | :--- | :--- |
-| `PCB_Substrate` | — | — | Green 4-layer FR-4 w/ drilled holes & RJ45 cutout | `110.00 × 72.50 × 1.60` |
-| `PCB_Silkscreen` | — | F / B | `HK1_S905X3_4BIT_V11`, `2019-11-05`, `NCSD` + `1952`, port labels, `50C2 4+128+2735F C01` sticker, 8 gold spark-gap pads | Raised `0.035 mm` 3D text |
-| `Mounting_Holes` | `MH1..MH3`, `FID1..FID3` | — | Plated rings (`Ø2.20 mm` drill) & gold fiducials | Through-hole / SMD |
-| `SoC_S905X3` | `U1` | F | Amlogic `S905X3` + stylized chevron emblem | BGA-169 (`14.0 × 14.0 × 1.1`) |
-| `SoC_Heatsink` | `HS1` | F | 7-fin extruded silver aluminum heatsink | `14.0 × 14.0 × 5.0` |
-| `RAM` (`RAM_T1..T4_D9PQL`, `RAM_B1..B4_D9PQL`) | `U2..U9` | F & B | 8× Micron `MT41K1G4RH-125:E` (`D9PQL`) clamshell (4 GB total): Top `3LE27/SN70`, `9WE77/BX64`, `9SE77/6742`, `5EE77/0808`; Bottom `4TE77/D9PQ/6LL6`, `5FE77/RH76`, `4ME77/YIY3`, `3PE77/XYJX` | TFBGA-78 (`10.5 × 9.0 × 1.0`) |
-| `eMMC` | `U10` | F | Micron 128 GB eMMC 5.1: `JWXL`, `9A912`, `JZ159`, `191230` | BGA-153 (`11.5 × 13.0 × 1.0`) |
-| `WiFi_Module` | `U12`, `ANT1` | F | `HS2735F / L16E19 / 98HM` dual-band Wi-Fi/BT + coax antenna lead | 44-pin castellated (`12.0 × 12.0 × 1.8`) |
-| `Ethernet_PHY_RTL8211F` | `U11` | F | Realtek `RTL8211F / J9A90P2 / GJ41` | QFN-40 (`5.0 × 5.0 × 0.85`) |
-| `Ethernet_Magnetics_TFS5009` | `T1` | F | `TFS5009 / 1945Z` 1000Base-T isolation transformer | SOP-24 (`16.8 × 8.3 × 5.6`) |
-| `RJ45` | `J1` | F | Mid-mount Gigabit RJ45 jack (in cutout) | `15.8 × 14.0 × 10.6` |
-| `HDMI` | `J3` | F | HDMI Type-A 19-pin SMD (`+ D1, D2` DFN2510-10 ESD) | `15.0 × 11.2 × 6.1` |
-| `USB3` | `J5` | F | USB 3.0 Type-A (blue SuperSpeed insert) | `14.3 × 14.8 × 7.1` |
-| `USB2` | `J6` | F | `USB2.0_update` OTG Type-A (angled `40°`) | `13.8 × 14.2 × 7.0` |
-| `MicroSD` | `J4` | F | `TF_CARD` push-push microSD socket | `14.6 × 14.8 × 1.85` |
-| `DC_In` | `J9` | F | `DC_5V` 5.5 × 2.1 mm barrel jack | `9.0 × 13.5 × 10.8` |
-| `AV_Jack` | `J2` | F | 3.5 mm TRRS CVBS/Stereo Audio jack | `6.5 × 13.6 × 5.6` |
-| `Recovery_Switch_UP` | `SW1` | F | `UP` SMD tactile recovery switch behind AV jack | `4.2 × 3.2 × 2.5` |
-| `SPDIF_Optical` | `J7` | F | Optical Toslink S/PDIF transmitter | `11.4 × 10.5 × 9.5` |
-| `IR_Receiver` | `U14` | F | 38 kHz right-angle metal-caged IR receiver | `6.0 × 5.2 × 5.6` |
-| `LED_Display` | `DS1` | F | White 4-digit 7-segment clock/status module (12-pin) | `30.5 × 8.5 × 7.2` |
-| `Display_Driver_FD6551` | `U13` | B | `FD6551 / AFAVTXAA29` LED driver (+ `Q1, Q2` SOT-23) | SOP-16 (`9.9 × 3.9 × 1.5`) |
-| `UART_Header` | `J8` | F | Unpopulated 1×4 2.54 mm THT (`V R T G`) | `10.16 × 2.54` |
-| `Power_And_Clocks` | `L1..L6`, `C1..C2`, `Y1..Y2`, `U15..U20`, `RN1..RN6` | F / B | `4R7`/`2R2`/`3R3` inductors, `CK 100 10V` electrolytics (`Ø6.3 × 5.4`), `X24.00`/`X25.0` crystals, buck/LDO regulators, 196 representative SMD passive banks | Mixed SMD |
+The renders were made with [SolidCraft](https://github.com/tangency-labs/solidcraft) 0.77 from `freecad/vontar-x3-pcb.FCStd`, with the real tracks and planes under the solder mask.
 
----
+## Ordering settings for JLCPCB
 
-## UART Debug Header Pinout (`V R T G`)
+| Setting | Value |
+| :-- | :-- |
+| Layers, thickness | 6, stack-up `JLC06161H-3313F`, 1.6 mm |
+| Copper | 1 oz outside, 0.5 oz inside |
+| Smallest track and gap | 0.10 / 0.09 mm |
+| Smallest via | 0.15 mm hole, 0.25 mm pad |
+| Vias in pads | filled and capped |
+| Impedance control | yes, ±10 % |
+| Surface | ENIG |
 
-Located at the front-right edge (`Y = 59.05 mm`, `2.54 mm` pitch, unpopulated THT pads; small `°` silkscreen indicator near `G`):
+Limits read on 29 December 2026 on [JLCPCB's capabilities page](https://jlcpcb.com/capabilities/pcb-capabilities).
 
-| Pin | Silkscreen | Local `(X, Y)` | Signal | Notes |
-| :---: | :---: | :---: | :--- | :--- |
-| 1 | `V` | `(99.88, 59.05)` | `+3.3V` | Do **not** connect when powered externally |
-| 2 | `R` | `(102.42, 59.05)` | `UART_AO_RX` | Connect to USB-UART adapter `TX` |
-| 3 | `T` | `(104.96, 59.05)` | `UART_AO_TX` | Connect to USB-UART adapter `RX` (`115200 8N1`) |
-| 4 | `G` | `(107.50, 59.05)` | `GND` | Ground reference |
+## Layers
 
----
+![All six copper layers](docs/images/layers.png)
 
-## Trademark-Safe Logo Policy
+## Circuit in short
 
-To preserve accurate visual character without infringing third-party trademarks, brand logos on IC packages and silkscreen are rendered as stylized, non-infringing geometric lookalikes:
-- **Memory ICs (`RAM` & `eMMC`)**: Stylized tilted-orbit **"bouncy M"** emblem in place of the Micron logo.
-- **SoC (`U1`)**: Stylized geometric **chevron-A** emblem in place of the Amlogic logo.
-- **Ethernet PHY (`U11`)**: Stylized **wave-node** emblem in place of the Realtek logo.
-- **Ethernet Magnetics (`T1`)**: Stylized **square-wave pulse** emblem in place of the OEM magnetics mark.
-- **PCB Vendor (`NCSD`)**: Stylized **arc** emblem paired with the `1952` production code.
+| Block | What it does |
+| :-- | :-- |
+| Input | 5 V jack, surge diode, 5 V to four step-down regulators SY8113B |
+| Supplies | 3.3 V, 1.35 V memory, processor cores 0.69 to 1.05 V and logic 0.69 to 0.89 V set by the processor, 1.8 V twice, 0.67 V memory termination |
+| Memory | Eight MT41K1G4RH-125:E, 32 bit wide, one rank, 100 ohm to the termination supply at both ends of every address line |
+| Storage | 8-bit eMMC at 1.8 V, 4-bit microSD at 3.3 V. Boot order eMMC, then card, then USB |
+| Network | RTL8211F with 2 ns transmit delay set in the chip, TFS5009 transformer, RJ45 |
+| Wi-Fi | HS2735F module on 4-bit SDIO and a serial port for Bluetooth |
+| Video, audio | HDMI with static protection, composite video and stereo on the AV jack, optical S/PDIF |
+| USB | One 3.0 and one 2.0 socket, 5 V switched by the processor, one resettable fuse each |
+| Other | TM1650 display driver, infrared receiver, two LEDs, update button, serial header |
 
----
+## Dimensions
 
-## Measurement Assumptions & Limitations
+The origin is the board centre, seen from the top with the HDMI side up: x to the right, y down, in millimetres.
+In KiCad the board centre sits at (150, 100). In FreeCAD y points up and the board runs from z = 0 to 1.6.
 
-- **Internal Copper & Routing**: Only top (`F.Cu`) and bottom (`B.Cu`) outer copper and visible vias could be inferred from photographs. Inner planes (`In1.Cu` GND, `In2.Cu` `VDDAO_3V3`) and high-speed differential traces in the KiCad board are representative functional reconstructions aligned to the Linux device tree (`meson-sm1-hk1box-vontar-x3.dts` / `meson-sm1-ac2xx.dtsi`), not destructive X-ray/delayering captures.
-- **Unmarked Regulators & Passives**: Buck converter ICs (`U15..U20`), ESD arrays (`D1, D2`), and passive clusters represent functional groupings inferred from surrounding inductors (`4R7`, `2R2`, `3R3`), pin counts, and `ac2xx` power tree rails (`DC_5V`, `VDDAO_3V3`, `VDDIO_AO1V8`, `VDDCPU`, `VDD_EE`, `VDD_DDR_1V35`). Exact MLCC capacitance and resistor values require in-circuit measurement on a physical sample.
-- **Heatsink Clearance**: `SoC_Heatsink` (`5.0 mm` fin height) hides the laser marking on `U1`; hide `SoC_Heatsink` in FreeCAD to inspect `SoC_S905X3` underneath.
-- **Production Variance**: As noted in Armbian teardowns, Vontar X3 / HK1 Box revisions ship with varying Wi-Fi modules, RAM die lots, or PCB sub-revisions; verify silkscreen text before fabricating enclosures or repair parts.
+| Item | Value | Basis |
+| :-- | :-- | :-- |
+| Board size, largest | 111.3 x 74.0 mm | Seen, about ±1 mm |
+| Corner radius | 15.1 mm | Seen |
+| Side curve | left and right sides bulge 2.7 mm, top and bottom about 1.0 mm | Seen |
+| Thickness | 1.6 mm | **Estimated** |
+| Layers | 6 | Our choice, asked for. The real count cannot be seen in the photos |
+| RJ45 cut-out | x 17.2 to 31.8, from the edge to y = -26.7, inner corner radius 0.8 mm | Seen |
+| Mounting holes, 2.6 mm | (-30.99, -24.06), (36.86, -24.01), (40.14, 24.04) | Seen |
+| Hole to hole | 67.9 mm across the top, 48.2 mm down the right side | Seen |
+| Whole model with connectors | 114.4 x 83.1 x 15.4 mm | Heights **estimated** |
 
----
+### Scale
 
-## Opening the Deliverables
+No size is printed on the board or stated in the issue, so the scale comes from parts with known sizes. One perspective fit covers the back
+photo and two front photos together. It rests on 2.54 mm hole rows (display, serial header), the
+9 x 10.5 mm memory chips and the 0.5 mm HDMI pin row.
 
-- **FreeCAD 1.0+**: Open `freecad/vontar-x3-pcb.FCStd` directly to browse the full hierarchical assembly tree and toggle individual parts (e.g., `SoC_Heatsink`).
-- **Any MCAD Tool (Fusion 360, SolidWorks, Onshape, Blender)**: Import `freecad/vontar-x3-pcb.step` (ISO-10303 AP214 with embedded RGB colors and product names).
-- **KiCad 9.0+**: Open `kicad/vontar-x3-pcb.kicad_pro` to inspect the schematic, 4-layer PCB, and 3D viewer.
-- **PCB Fabrication**: Upload `gerbers/vontar-x3-pcb-gerbers.zip` directly to your board house (4-layer FR-4, `1.6 mm`, green solder mask, white silkscreen).
+- The fitted points on the back photo agree to 0.11 mm.
+- Front and back photos agree to 0.10 mm for the middle point, and 0.29 mm for nine points in ten.
+- Two checks not used for the fit: the USB 3.0 posts came out 12.87 mm apart (usually 13.14) and the HDMI posts
+  14.33 mm (usually 14.5). So lengths may be 1 to 2 % short in places. That is where the ±1 mm on the board size comes from.
 
----
+### Packages and connectors
 
-*License: Open hardware reverse-engineering documentation published for educational, repair, and enclosure-design purposes.*
+| Part | Size in the model (mm) | Basis |
+| :-- | :-- | :-- |
+| S905X3 `U1` | 14 x 14 x 1.03, 393 balls | Datasheet |
+| DDR3L `U2` to `U9` | 9 x 10.5 x 1.1, 78 balls, 0.8 pitch | Datasheet |
+| eMMC `U10` | 11.5 x 13 x 1.0, 153 balls, 0.5 pitch | Standard package, outline seen |
+| RTL8211F `U11` | 5 x 5 x 0.85, 40 pins, 0.4 pitch | Datasheet |
+| Wi-Fi module `U12` | 12 x 12 x 1.7, 44 pads | Outline seen, height **estimated** |
+| TFS5009 `T1` | 15.9 x 7.2 x 5.0, 24 pins, 1.0 pitch | Seen, height **estimated** |
+| Display driver `U13` | 9.9 x 3.9 x 1.55, 16 pins, 1.27 pitch | Standard package |
+| HDMI `J3` | 15 x 11 x 6.1 | Outline seen, height **estimated** |
+| RJ45 `J1` | 15.9 x 16 x 10.5, sits 4.6 below the board top | Outline seen, heights **estimated** |
+| USB 3.0 `J5` | 13.4 x 13.1 x 6.9 | Outline seen, height **estimated** |
+| USB 2.0 `J6` | 13.1 x 13.8 x 6.8, turned 55.6° | Outline and angle seen, height **estimated** |
+| microSD `J4` | 12.0 x 14.9 x 1.9 | Outline seen, height **estimated** |
+| DC jack `J9` | 9 x 11.6 x 10.8 | Outline seen, height **estimated** |
+| AV jack `J2` | 6.6 x 12.5 x 5.6 | Outline seen, height **estimated** |
+| S/PDIF `J7` | 9.7 x 13.1 x 9.6 | Outline seen, height **estimated** |
+| Display `DS1` | 38.5 x 7.4 x 7.2 | Outline seen, height **estimated** |
+| Heatsink | 15.6 x 14.4 x 6.0, 8 fins | Outline seen, height and fin shape **estimated** |
+
+## Main parts and markings on the photographed board
+
+| Name in FreeCAD | Ref | Side | Part | Marking read |
+| :-- | :-- | :-- | :-- | :-- |
+| `SoC_S905X3` | U1 | top | Amlogic S905X3 | Hidden by the heatsink; the board name gives the type |
+| `RAM` | U2 to U5 | top | MT41K1G4RH-125:E, 4 Gbit x4 | `D9PQL` with `3LE27 BN70`, `4WE77 BX64`, `4SE77 6742`, `5EE77 0808` |
+| `RAM` | U6 to U9 | bottom | same, eight chips make 4 GB | `D9PQL` with `4TE77 6LL6`, `5FE77 RH76`, `4ME77 Y1Y3`, `3PE77 XYJX` |
+| `eMMC` | U10 | top | 128 GB eMMC on the photographed box | `JXWL`, `9A912`, `JZ159`, `191230` |
+| `WiFi_Module` | U12 | top | HS2735F Wi-Fi and Bluetooth | `HS2735F`, `L16E19`, `98HM` |
+| `Ethernet_PHY_RTL8211F` | U11 | top | Realtek RTL8211F | `RTL8211F`, `J9A90P2`, `GJ41` |
+| `Ethernet_Magnetics_TFS5009` | T1 | top | Gigabit transformer | `TFS5009`, `1945Z` |
+| `Display_Driver_TM1650` | U13 | bottom | LED display driver, a TM1650 in our design | `FD6551`, `AFAVTXAA29` |
+| `Power_Chips` | U15 to U21 | both | Regulators | Not readable |
+| `Coils` | L1 to L6 | top | 4.7 µH, three 2.2 µH, one unmarked, 3.3 µH | `4R7`, `2R2`, `3R3` |
+| `Crystals` | Y1, Y2 | top | 24 MHz, 25 MHz | `X24.00`, `X25.0` |
+| `Electrolytic_Capacitors` | CE1, CE2 | top | 100 µF 10 V | `CK 100 10V` |
+| `HDMI`, `USB3`, `USB2`, `MicroSD`, `RJ45` | J3, J5, J6, J4, J1 | top | Connectors | |
+| `DC_In`, `AV_Jack`, `SPDIF_Optical` | J9, J2, J7 | top | Connectors | |
+| `LED_Display`, `IR_Receiver`, `Update_Button` | DS1, U14, SW1 | top | | Board text `IR`, `UP` |
+| `UART_Header` | J8 | top | Four empty holes, 2.54 mm pitch | Board text `V R T G` |
+| `Mounting_Holes` | H1 to H3, FID1 to FID8 | both | Holes and alignment marks | |
+
+The small parts are bodies of their own too, for example `C12_C_0402`. Their size and place are seen, their values in this design are ours.
+
+Board text: `HK1_S905X3_4BIT_V11`, `2019-11-05`, `NCSD`, `1952`, `A0_`, `HDMI`, `SPDIF`, `UP`, `RJ45`, `USB2.0_update`, `USB3.0`,
+`TF_CARD`, `V R T G`, `IR`. Sticker on the back: `5QC2 4+128+2735F C01`.
+
+The reference numbers are this project's own. The real board does not print any.
+
+### Marks on the chips
+
+Makers' logos are left out. The small marks on the memory, eMMC, SoC, Ethernet chip and transformer were drawn for this project
+and do not copy any logo. `NCSD` is plain text.
+
+### Serial header `J8`
+
+From left to right, as printed: `V`, `R`, `T`, `G`. R is the box's receive pin, T its transmit pin, and G is ground. The holes are at y = 23.43 and
+x = 45.14, 47.68, 50.22 and 52.76. In this design `V` is 3.3 V.
+On a real box measure it before you connect an adapter, and leave `V` unconnected.
+
+## Changes against the photos
+
+16 parts moved, 3 added (`C297`, `C298`, `D6`), 63 left out and 30 bare positions now fitted. The display driver is a TM1650 because no public pin list for the FD6551 was found.
+The two core regulators swap roles so that each supply reaches the processor without crossing the other. Each change with its reason is in `docs/changes.csv`.
+
+## Sources
+
+- Photos: the issue linked above. They are not copied here.
+- S905X3 pins, ball grid and size: Amlogic S905X3 public datasheet, revision 02, as published by Hardkernel.
+- RTL8211F pins: Realtek datasheet. Memory pins: DDR3L x4 78-ball standard layout.
+- `D9PQL` = MT41K1G4RH-125:E: the maker's marking code.
+- Rails, resets, card detect and Wi-Fi enable: Linux device tree `meson-sm1-ac2xx.dtsi`, for boards of this family.
+- Circuit: Hardkernel ODROID-C4 schematic rev 1.0 (same chip family), Khadas VIM3 schematic V15, and the datasheets of the parts in `docs/bom.csv`. They are not copied here.
+- Memory layout rules: TI application report SPRABI1 and ST application note AN5122.
+- `docs/connections.csv` names the source line by line.
+
+## What would improve it most
+
+1. Caliper length, width and thickness of the bare board, and the distances between the three mounting holes.
+2. Straight-on photos of both sides in even light, and one with the heatsink off.
+3. A signal simulation of the memory lines, or a layout with four eight-bit chips.
+4. The exact connectors, so that their footprints can be replaced by the makers' drawings.
