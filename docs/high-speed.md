@@ -36,11 +36,11 @@ Order with controlled impedance (JLCPCB holds ±10 %).
 | Group | Goal | Result | Met |
 | :-- | :-- | :-- | :-- |
 | RGMII TX | within 10 ps | 0.9 ps apart, 294 to 295 ps | yes |
-| RGMII RX | within 10 ps | 0.9 ps apart, 297 to 298 ps | yes |
-| microSD | within 20 ps | 0.6 ps apart, 508 to 508 ps | yes |
+| RGMII RX | within 10 ps | 1.0 ps apart, 297 to 298 ps | yes |
+| microSD | within 20 ps | 0.8 ps apart, 508 to 508 ps | yes |
 | Wi-Fi SDIO | within 20 ps | 0.5 ps apart, 357 to 357 ps | yes |
 | eMMC | within 100 ps (HS200 trains its sampling point) | 66.6 ps apart, 52 to 118 ps | yes |
-| HDMI, inside a pair | within 2 ps | 0.6 ps | yes |
+| HDMI, inside a pair | within 2 ps | 0.5 ps | yes |
 | HDMI, between pairs | within 50 ps | 21 ps | yes |
 | USB3 TX | within 2 ps | 0.5 ps | yes |
 | USB3 RX | within 2 ps | 0.4 ps | yes |
@@ -48,10 +48,10 @@ Order with controlled impedance (JLCPCB holds ±10 %).
 | USB2 D | within 2 ps | 0.6 ps | yes |
 | Ethernet, chip to transformer | within 5 ps | 0.9 ps worst pair | yes |
 | Ethernet, transformer to jack | within 5 ps | three pairs 0.9 ps, one pair 21 ps | **no**: contacts 3 and 6 of the jack lie apart |
-| Memory data to its strobe | within 5 ps | 1.1 ps worst line | yes |
+| Memory data to its strobe | within 5 ps | 1.3 ps worst line | yes |
 | Memory data mask to its strobe | within 15 ps | 11 ps worst (each mask line feeds two chips) | yes |
 | Memory strobe, inside a pair | within 5 ps | 2.4 ps | yes |
-| Memory address to clock, average over the eight chips | within 10 ps | 4.5 ps | yes |
+| Memory address to clock, average over the eight chips | within 10 ps | 4.1 ps | yes |
 | Memory address to clock, at each chip | within 10 ps (TI asks for about 0.5 mm, ST for 1 mm) | up to 41 ps (CKE at U8) | **no**, see below |
 
 ### What the memory result means
@@ -71,13 +71,13 @@ Voltage lost in the copper, from a 0.1 mm resistor grid of the finished tracks, 
 
 | Supply | Current | Largest loss | Busiest via |
 | :-- | :-- | :-- | :-- |
-| Processor cores, 0.69 to 1.05 V | 4.0 A | 38.4 mV | 0.51 A |
-| Processor logic, 0.69 to 0.89 V | 2.5 A | 14.4 mV | 0.62 A |
+| Processor cores, 0.69 to 1.05 V | 4.0 A | 38.5 mV | 0.51 A |
+| Processor logic, 0.69 to 0.89 V | 2.5 A | 14.6 mV | 0.62 A |
 | Memory, 1.35 V | 2.1 A | 6.3 mV | 0.28 A |
 | Memory termination, 0.67 V | 0.5 A | 6.0 mV | 0.5 A |
 | 5 V input | 4.6 A | 27.4 mV | 1.0 A |
 | 5 V for USB | 1.4 A | 31.7 mV | 0.5 A |
-| 3.3 V | 1.65 A | 11.4 mV | 0.6 A |
+| 3.3 V | 1.65 A | 11.5 mV | 0.6 A |
 | 1.8 V | 0.3 A | 7.4 mV | 0.3 A |
 | eMMC 1.8 V | 0.2 A | 1.3 mV | 0.2 A |
 
