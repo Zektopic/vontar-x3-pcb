@@ -1,0 +1,120 @@
+part,kind,what,why
+C84,moved,"to (-43.35, 0.35) top",clears the lane for the memory address lines
+C86,moved,"to (-41.65, -5.98) top",clears the lane for the memory address lines
+R56,moved,"to (-30.35, -0.28) top",clears the lane for the memory address lines
+C87,moved,"to (-41.65, 16.3) top",clears the lane for the memory address lines
+C83,moved,"to (-47.645, 7.5) top",clears the lane for the memory address lines
+C85,moved,"to (-44.75, 7.75) top",clears the lane for the memory address lines
+C88,moved,"to (-30.35, 9.95) top",clears the lane for the memory address lines
+C82,moved,"to (-46.2, 4.05) top",clears the lane for the memory address lines
+C195,moved,"to (-44.8, 3.45) bottom",clears the lane for the memory address lines
+C197,moved,"to (-27.1, 0.55) bottom",clears the lane for the memory address lines
+C196,moved,"to (-30.35, 0.37) bottom",clears the lane for the memory address lines
+R146,moved,"to (-42.2, 10.15) bottom",clears the lane for the memory address lines
+R55,moved,"to (37.85, -4.0) top",clears the static protection part of the USB 3.0 socket
+C230,moved,"to (38.4, -3.1) bottom","next to C192, so that both halves of the USB 3.0 pair are the same length"
+R173,moved,"to (-21.05, 16.2) bottom",frees the space under the eMMC balls for its data vias
+C264,moved,"to (-22.25, 18.5) bottom",frees the space under the eMMC balls for its data vias
+C297,added,"22uF at (-37.2, -24.4) top",input capacitor right at the DC jack
+C298,added,"10uF at (43.6, 15.6) bottom",supply capacitor at the microSD socket
+D6,added,"ESD array at (39.38, -5.55) top",static protection for the USB 3.0 pairs
+C43,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C58,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C59,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C60,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C88,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C151,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C182,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C184,not fitted,decoupling position left empty,no room left for a ground via between the memory lines
+C196,not fitted,pads left bare,the reference line cannot reach it between the memory lines; seven other capacitors remain on this reference
+C167,not fitted,pads left bare,no room left for a ground via between the memory lines
+C73,not fitted,pads left bare,no way for a supply via between the tracks on both sides here
+J12,changed,bare pads joined to the jack lines,the lines have to run through this row; no 100 Mbit transformer can be fitted there
+J1,changed,pin 1 is the right-hand contact,the only order that runs straight from the network chip; not readable in the photos
+"U17, U18",changed,"the two core regulators change roles: U17 makes the logic supply, U18 the processor supply",each supply reaches the processor without crossing the other; which one the maker used is not readable
+U13,part changed,TM1650 in the place of the FD6551,no public pin list for the FD6551 was found; same package size
+U20,footprint changed,exposed pad added under the SOP-8,the RT9045GSP termination regulator needs it for heat
+R23 R145,part changed,resettable fuses in the two 0 ohm positions,limits the current of each USB socket
+Layers,changed,six instead of four,asked for; the real count cannot be seen in the photos
+C176,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R1,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R2,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R3,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R6,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R13,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R18,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R21,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R22,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R29,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R30,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R31,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R32,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R33,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R34,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R35,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R36,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R37,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R49,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R51,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R58,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R69,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R70,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R74,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R75,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R76,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R85,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R90,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R99,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R108,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R111,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R112,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R117,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R118,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R119,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R120,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R123,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R124,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R154,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R159,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R160,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R166,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R167,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R168,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R177,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R179,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R180,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R187,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R188,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R190,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+RN15,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+RN16,not fitted,"present in the photos, pads left bare",no role needed in our circuit
+R14,fitted,"bare pads in the photos, now 22k",our choice
+R16,fitted,"bare pads in the photos, now 0",our choice
+R19,fitted,"bare pads in the photos, now 22k",our choice
+R20,fitted,"bare pads in the photos, now 470",our choice
+R61,fitted,"bare pads in the photos, now 10k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R73,fitted,"bare pads in the photos, now 10k",first rail up
+R78,fitted,"bare pads in the photos, now 10k",the chip must not see this pin low without a card
+R79,fitted,"bare pads in the photos, now 47k",SD standard pull-up
+R80,fitted,"bare pads in the photos, now 47k",SD standard pull-up
+R81,fitted,"bare pads in the photos, now 10k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R82,fitted,"bare pads in the photos, now 47k",SD standard pull-up
+R94,fitted,"bare pads in the photos, now 100k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R95,fitted,"bare pads in the photos, now 47k",SD standard pull-up
+R100,fitted,"bare pads in the photos, now 4.7k",our choice
+R101,fitted,"bare pads in the photos, now 4.7k",our choice
+R104,fitted,"bare pads in the photos, now 0",matching position
+R105,fitted,"bare pads in the photos, now 100",our choice
+R121,fitted,"bare pads in the photos, now 75",common-mode termination
+R126,fitted,"bare pads in the photos, now 75",common-mode termination
+R135,fitted,"bare pads in the photos, now 5.6k 1%",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R141,fitted,"bare pads in the photos, now 120 at 100 MHz bead",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R143,fitted,"bare pads in the photos, now 2.49k 1%",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R150,fitted,"bare pads in the photos, now 1k",type A port: host by default
+R156,fitted,"bare pads in the photos, now 10k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip): no receive delay
+R165,fitted,"bare pads in the photos, now 33",our choice
+R173,fitted,"bare pads in the photos, now 47k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R174,fitted,"bare pads in the photos, now 47k",Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R182,fitted,"bare pads in the photos, now 47k",SDIO standard pull-up
+R184,fitted,"bare pads in the photos, now 47k",SDIO standard pull-up
+R191,fitted,"bare pads in the photos, now 1k",our choice

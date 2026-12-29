@@ -1,0 +1,504 @@
+(version 1)
+# JLCPCB, six layers, 1 oz outside, 0.5 oz inside. Limits read on 29 December 2026 at
+# https://jlcpcb.com/capabilities/pcb-capabilities ; the general ones are in the project file.
+(rule "Inner layers: 0.2 mm from a via hole to copper"
+  (layer inner)
+  (condition "A.Type == 'Via' || B.Type == 'Via'")
+  (constraint hole_clearance (min 0.197mm)))
+(rule "Outer layers: 0.17 mm from a via hole to a track"
+  (layer outer)
+  (condition "(A.Type == 'Via' && B.Type == 'Track') || (B.Type == 'Via' && A.Type == 'Track')")
+  (constraint hole_clearance (min 0.17mm)))
+# Length windows. The lines are matched by calculated delay (see docs/high-speed.md); KiCad checks
+# millimetres, so each window is the matched length plus or minus 0.25 mm, vias included.
+# DDR3L address, command and clock
+(rule "DDR3L address, command and clock: DDR_A0"
+  (condition "A.NetName == 'DDR_A0'")
+  (constraint length (min 86.42mm) (max 86.92mm)))
+(rule "DDR3L address, command and clock: DDR_A1"
+  (condition "A.NetName == 'DDR_A1'")
+  (constraint length (min 102.75mm) (max 103.25mm)))
+(rule "DDR3L address, command and clock: DDR_A2"
+  (condition "A.NetName == 'DDR_A2'")
+  (constraint length (min 102.62mm) (max 103.12mm)))
+(rule "DDR3L address, command and clock: DDR_A3"
+  (condition "A.NetName == 'DDR_A3'")
+  (constraint length (min 96.16mm) (max 96.66mm)))
+(rule "DDR3L address, command and clock: DDR_A4"
+  (condition "A.NetName == 'DDR_A4'")
+  (constraint length (min 99.56mm) (max 100.06mm)))
+(rule "DDR3L address, command and clock: DDR_A5"
+  (condition "A.NetName == 'DDR_A5'")
+  (constraint length (min 99.28mm) (max 99.78mm)))
+(rule "DDR3L address, command and clock: DDR_A6"
+  (condition "A.NetName == 'DDR_A6'")
+  (constraint length (min 104.79mm) (max 105.29mm)))
+(rule "DDR3L address, command and clock: DDR_A7"
+  (condition "A.NetName == 'DDR_A7'")
+  (constraint length (min 108.62mm) (max 109.12mm)))
+(rule "DDR3L address, command and clock: DDR_A8"
+  (condition "A.NetName == 'DDR_A8'")
+  (constraint length (min 108.13mm) (max 108.63mm)))
+(rule "DDR3L address, command and clock: DDR_A9"
+  (condition "A.NetName == 'DDR_A9'")
+  (constraint length (min 95.57mm) (max 96.07mm)))
+(rule "DDR3L address, command and clock: DDR_A10"
+  (condition "A.NetName == 'DDR_A10'")
+  (constraint length (min 84.56mm) (max 85.06mm)))
+(rule "DDR3L address, command and clock: DDR_A11"
+  (condition "A.NetName == 'DDR_A11'")
+  (constraint length (min 110.80mm) (max 111.30mm)))
+(rule "DDR3L address, command and clock: DDR_A12"
+  (condition "A.NetName == 'DDR_A12'")
+  (constraint length (min 84.52mm) (max 85.02mm)))
+(rule "DDR3L address, command and clock: DDR_A13"
+  (condition "A.NetName == 'DDR_A13'")
+  (constraint length (min 112.80mm) (max 113.30mm)))
+(rule "DDR3L address, command and clock: DDR_A14"
+  (condition "A.NetName == 'DDR_A14'")
+  (constraint length (min 110.49mm) (max 110.99mm)))
+(rule "DDR3L address, command and clock: DDR_A15"
+  (condition "A.NetName == 'DDR_A15'")
+  (constraint length (min 84.78mm) (max 85.28mm)))
+(rule "DDR3L address, command and clock: DDR_BA0"
+  (condition "A.NetName == 'DDR_BA0'")
+  (constraint length (min 85.34mm) (max 85.84mm)))
+(rule "DDR3L address, command and clock: DDR_BA1"
+  (condition "A.NetName == 'DDR_BA1'")
+  (constraint length (min 96.96mm) (max 97.46mm)))
+(rule "DDR3L address, command and clock: DDR_BA2"
+  (condition "A.NetName == 'DDR_BA2'")
+  (constraint length (min 107.61mm) (max 108.11mm)))
+(rule "DDR3L address, command and clock: DDR_RAS_N"
+  (condition "A.NetName == 'DDR_RAS_N'")
+  (constraint length (min 85.65mm) (max 86.15mm)))
+(rule "DDR3L address, command and clock: DDR_CAS_N"
+  (condition "A.NetName == 'DDR_CAS_N'")
+  (constraint length (min 97.41mm) (max 97.91mm)))
+(rule "DDR3L address, command and clock: DDR_WE_N"
+  (condition "A.NetName == 'DDR_WE_N'")
+  (constraint length (min 101.53mm) (max 102.03mm)))
+(rule "DDR3L address, command and clock: DDR_CS_N"
+  (condition "A.NetName == 'DDR_CS_N'")
+  (constraint length (min 88.14mm) (max 88.64mm)))
+(rule "DDR3L address, command and clock: DDR_CKE"
+  (condition "A.NetName == 'DDR_CKE'")
+  (constraint length (min 96.97mm) (max 97.47mm)))
+(rule "DDR3L address, command and clock: DDR_ODT"
+  (condition "A.NetName == 'DDR_ODT'")
+  (constraint length (min 92.05mm) (max 92.55mm)))
+(rule "DDR3L address, command and clock: DDR_RST_N"
+  (condition "A.NetName == 'DDR_RST_N'")
+  (constraint length (min 104.66mm) (max 105.16mm)))
+(rule "DDR3L address, command and clock: DDR_CK_P"
+  (condition "A.NetName == 'DDR_CK_P'")
+  (constraint length (min 103.59mm) (max 104.09mm)))
+(rule "DDR3L address, command and clock: DDR_CK_N"
+  (condition "A.NetName == 'DDR_CK_N'")
+  (constraint length (min 108.40mm) (max 108.90mm)))
+# DDR3L byte 0
+(rule "DDR3L byte 0: DDR_DQ0"
+  (condition "A.NetName == 'DDR_DQ0'")
+  (constraint length (min 23.71mm) (max 24.21mm)))
+(rule "DDR3L byte 0: DDR_DQ1"
+  (condition "A.NetName == 'DDR_DQ1'")
+  (constraint length (min 23.39mm) (max 23.89mm)))
+(rule "DDR3L byte 0: DDR_DQ2"
+  (condition "A.NetName == 'DDR_DQ2'")
+  (constraint length (min 25.28mm) (max 25.78mm)))
+(rule "DDR3L byte 0: DDR_DQ3"
+  (condition "A.NetName == 'DDR_DQ3'")
+  (constraint length (min 25.23mm) (max 25.73mm)))
+(rule "DDR3L byte 0: DDR_DQ4"
+  (condition "A.NetName == 'DDR_DQ4'")
+  (constraint length (min 25.27mm) (max 25.77mm)))
+(rule "DDR3L byte 0: DDR_DQ5"
+  (condition "A.NetName == 'DDR_DQ5'")
+  (constraint length (min 23.88mm) (max 24.38mm)))
+(rule "DDR3L byte 0: DDR_DQ6"
+  (condition "A.NetName == 'DDR_DQ6'")
+  (constraint length (min 25.34mm) (max 25.84mm)))
+(rule "DDR3L byte 0: DDR_DQ7"
+  (condition "A.NetName == 'DDR_DQ7'")
+  (constraint length (min 23.79mm) (max 24.29mm)))
+(rule "DDR3L byte 0: DDR_DM0"
+  (condition "A.NetName == 'DDR_DM0'")
+  (constraint length (min 27.62mm) (max 28.12mm)))
+(rule "DDR3L byte 0: DDR_DQS0_P"
+  (condition "A.NetName == 'DDR_DQS0_P'")
+  (constraint length (min 27.00mm) (max 27.50mm)))
+(rule "DDR3L byte 0: DDR_DQS0_N"
+  (condition "A.NetName == 'DDR_DQS0_N'")
+  (constraint length (min 27.06mm) (max 27.56mm)))
+# DDR3L byte 1
+(rule "DDR3L byte 1: DDR_DQ8"
+  (condition "A.NetName == 'DDR_DQ8'")
+  (constraint length (min 15.91mm) (max 16.41mm)))
+(rule "DDR3L byte 1: DDR_DQ9"
+  (condition "A.NetName == 'DDR_DQ9'")
+  (constraint length (min 15.63mm) (max 16.13mm)))
+(rule "DDR3L byte 1: DDR_DQ10"
+  (condition "A.NetName == 'DDR_DQ10'")
+  (constraint length (min 17.14mm) (max 17.64mm)))
+(rule "DDR3L byte 1: DDR_DQ11"
+  (condition "A.NetName == 'DDR_DQ11'")
+  (constraint length (min 17.53mm) (max 18.03mm)))
+(rule "DDR3L byte 1: DDR_DQ12"
+  (condition "A.NetName == 'DDR_DQ12'")
+  (constraint length (min 15.30mm) (max 15.80mm)))
+(rule "DDR3L byte 1: DDR_DQ13"
+  (condition "A.NetName == 'DDR_DQ13'")
+  (constraint length (min 13.76mm) (max 14.26mm)))
+(rule "DDR3L byte 1: DDR_DQ14"
+  (condition "A.NetName == 'DDR_DQ14'")
+  (constraint length (min 17.52mm) (max 18.02mm)))
+(rule "DDR3L byte 1: DDR_DQ15"
+  (condition "A.NetName == 'DDR_DQ15'")
+  (constraint length (min 15.94mm) (max 16.44mm)))
+(rule "DDR3L byte 1: DDR_DM1"
+  (condition "A.NetName == 'DDR_DM1'")
+  (constraint length (min 18.97mm) (max 19.47mm)))
+(rule "DDR3L byte 1: DDR_DQS1_P"
+  (condition "A.NetName == 'DDR_DQS1_P'")
+  (constraint length (min 19.40mm) (max 19.90mm)))
+(rule "DDR3L byte 1: DDR_DQS1_N"
+  (condition "A.NetName == 'DDR_DQS1_N'")
+  (constraint length (min 19.46mm) (max 19.96mm)))
+# DDR3L byte 2
+(rule "DDR3L byte 2: DDR_DQ16"
+  (condition "A.NetName == 'DDR_DQ16'")
+  (constraint length (min 18.37mm) (max 18.87mm)))
+(rule "DDR3L byte 2: DDR_DQ17"
+  (condition "A.NetName == 'DDR_DQ17'")
+  (constraint length (min 16.45mm) (max 16.95mm)))
+(rule "DDR3L byte 2: DDR_DQ18"
+  (condition "A.NetName == 'DDR_DQ18'")
+  (constraint length (min 16.81mm) (max 17.31mm)))
+(rule "DDR3L byte 2: DDR_DQ19"
+  (condition "A.NetName == 'DDR_DQ19'")
+  (constraint length (min 18.36mm) (max 18.86mm)))
+(rule "DDR3L byte 2: DDR_DQ20"
+  (condition "A.NetName == 'DDR_DQ20'")
+  (constraint length (min 14.57mm) (max 15.07mm)))
+(rule "DDR3L byte 2: DDR_DQ21"
+  (condition "A.NetName == 'DDR_DQ21'")
+  (constraint length (min 16.94mm) (max 17.44mm)))
+(rule "DDR3L byte 2: DDR_DQ22"
+  (condition "A.NetName == 'DDR_DQ22'")
+  (constraint length (min 16.05mm) (max 16.55mm)))
+(rule "DDR3L byte 2: DDR_DQ23"
+  (condition "A.NetName == 'DDR_DQ23'")
+  (constraint length (min 18.44mm) (max 18.94mm)))
+(rule "DDR3L byte 2: DDR_DM2"
+  (condition "A.NetName == 'DDR_DM2'")
+  (constraint length (min 20.10mm) (max 20.60mm)))
+(rule "DDR3L byte 2: DDR_DQS2_P"
+  (condition "A.NetName == 'DDR_DQS2_P'")
+  (constraint length (min 20.27mm) (max 20.77mm)))
+(rule "DDR3L byte 2: DDR_DQS2_N"
+  (condition "A.NetName == 'DDR_DQS2_N'")
+  (constraint length (min 20.39mm) (max 20.89mm)))
+# DDR3L byte 3
+(rule "DDR3L byte 3: DDR_DQ24"
+  (condition "A.NetName == 'DDR_DQ24'")
+  (constraint length (min 26.41mm) (max 26.91mm)))
+(rule "DDR3L byte 3: DDR_DQ25"
+  (condition "A.NetName == 'DDR_DQ25'")
+  (constraint length (min 24.78mm) (max 25.28mm)))
+(rule "DDR3L byte 3: DDR_DQ26"
+  (condition "A.NetName == 'DDR_DQ26'")
+  (constraint length (min 24.84mm) (max 25.34mm)))
+(rule "DDR3L byte 3: DDR_DQ27"
+  (condition "A.NetName == 'DDR_DQ27'")
+  (constraint length (min 26.07mm) (max 26.57mm)))
+(rule "DDR3L byte 3: DDR_DQ28"
+  (condition "A.NetName == 'DDR_DQ28'")
+  (constraint length (min 26.50mm) (max 27.00mm)))
+(rule "DDR3L byte 3: DDR_DQ29"
+  (condition "A.NetName == 'DDR_DQ29'")
+  (constraint length (min 24.41mm) (max 24.91mm)))
+(rule "DDR3L byte 3: DDR_DQ30"
+  (condition "A.NetName == 'DDR_DQ30'")
+  (constraint length (min 26.10mm) (max 26.60mm)))
+(rule "DDR3L byte 3: DDR_DQ31"
+  (condition "A.NetName == 'DDR_DQ31'")
+  (constraint length (min 24.84mm) (max 25.34mm)))
+(rule "DDR3L byte 3: DDR_DM3"
+  (condition "A.NetName == 'DDR_DM3'")
+  (constraint length (min 28.11mm) (max 28.61mm)))
+(rule "DDR3L byte 3: DDR_DQS3_P"
+  (condition "A.NetName == 'DDR_DQS3_P'")
+  (constraint length (min 28.16mm) (max 28.66mm)))
+(rule "DDR3L byte 3: DDR_DQS3_N"
+  (condition "A.NetName == 'DDR_DQS3_N'")
+  (constraint length (min 28.23mm) (max 28.73mm)))
+# RGMII transmit
+(rule "RGMII transmit: ETH_TXD0"
+  (condition "A.NetName == 'ETH_TXD0'")
+  (constraint length (min 43.99mm) (max 44.49mm)))
+(rule "RGMII transmit: ETH_TXD1"
+  (condition "A.NetName == 'ETH_TXD1'")
+  (constraint length (min 46.33mm) (max 46.83mm)))
+(rule "RGMII transmit: ETH_TXD2"
+  (condition "A.NetName == 'ETH_TXD2'")
+  (constraint length (min 44.96mm) (max 45.46mm)))
+(rule "RGMII transmit: ETH_TXD3"
+  (condition "A.NetName == 'ETH_TXD3'")
+  (constraint length (min 43.12mm) (max 43.62mm)))
+(rule "RGMII transmit: ETH_TXEN"
+  (condition "A.NetName == 'ETH_TXEN'")
+  (constraint length (min 43.62mm) (max 44.12mm)))
+(rule "RGMII transmit: ETH_TXC"
+  (condition "A.NetName == 'ETH_TXC'")
+  (constraint length (min 1.88mm) (max 2.38mm)))
+(rule "RGMII transmit: PHY_TXC"
+  (condition "A.NetName == 'PHY_TXC'")
+  (constraint length (min 43.27mm) (max 43.77mm)))
+# RGMII receive
+(rule "RGMII receive: ETH_RXD0"
+  (condition "A.NetName == 'ETH_RXD0'")
+  (constraint length (min 39.11mm) (max 39.61mm)))
+(rule "RGMII receive: ETH_RXD1"
+  (condition "A.NetName == 'ETH_RXD1'")
+  (constraint length (min 39.95mm) (max 40.45mm)))
+(rule "RGMII receive: ETH_RXD2"
+  (condition "A.NetName == 'ETH_RXD2'")
+  (constraint length (min 41.33mm) (max 41.83mm)))
+(rule "RGMII receive: ETH_RXD3"
+  (condition "A.NetName == 'ETH_RXD3'")
+  (constraint length (min 42.34mm) (max 42.84mm)))
+(rule "RGMII receive: PHY_RXD0"
+  (condition "A.NetName == 'PHY_RXD0'")
+  (constraint length (min 4.80mm) (max 5.30mm)))
+(rule "RGMII receive: PHY_RXD1"
+  (condition "A.NetName == 'PHY_RXD1'")
+  (constraint length (min 5.27mm) (max 5.77mm)))
+(rule "RGMII receive: PHY_RXD2"
+  (condition "A.NetName == 'PHY_RXD2'")
+  (constraint length (min 6.86mm) (max 7.36mm)))
+(rule "RGMII receive: PHY_RXD3"
+  (condition "A.NetName == 'PHY_RXD3'")
+  (constraint length (min 2.62mm) (max 3.12mm)))
+(rule "RGMII receive: ETH_RXDV"
+  (condition "A.NetName == 'ETH_RXDV'")
+  (constraint length (min 45.43mm) (max 45.93mm)))
+(rule "RGMII receive: PHY_RXCTL"
+  (condition "A.NetName == 'PHY_RXCTL'")
+  (constraint length (min 1.48mm) (max 1.98mm)))
+(rule "RGMII receive: ETH_RXC"
+  (condition "A.NetName == 'ETH_RXC'")
+  (constraint length (min 42.94mm) (max 43.44mm)))
+(rule "RGMII receive: PHY_RXC"
+  (condition "A.NetName == 'PHY_RXC'")
+  (constraint length (min 1.11mm) (max 1.61mm)))
+# eMMC
+(rule "eMMC: EMMC_D0"
+  (condition "A.NetName == 'EMMC_D0'")
+  (constraint length (min 8.50mm) (max 9.00mm)))
+(rule "eMMC: EMMC_D1"
+  (condition "A.NetName == 'EMMC_D1'")
+  (constraint length (min 11.12mm) (max 11.62mm)))
+(rule "eMMC: EMMC_D2"
+  (condition "A.NetName == 'EMMC_D2'")
+  (constraint length (min 8.23mm) (max 8.73mm)))
+(rule "eMMC: EMMC_D3"
+  (condition "A.NetName == 'EMMC_D3'")
+  (constraint length (min 12.00mm) (max 12.50mm)))
+(rule "eMMC: EMMC_D4"
+  (condition "A.NetName == 'EMMC_D4'")
+  (constraint length (min 10.57mm) (max 11.07mm)))
+(rule "eMMC: EMMC_D5"
+  (condition "A.NetName == 'EMMC_D5'")
+  (constraint length (min 8.38mm) (max 8.88mm)))
+(rule "eMMC: EMMC_D6"
+  (condition "A.NetName == 'EMMC_D6'")
+  (constraint length (min 7.98mm) (max 8.48mm)))
+(rule "eMMC: EMMC_D7"
+  (condition "A.NetName == 'EMMC_D7'")
+  (constraint length (min 9.01mm) (max 9.51mm)))
+(rule "eMMC: EMMC_CMD"
+  (condition "A.NetName == 'EMMC_CMD'")
+  (constraint length (min 15.00mm) (max 15.50mm)))
+(rule "eMMC: EMMC_CLK"
+  (condition "A.NetName == 'EMMC_CLK'")
+  (constraint length (min 13.24mm) (max 13.74mm)))
+(rule "eMMC: EMMC_CLK_S"
+  (condition "A.NetName == 'EMMC_CLK_S'")
+  (constraint length (min 3.61mm) (max 4.11mm)))
+(rule "eMMC: EMMC_DS"
+  (condition "A.NetName == 'EMMC_DS'")
+  (constraint length (min 13.33mm) (max 13.83mm)))
+# microSD
+(rule "microSD: SD_D0"
+  (condition "A.NetName == 'SD_D0'")
+  (constraint length (min 81.60mm) (max 82.10mm)))
+(rule "microSD: SD_D1"
+  (condition "A.NetName == 'SD_D1'")
+  (constraint length (min 81.86mm) (max 82.36mm)))
+(rule "microSD: SD_D2"
+  (condition "A.NetName == 'SD_D2'")
+  (constraint length (min 81.90mm) (max 82.40mm)))
+(rule "microSD: SD_D3"
+  (condition "A.NetName == 'SD_D3'")
+  (constraint length (min 78.47mm) (max 78.97mm)))
+(rule "microSD: SD_CMD"
+  (condition "A.NetName == 'SD_CMD'")
+  (constraint length (min 81.80mm) (max 82.30mm)))
+(rule "microSD: SD_CLK"
+  (condition "A.NetName == 'SD_CLK'")
+  (constraint length (min 71.77mm) (max 72.27mm)))
+(rule "microSD: SD_CLK_S"
+  (condition "A.NetName == 'SD_CLK_S'")
+  (constraint length (min 5.51mm) (max 6.01mm)))
+# Wi-Fi SDIO
+(rule "Wi-Fi SDIO: SDIO_D0"
+  (condition "A.NetName == 'SDIO_D0'")
+  (constraint length (min 58.70mm) (max 59.20mm)))
+(rule "Wi-Fi SDIO: SDIO_D1"
+  (condition "A.NetName == 'SDIO_D1'")
+  (constraint length (min 59.32mm) (max 59.82mm)))
+(rule "Wi-Fi SDIO: SDIO_D2"
+  (condition "A.NetName == 'SDIO_D2'")
+  (constraint length (min 59.63mm) (max 60.13mm)))
+(rule "Wi-Fi SDIO: SDIO_D3"
+  (condition "A.NetName == 'SDIO_D3'")
+  (constraint length (min 57.99mm) (max 58.49mm)))
+(rule "Wi-Fi SDIO: SDIO_CMD"
+  (condition "A.NetName == 'SDIO_CMD'")
+  (constraint length (min 60.12mm) (max 60.62mm)))
+(rule "Wi-Fi SDIO: SDIO_CLK"
+  (condition "A.NetName == 'SDIO_CLK'")
+  (constraint length (min 49.45mm) (max 49.95mm)))
+(rule "Wi-Fi SDIO: SDIO_CLK_S"
+  (condition "A.NetName == 'SDIO_CLK_S'")
+  (constraint length (min 2.38mm) (max 2.88mm)))
+# HDMI
+(rule "HDMI: HDMI_0_P"
+  (condition "A.NetName == 'HDMI_0_P'")
+  (constraint length (min 27.13mm) (max 27.63mm)))
+(rule "HDMI: HDMI_0_P_CON"
+  (condition "A.NetName == 'HDMI_0_P_CON'")
+  (constraint length (min 2.58mm) (max 3.08mm)))
+(rule "HDMI: HDMI_0_N"
+  (condition "A.NetName == 'HDMI_0_N'")
+  (constraint length (min 27.38mm) (max 27.88mm)))
+(rule "HDMI: HDMI_0_N_CON"
+  (condition "A.NetName == 'HDMI_0_N_CON'")
+  (constraint length (min 2.37mm) (max 2.87mm)))
+(rule "HDMI: HDMI_1_P"
+  (condition "A.NetName == 'HDMI_1_P'")
+  (constraint length (min 25.62mm) (max 26.12mm)))
+(rule "HDMI: HDMI_1_P_CON"
+  (condition "A.NetName == 'HDMI_1_P_CON'")
+  (constraint length (min 2.41mm) (max 2.91mm)))
+(rule "HDMI: HDMI_1_N"
+  (condition "A.NetName == 'HDMI_1_N'")
+  (constraint length (min 25.67mm) (max 26.17mm)))
+(rule "HDMI: HDMI_1_N_CON"
+  (condition "A.NetName == 'HDMI_1_N_CON'")
+  (constraint length (min 2.50mm) (max 3.00mm)))
+(rule "HDMI: HDMI_2_P"
+  (condition "A.NetName == 'HDMI_2_P'")
+  (constraint length (min 24.21mm) (max 24.71mm)))
+(rule "HDMI: HDMI_2_P_CON"
+  (condition "A.NetName == 'HDMI_2_P_CON'")
+  (constraint length (min 2.62mm) (max 3.12mm)))
+(rule "HDMI: HDMI_2_N"
+  (condition "A.NetName == 'HDMI_2_N'")
+  (constraint length (min 24.41mm) (max 24.91mm)))
+(rule "HDMI: HDMI_2_N_CON"
+  (condition "A.NetName == 'HDMI_2_N_CON'")
+  (constraint length (min 2.41mm) (max 2.91mm)))
+(rule "HDMI: HDMI_CK_P"
+  (condition "A.NetName == 'HDMI_CK_P'")
+  (constraint length (min 28.00mm) (max 28.50mm)))
+(rule "HDMI: HDMI_CK_P_CON"
+  (condition "A.NetName == 'HDMI_CK_P_CON'")
+  (constraint length (min 2.37mm) (max 2.87mm)))
+(rule "HDMI: HDMI_CK_N"
+  (condition "A.NetName == 'HDMI_CK_N'")
+  (constraint length (min 27.78mm) (max 28.28mm)))
+(rule "HDMI: HDMI_CK_N_CON"
+  (condition "A.NetName == 'HDMI_CK_N_CON'")
+  (constraint length (min 2.54mm) (max 3.04mm)))
+# USB 3
+(rule "USB 3: SS_TXP"
+  (condition "A.NetName == 'SS_TXP'")
+  (constraint length (min 58.68mm) (max 59.18mm)))
+(rule "USB 3: SS_TXN"
+  (condition "A.NetName == 'SS_TXN'")
+  (constraint length (min 59.33mm) (max 59.83mm)))
+(rule "USB 3: SS_TXP_CON"
+  (condition "A.NetName == 'SS_TXP_CON'")
+  (constraint length (min 3.81mm) (max 4.31mm)))
+(rule "USB 3: SS_TXN_CON"
+  (condition "A.NetName == 'SS_TXN_CON'")
+  (constraint length (min 2.92mm) (max 3.42mm)))
+(rule "USB 3: SS_RXP"
+  (condition "A.NetName == 'SS_RXP'")
+  (constraint length (min 65.76mm) (max 66.26mm)))
+(rule "USB 3: SS_RXN"
+  (condition "A.NetName == 'SS_RXN'")
+  (constraint length (min 65.53mm) (max 66.03mm)))
+(rule "USB 3: USB3_DP"
+  (condition "A.NetName == 'USB3_DP'")
+  (constraint length (min 62.62mm) (max 63.12mm)))
+(rule "USB 3: USB3_DM"
+  (condition "A.NetName == 'USB3_DM'")
+  (constraint length (min 62.63mm) (max 63.13mm)))
+# USB 2
+(rule "USB 2: USB2_DP"
+  (condition "A.NetName == 'USB2_DP'")
+  (constraint length (min 70.51mm) (max 71.01mm)))
+(rule "USB 2: USB2_DM"
+  (condition "A.NetName == 'USB2_DM'")
+  (constraint length (min 70.64mm) (max 71.14mm)))
+# Ethernet pairs
+(rule "Ethernet pairs: MDI0_P"
+  (condition "A.NetName == 'MDI0_P'")
+  (constraint length (min 4.51mm) (max 5.01mm)))
+(rule "Ethernet pairs: MDI0_N"
+  (condition "A.NetName == 'MDI0_N'")
+  (constraint length (min 4.74mm) (max 5.24mm)))
+(rule "Ethernet pairs: MDI1_P"
+  (condition "A.NetName == 'MDI1_P'")
+  (constraint length (min 2.64mm) (max 3.14mm)))
+(rule "Ethernet pairs: MDI1_N"
+  (condition "A.NetName == 'MDI1_N'")
+  (constraint length (min 2.62mm) (max 3.12mm)))
+(rule "Ethernet pairs: MDI2_P"
+  (condition "A.NetName == 'MDI2_P'")
+  (constraint length (min 2.73mm) (max 3.23mm)))
+(rule "Ethernet pairs: MDI2_N"
+  (condition "A.NetName == 'MDI2_N'")
+  (constraint length (min 2.87mm) (max 3.37mm)))
+(rule "Ethernet pairs: MDI3_P"
+  (condition "A.NetName == 'MDI3_P'")
+  (constraint length (min 4.53mm) (max 5.03mm)))
+(rule "Ethernet pairs: MDI3_N"
+  (condition "A.NetName == 'MDI3_N'")
+  (constraint length (min 4.67mm) (max 5.17mm)))
+(rule "Ethernet pairs: TRD0_P"
+  (condition "A.NetName == 'TRD0_P'")
+  (constraint length (min 4.42mm) (max 4.92mm)))
+(rule "Ethernet pairs: TRD0_N"
+  (condition "A.NetName == 'TRD0_N'")
+  (constraint length (min 2.64mm) (max 3.14mm)))
+(rule "Ethernet pairs: TRD1_P"
+  (condition "A.NetName == 'TRD1_P'")
+  (constraint length (min 3.08mm) (max 3.58mm)))
+(rule "Ethernet pairs: TRD1_N"
+  (condition "A.NetName == 'TRD1_N'")
+  (constraint length (min 6.21mm) (max 6.71mm)))
+(rule "Ethernet pairs: TRD2_P"
+  (condition "A.NetName == 'TRD2_P'")
+  (constraint length (min 5.42mm) (max 5.92mm)))
+(rule "Ethernet pairs: TRD2_N"
+  (condition "A.NetName == 'TRD2_N'")
+  (constraint length (min 5.16mm) (max 5.66mm)))
+(rule "Ethernet pairs: TRD3_P"
+  (condition "A.NetName == 'TRD3_P'")
+  (constraint length (min 4.82mm) (max 5.32mm)))
+(rule "Ethernet pairs: TRD3_N"
+  (condition "A.NetName == 'TRD3_N'")
+  (constraint length (min 4.61mm) (max 5.11mm)))

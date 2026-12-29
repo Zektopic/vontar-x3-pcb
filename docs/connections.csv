@@ -1,108 +1,313 @@
-net,pin_count,basis,pins
-DDR_A0,9,"datasheet (DDR3 pin table), one rank assumed",U1.AE3 U2.K3 U3.K3 U4.K3 U5.K3 U6.K3 U7.K3 U8.K3 U9.K3
-DDR_A1,9,"datasheet (DDR3 pin table), one rank assumed",U1.AA5 U2.L7 U3.L7 U4.L7 U5.L7 U6.L7 U7.L7 U8.L7 U9.L7
-DDR_A10,9,"datasheet (DDR3 pin table), one rank assumed",U1.AL5 U2.H7 U3.H7 U4.H7 U5.H7 U6.H7 U7.H7 U8.H7 U9.H7
-DDR_A11,9,"datasheet (DDR3 pin table), one rank assumed",U1.AC3 U2.M7 U3.M7 U4.M7 U5.M7 U6.M7 U7.M7 U8.M7 U9.M7
-DDR_A12,9,"datasheet (DDR3 pin table), one rank assumed",U1.R1 U2.K7 U3.K7 U4.K7 U5.K7 U6.K7 U7.K7 U8.K7 U9.K7
-DDR_A13,9,"datasheet (DDR3 pin table), one rank assumed",U1.AK7 U2.N3 U3.N3 U4.N3 U5.N3 U6.N3 U7.N3 U8.N3 U9.N3
-DDR_A14,9,"datasheet (DDR3 pin table), one rank assumed",U1.AC5 U2.N7 U3.N7 U4.N7 U5.N7 U6.N7 U7.N7 U8.N7 U9.N7
-DDR_A15,9,"datasheet (DDR3 pin table), one rank assumed",U1.AA9 U2.J7 U3.J7 U4.J7 U5.J7 U6.J7 U7.J7 U8.J7 U9.J7
-DDR_A2,9,"datasheet (DDR3 pin table), one rank assumed",U1.AE1 U2.L3 U3.L3 U4.L3 U5.L3 U6.L3 U7.L3 U8.L3 U9.L3
-DDR_A3,9,"datasheet (DDR3 pin table), one rank assumed",U1.L3 U2.K2 U3.K2 U4.K2 U5.K2 U6.K2 U7.K2 U8.K2 U9.K2
-DDR_A4,9,"datasheet (DDR3 pin table), one rank assumed",U1.U3 U2.L8 U3.L8 U4.L8 U5.L8 U6.L8 U7.L8 U8.L8 U9.L8
-DDR_A5,9,"datasheet (DDR3 pin table), one rank assumed",U1.AG9 U2.L2 U3.L2 U4.L2 U5.L2 U6.L2 U7.L2 U8.L2 U9.L2
-DDR_A6,9,"datasheet (DDR3 pin table), one rank assumed",U1.U5 U2.M8 U3.M8 U4.M8 U5.M8 U6.M8 U7.M8 U8.M8 U9.M8
-DDR_A7,9,"datasheet (DDR3 pin table), one rank assumed",U1.AG7 U2.M2 U3.M2 U4.M2 U5.M2 U6.M2 U7.M2 U8.M2 U9.M2
-DDR_A8,9,"datasheet (DDR3 pin table), one rank assumed",U1.W1 U2.N8 U3.N8 U4.N8 U5.N8 U6.N8 U7.N8 U8.N8 U9.N8
-DDR_A9,9,"datasheet (DDR3 pin table), one rank assumed",U1.AG11 U2.M3 U3.M3 U4.M3 U5.M3 U6.M3 U7.M3 U8.M3 U9.M3
-DDR_BA0,9,"datasheet (DDR3 pin table), one rank assumed",U1.L5 U2.J2 U3.J2 U4.J2 U5.J2 U6.J2 U7.J2 U8.J2 U9.J2
-DDR_BA1,9,"datasheet (DDR3 pin table), one rank assumed",U1.R3 U2.K8 U3.K8 U4.K8 U5.K8 U6.K8 U7.K8 U8.K8 U9.K8
-DDR_BA2,9,"datasheet (DDR3 pin table), one rank assumed",U1.AD7 U2.J3 U3.J3 U4.J3 U5.J3 U6.J3 U7.J3 U8.J3 U9.J3
-DDR_CAS_N,9,"datasheet (DDR3 pin table), one rank assumed",U1.AD9 U2.G3 U3.G3 U4.G3 U5.G3 U6.G3 U7.G3 U8.G3 U9.G3
-DDR_CKE,9,"datasheet (DDR3 pin table), one rank assumed",U1.AJ1 U2.G9 U3.G9 U4.G9 U5.G9 U6.G9 U7.G9 U8.G9 U9.G9
-DDR_CLK,9,"datasheet (DDR3 pin table), one rank assumed",U1.AN7 U2.F7 U3.F7 U4.F7 U5.F7 U6.F7 U7.F7 U8.F7 U9.F7
-DDR_CLK_N,9,"datasheet (DDR3 pin table), one rank assumed",U1.AN9 U2.G7 U3.G7 U4.G7 U5.G7 U6.G7 U7.G7 U8.G7 U9.G7
-DDR_CS_N,9,"datasheet (DDR3 pin table), one rank assumed",U1.AG3 U2.H2 U3.H2 U4.H2 U5.H2 U6.H2 U7.H2 U8.H2 U9.H2
-DDR_ODT,9,"datasheet (DDR3 pin table), one rank assumed",U1.AJ5 U2.G1 U3.G1 U4.G1 U5.G1 U6.G1 U7.G1 U8.G1 U9.G1
-DDR_RAS_N,9,"datasheet (DDR3 pin table), one rank assumed",U1.R9 U2.F3 U3.F3 U4.F3 U5.F3 U6.F3 U7.F3 U8.F3 U9.F3
-DDR_RESET_N,9,datasheet,U1.V9 U2.N2 U3.N2 U4.N2 U5.N2 U6.N2 U7.N2 U8.N2 U9.N2
-DDR_WE_N,9,"datasheet (DDR3 pin table), one rank assumed",U1.AK11 U2.H3 U3.H3 U4.H3 U5.H3 U6.H3 U7.H3 U8.H3 U9.H3
-EMMC_1V8,6,device tree,U1.AW20 U10.C6 U10.M4 U10.N4 U10.P3 U10.P5
-EMMC_CLK,2,datasheet,U1.BE23 U10.M6
-EMMC_CMD,2,datasheet,U1.BA23 U10.M5
-EMMC_D0,2,datasheet,U1.BE11 U10.A3
-EMMC_D1,2,datasheet,U1.BA12 U10.A4
-EMMC_D2,2,datasheet,U1.BA14 U10.A5
-EMMC_D3,2,datasheet,U1.BC15 U10.B2
-EMMC_D4,2,datasheet,U1.BA16 U10.B3
-EMMC_D5,2,datasheet,U1.BC17 U10.B4
-EMMC_D6,2,datasheet,U1.BC19 U10.B5
-EMMC_D7,2,datasheet,U1.BE19 U10.B6
-EMMC_DS,2,datasheet,U1.BC21 U10.H5
-EMMC_RST_N,2,device tree,U1.AU20 U10.K5
-ETH_MDC,2,datasheet,U1.AR39 U11.13
-ETH_MDIO,2,datasheet,U1.AR37 U11.14
-ETH_RXC,2,position beside the pins + datasheet,R63.1 U1.BC43
-ETH_RXD0,2,position beside the pins + datasheet,RN8.4 U1.AW45
-ETH_RXD1,2,position beside the pins + datasheet,RN8.3 U1.AY41
-ETH_RXD2,2,position beside the pins + datasheet,RN8.2 U1.BA43
-ETH_RXD3,2,position beside the pins + datasheet,RN8.1 U1.BA45
-ETH_RXDV,2,position beside the pins + datasheet,R62.1 U1.BE45
-ETH_TXC,2,datasheet,U1.AV41 U11.20
-ETH_TXD0,2,datasheet,U1.AT41 U11.18
-ETH_TXD1,2,datasheet,U1.AM37 U11.17
-ETH_TXD2,2,datasheet,U1.AM39 U11.16
-ETH_TXD3,2,datasheet,U1.AM35 U11.15
-ETH_TXEN,2,datasheet,U1.AU43 U11.19
-GND,296,datasheet,D1.3 D1.8 D2.3 D2.8 J3.11 J3.17 J3.2 J3.5 J3.8 J4.6 J8.4 U1.A1 U1.A23 U1.A31 U1.A45 U1.A7 U1.AA20 U1.AA26 U1.AA3 U1.AC1 U1.AC13 U1.AC17 U1.AC20 U1.AC23 U1.AC26 U1.AC29 U1.AC31 U1.AC33 U1.AC37 U1.AC39 U1.AE20 U1.AE23 U1.AE43 U1.AF13 U1.AF33 U1.AG23 U1.AG5 U1.AJ13 U1.AJ17 U1.AJ3 U1.AJ33 U1.AK9 U1.AL13 U1.AL26 U1.AL3 U1.AL45 U1.AM15 U1.AM17 U1.AM29 U1.AM33 U1.AN1 U1.AN19 U1.AN21 U1.AN26 U1.AN41 U1.AR14 U1.AR29 U1.AR32 U1.AU14 U1.AU29 U1.AU32 U1.AU5 U1.AW14 U1.AW29 U1.AW43 U1.BA18 U1.BA3 U1.BA39 U1.BA7 U1.BC1 U1.BC11 U1.BC13 U1.BC23 U1.BC25 U1.BC35 U1.BC37 U1.BC45 U1.BE15 U1.BE5 U1.C15 U1.C17 U1.C19 U1.C21 U1.C33 U1.E11 U1.E17 U1.E27 U1.E35 U1.E39 U1.E43 U1.E5 U1.G11 U1.G17 U1.G3 U1.G35 U1.G45 U1.J11 U1.J17 U1.J3 U1.J35 U1.J7 U1.J9 U1.L1 U1.L17 U1.L20 U1.L37 U1.L39 U1.L41 U1.M11 U1.N20 U1.N23 U1.N26 U1.N29 U1.P17 U1.P35 U1.R11 U1.R20 U1.R23 U1.R5 U1.U13 U1.U20 U1.U23 U1.U29 U1.U31 U1.U35 U1.U41 U1.V11 U1.W20 U1.W23 U1.W26 U1.W3 U1.Y13 U1.Y17 U1.Y29 U1.Y31 U1.Y33 U1.Y35 U1.Y41 U2.A1 U2.A8 U2.B1 U2.B2 U2.B8 U2.C9 U2.D1 U2.D8 U2.D9 U2.F2 U2.F8 U2.J1 U2.J9 U2.L1 U2.L9 U2.N1 U2.N9 U3.A1 U3.A8 U3.B1 U3.B2 U3.B8 U3.C9 U3.D1 U3.D8 U3.D9 U3.F2 U3.F8 U3.J1 U3.J9 U3.L1 U3.L9 U3.N1 U3.N9 U4.A1 U4.A8 U4.B1 U4.B2 U4.B8 U4.C9 U4.D1 U4.D8 U4.D9 U4.F2 U4.F8 U4.J1 U4.J9 U4.L1 U4.L9 U4.N1 U4.N9 U5.A1 U5.A8 U5.B1 U5.B2 U5.B8 U5.C9 U5.D1 U5.D8 U5.D9 U5.F2 U5.F8 U5.J1 U5.J9 U5.L1 U5.L9 U5.N1 U5.N9 U6.A1 U6.A8 U6.B1 U6.B2 U6.B8 U6.C9 U6.D1 U6.D8 U6.D9 U6.F2 U6.F8 U6.J1 U6.J9 U6.L1 U6.L9 U6.N1 U6.N9 U7.A1 U7.A8 U7.B1 U7.B2 U7.B8 U7.C9 U7.D1 U7.D8 U7.D9 U7.F2 U7.F8 U7.J1 U7.J9 U7.L1 U7.L9 U7.N1 U7.N9 U8.A1 U8.A8 U8.B1 U8.B2 U8.B8 U8.C9 U8.D1 U8.D8 U8.D9 U8.F2 U8.F8 U8.J1 U8.J9 U8.L1 U8.L9 U8.N1 U8.N9 U9.A1 U9.A8 U9.B1 U9.B2 U9.B8 U9.C9 U9.D1 U9.D8 U9.D9 U9.F2 U9.F8 U9.J1 U9.J9 U9.L1 U9.L9 U9.N1 U9.N9 U10.A6 U10.C4 U10.E7 U10.G5 U10.H10 U10.J5 U10.K8 U10.N2 U10.N5 U10.P4 U10.P6 U11.41 U12.1 U12.20 U12.3 U12.31 U12.33 U12.36 Y1.2 Y1.4 Y2.2 Y2.4
-HDMI_0_N,4,photo (traces) + datasheet,D2.2 D2.9 RN6.2 U1.J43
-HDMI_0_N_CON,2,photo (order of the parts) + HDMI standard,J3.9 RN6.7
-HDMI_0_P,4,photo (traces) + datasheet,D2.1 D2.10 RN6.1 U1.J41
-HDMI_0_P_CON,2,photo (order of the parts) + HDMI standard,J3.7 RN6.8
-HDMI_1_N,4,photo (traces) + datasheet,D1.5 D1.6 RN5.4 U1.G43
-HDMI_1_N_CON,2,photo (order of the parts) + HDMI standard,J3.6 RN5.5
-HDMI_1_P,4,photo (traces) + datasheet,D1.4 D1.7 RN5.3 U1.E45
-HDMI_1_P_CON,2,photo (order of the parts) + HDMI standard,J3.4 RN5.6
-HDMI_2_N,4,photo (traces) + datasheet,D1.2 D1.9 RN5.2 U1.C45
-HDMI_2_N_CON,2,photo (order of the parts) + HDMI standard,J3.3 RN5.7
-HDMI_2_P,4,photo (traces) + datasheet,D1.1 D1.10 RN5.1 U1.C43
-HDMI_2_P_CON,2,photo (order of the parts) + HDMI standard,J3.1 RN5.8
-HDMI_CK_N,4,photo (traces) + datasheet,D2.5 D2.6 RN6.4 U1.L45
-HDMI_CK_N_CON,2,photo (order of the parts) + HDMI standard,J3.12 RN6.5
-HDMI_CK_P,4,photo (traces) + datasheet,D2.4 D2.7 RN6.3 U1.L43
-HDMI_CK_P_CON,2,photo (order of the parts) + HDMI standard,J3.10 RN6.6
-OSC_IN,2,datasheet,U1.AL41 Y1.1
-OSC_OUT,2,datasheet,U1.AN43 Y1.3
-PHY_AVDD10,5,position beside the pins + datasheet,L5.2 U11.21 U11.3 U11.38 U11.8
-PHY_REG_OUT,2,position beside the pins + datasheet,L5.1 U11.30
-PHY_RXC,2,position beside the pins + datasheet,R63.2 U11.27
-PHY_RXCTL,2,position beside the pins + datasheet,R62.2 U11.26
-PHY_RXD0,2,position beside the pins + datasheet,RN8.5 U11.25
-PHY_RXD1,2,position beside the pins + datasheet,RN8.6 U11.24
-PHY_RXD2,2,position beside the pins + datasheet,RN8.7 U11.23
-PHY_RXD3,2,position beside the pins + datasheet,RN8.8 U11.22
-PHY_XI,2,position beside the pins + datasheet,U11.36 Y2.1
-PHY_XO,2,position beside the pins + datasheet,U11.37 Y2.3
-SDIO_CLK,2,datasheet + usual module layout,U1.BE39 U12.17
-SDIO_CMD,2,datasheet + usual module layout,U1.BE41 U12.16
-SDIO_D0,2,datasheet + usual module layout,U1.BA35 U12.18
-SDIO_D1,2,datasheet + usual module layout,U1.BE35 U12.19
-SDIO_D2,2,datasheet + usual module layout,U1.BA37 U12.14
-SDIO_D3,2,datasheet + usual module layout,U1.BC39 U12.15
-SD_CD_N,2,device tree,J4.9 U1.C25
-SD_CLK,2,datasheet + standard card geometry,J4.5 U1.E23
-SD_CMD,2,datasheet + standard card geometry,J4.3 U1.E21
-SD_D0,2,datasheet + standard card geometry,J4.7 U1.C23
-SD_D1,2,datasheet + standard card geometry,J4.8 U1.E25
-SD_D2,2,datasheet + standard card geometry,J4.1 U1.E19
-SD_D3,2,datasheet + standard card geometry,J4.2 U1.A19
-UART_AO_RX,2,issue text + datasheet,J8.2 U1.AJ41
-UART_AO_TX,2,issue text + datasheet,J8.3 U1.AJ43
-VDDAO_3V3,9,device tree,J8.1 U1.G29 U10.E6 U10.F5 U10.J10 U10.K9 U11.11 U11.29 U11.40
-VDDCPU,9,datasheet,U1.AG20 U1.AJ20 U1.AJ23 U1.AL20 U1.AL23 U1.AN23 U1.AR26 U1.AU26 U1.AW26
-VDDIO_AO1V8,3,datasheet + device tree,U1.AA23 U1.AJ39 U1.R31
-VDD_DDR,113,datasheet,U1.AF15 U1.AJ15 U1.G14 U1.J14 U1.L14 U1.P13 U1.P15 U1.U15 U1.Y15 U2.A2 U2.A9 U2.B9 U2.C1 U2.D7 U2.E2 U2.E9 U2.G2 U2.G8 U2.K1 U2.K9 U2.M1 U2.M9 U3.A2 U3.A9 U3.B9 U3.C1 U3.D7 U3.E2 U3.E9 U3.G2 U3.G8 U3.K1 U3.K9 U3.M1 U3.M9 U4.A2 U4.A9 U4.B9 U4.C1 U4.D7 U4.E2 U4.E9 U4.G2 U4.G8 U4.K1 U4.K9 U4.M1 U4.M9 U5.A2 U5.A9 U5.B9 U5.C1 U5.D7 U5.E2 U5.E9 U5.G2 U5.G8 U5.K1 U5.K9 U5.M1 U5.M9 U6.A2 U6.A9 U6.B9 U6.C1 U6.D7 U6.E2 U6.E9 U6.G2 U6.G8 U6.K1 U6.K9 U6.M1 U6.M9 U7.A2 U7.A9 U7.B9 U7.C1 U7.D7 U7.E2 U7.E9 U7.G2 U7.G8 U7.K1 U7.K9 U7.M1 U7.M9 U8.A2 U8.A9 U8.B9 U8.C1 U8.D7 U8.E2 U8.E9 U8.G2 U8.G8 U8.K1 U8.K9 U8.M1 U8.M9 U9.A2 U9.A9 U9.B9 U9.C1 U9.D7 U9.E2 U9.E9 U9.G2 U9.G8 U9.K1 U9.K9 U9.M1 U9.M9
-VDD_EE,11,datasheet,U1.AE26 U1.AF17 U1.AF29 U1.AF31 U1.AG26 U1.AJ26 U1.AJ29 U1.AJ31 U1.AM31 U1.U17 U1.U26
-WIFI_LX,2,position beside the pins,L6.1 U12.21
-WIFI_VIN_LDO,2,position beside the pins,L6.2 U12.23
-WL_REG_ON,2,device tree + usual module layout,U1.BE43 U12.12
+net,pin_count,whose,source,pins
+5V_USB,6,ours,our choice,C159.1 CE2.1 Q1.3 R23.1 R114.2 R145.2
+ANT,2,ours,our choice,J11.1 R104.2
+ANT_M,2,ours,our choice,R104.1 U12.2
+AUD_LC,2,ours,our choice,C221.1 R15.1
+AUD_LP,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C221.2 U1.W43
+AUD_RC,2,ours,our choice,C242.1 R20.2
+AUD_REFP,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C219.2 U1.U37
+AUD_RP,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C242.2 U1.AA43
+AUD_VMID,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C223.2 U1.U39
+AVDD0V8_HDMI,4,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C211.2 C212.2 R149.1 U1.R28
+AV_CVBS,2,ours,"our choice, jack pin order to be checked",J2.1 R16.2
+AV_L,4,ours,"our choice, jack pin order to be checked",C26.1 J2.4 R14.2 R15.2
+AV_R,4,ours,"our choice, jack pin order to be checked",C28.1 J2.3 R19.1 R20.1
+BS_3V3,2,from the named source,SY8113B datasheet,C172.2 U15.1
+BS_CPU,2,from the named source,SY8113B datasheet,C131.2 U18.1
+BS_DDR,2,from the named source,SY8113B datasheet,C193.1 U19.1
+BS_EE,2,from the named source,SY8113B datasheet,C109.1 U17.1
+BT_CTS_N,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BA29 U12.44
+BT_PCM_CLK,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.AR35 U12.26
+BT_PCM_IN,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.AW35 U12.27
+BT_PCM_OUT,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.AU35 U12.25
+BT_PCM_SYNC,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.AW32 U12.28
+BT_RST_N,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BC33 U12.34
+BT_RTS_N,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BC31 U12.41
+BT_RXD,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BE31 U12.43
+BT_TXD,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BA31 U12.42
+CEC_CON,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),J3.13 Q3.3
+CEC_S,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),Q3.2 R113.1 R115.1
+CHASSIS_CT,5,from the named source,75 ohm common-mode termination,C175.2 R121.1 R126.2 R127.2 R128.2
+CVBS,3,from the named source,S905X3 public datasheet,R16.1 R57.1 U1.AC45
+CVBS_COMP,2,partly ours,"S905X3 public datasheet, capacitor value ours",C215.2 U1.AC35
+CVBS_RSET,2,from the named source,"Khadas VIM3 V15 schematic, 562 ohm",R151.1 U1.Y39
+CVBS_VREF,2,partly ours,"S905X3 public datasheet, capacitor value ours",C216.1 U1.Y37
+DC_5V,43,ours,our choice,C17.1 C18.1 C19.1 C22.1 C24.1 C25.1 C29.1 C30.1 C31.1 C46.1 C47.2 C51.1 C52.1 C78.2 C93.1 C94.1 C98.1 C100.1 C101.1 C111.1 C113.1 C115.2 C116.1 C156.2 C158.2 C177.2 C226.1 C231.1 C250.1 C251.2 C297.2 CE1.1 D3.1 J9.1 Q1.2 R25.1 R73.1 R107.1 U15.5 U17.5 U18.5 U19.5 U20.6
+DDC_SCL,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),J3.15 R7.1 R8.2
+DDC_SDA,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),J3.16 R9.1 R10.2
+DDR_A0,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN11.5 RN14.4 U1.AE3 U2.K3 U3.K3 U4.K3 U5.K3 U6.K3 U7.K3 U8.K3 U9.K3
+DDR_A1,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN1.3 RN10.6 U1.AA5 U2.L7 U3.L7 U4.L7 U5.L7 U6.L7 U7.L7 U8.L7 U9.L7
+DDR_A10,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN3.2 RN12.5 U1.AL5 U2.H7 U3.H7 U4.H7 U5.H7 U6.H7 U7.H7 U8.H7 U9.H7
+DDR_A11,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN10.8 RN13.2 U1.AC3 U2.M7 U3.M7 U4.M7 U5.M7 U6.M7 U7.M7 U8.M7 U9.M7
+DDR_A12,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN2.3 RN11.6 U1.R1 U2.K7 U3.K7 U4.K7 U5.K7 U6.K7 U7.K7 U8.K7 U9.K7
+DDR_A13,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN7.3 RN9.5 U1.AK7 U2.N3 U3.N3 U4.N3 U5.N3 U6.N3 U7.N3 U8.N3 U9.N3
+DDR_A14,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN9.6 RN13.4 U1.AC5 U2.N7 U3.N7 U4.N7 U5.N7 U6.N7 U7.N7 U8.N7 U9.N7
+DDR_A15,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN12.7 RN14.3 U1.AA9 U2.J7 U3.J7 U4.J7 U5.J7 U6.J7 U7.J7 U8.J7 U9.J7
+DDR_A2,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN1.4 RN10.5 U1.AE1 U2.L3 U3.L3 U4.L3 U5.L3 U6.L3 U7.L3 U8.L3 U9.L3
+DDR_A3,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN2.2 RN11.7 U1.L3 U2.K2 U3.K2 U4.K2 U5.K2 U6.K2 U7.K2 U8.K2 U9.K2
+DDR_A4,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN1.2 RN10.7 U1.U3 U2.L8 U3.L8 U4.L8 U5.L8 U6.L8 U7.L8 U8.L8 U9.L8
+DDR_A5,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN1.1 RN17.8 U1.AG9 U2.L2 U3.L2 U4.L2 U5.L2 U6.L2 U7.L2 U8.L2 U9.L2
+DDR_A6,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN13.3 RN17.5 U1.U5 U2.M8 U3.M8 U4.M8 U5.M8 U6.M8 U7.M8 U8.M8 U9.M8
+DDR_A7,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN7.4 RN17.6 U1.AG7 U2.M2 U3.M2 U4.M2 U5.M2 U6.M2 U7.M2 U8.M2 U9.M2
+DDR_A8,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN7.2 RN9.7 U1.W1 U2.N8 U3.N8 U4.N8 U5.N8 U6.N8 U7.N8 U8.N8 U9.N8
+DDR_A9,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN13.1 RN17.7 U1.AG11 U2.M3 U3.M3 U4.M3 U5.M3 U6.M3 U7.M3 U8.M3 U9.M3
+DDR_BA0,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN2.4 RN12.8 U1.L5 U2.J2 U3.J2 U4.J2 U5.J2 U6.J2 U7.J2 U8.J2 U9.J2
+DDR_BA1,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN2.1 RN11.8 U1.R3 U2.K8 U3.K8 U4.K8 U5.K8 U6.K8 U7.K8 U8.K8 U9.K8
+DDR_BA2,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN3.1 RN12.6 U1.AD7 U2.J3 U3.J3 U4.J3 U5.J3 U6.J3 U7.J3 U8.J3 U9.J3
+DDR_CAS_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN4.3 RN19.5 U1.AD9 U2.G3 U3.G3 U4.G3 U5.G3 U6.G3 U7.G3 U8.G3 U9.G3
+DDR_CKE,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN4.1 RN18.7 U1.AJ1 U2.G9 U3.G9 U4.G9 U5.G9 U6.G9 U7.G9 U8.G9 U9.G9
+DDR_CK_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN14.2 RN19.7 U1.AN9 U2.G7 U3.G7 U4.G7 U5.G7 U6.G7 U7.G7 U8.G7 U9.G7
+DDR_CK_P,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN14.1 RN19.8 U1.AN7 U2.F7 U3.F7 U4.F7 U5.F7 U6.F7 U7.F7 U8.F7 U9.F7
+DDR_CS_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN3.3 RN18.5 U1.AG3 U2.H2 U3.H2 U4.H2 U5.H2 U6.H2 U7.H2 U8.H2 U9.H2
+DDR_DM0,3,from the named source,S905X3 public datasheet,U1.AU12 U5.B7 U9.B7
+DDR_DM1,3,from the named source,S905X3 public datasheet,U1.AU9 U4.B7 U8.B7
+DDR_DM2,3,from the named source,S905X3 public datasheet,U1.M9 U3.B7 U7.B7
+DDR_DM3,3,from the named source,S905X3 public datasheet,U1.E7 U2.B7 U6.B7
+DDR_DQ0,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BE7 U5.C7
+DDR_DQ1,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BA9 U5.C8
+DDR_DQ10,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BA1 U8.C2
+DDR_DQ11,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AW3 U8.B3
+DDR_DQ12,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AR5 U8.C7
+DDR_DQ13,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AR3 U4.B3
+DDR_DQ14,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AN5 U8.C8
+DDR_DQ15,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AN3 U4.C2
+DDR_DQ16,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.A5 U7.C8
+DDR_DQ17,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C5 U3.C7
+DDR_DQ18,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.A3 U3.C2
+DDR_DQ19,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C3 U7.C7
+DDR_DQ2,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BC9 U9.C2
+DDR_DQ20,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.J5 U3.C8
+DDR_DQ21,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C1 U3.B3
+DDR_DQ22,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.G1 U7.B3
+DDR_DQ23,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.M7 U7.C2
+DDR_DQ24,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.E15 U6.C8
+DDR_DQ25,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.A15 U2.C2
+DDR_DQ26,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C13 U2.B3
+DDR_DQ27,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.E13 U6.C7
+DDR_DQ28,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C9 U6.C2
+DDR_DQ29,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.E9 U2.C7
+DDR_DQ3,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BC7 U9.C7
+DDR_DQ30,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.G9 U6.B3
+DDR_DQ31,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.C7 U2.C8
+DDR_DQ4,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AW9 U9.B3
+DDR_DQ5,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BE1 U5.C2
+DDR_DQ6,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BC3 U9.C8
+DDR_DQ7,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.BA5 U5.B3
+DDR_DQ8,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AW5 U4.C8
+DDR_DQ9,2,partly ours,S905X3 public datasheet; order inside the byte is ours,U1.AT7 U4.C7
+DDR_DQS0_N,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.BC5 U5.D3 U9.D3
+DDR_DQS0_P,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.BE3 U5.C3 U9.C3
+DDR_DQS1_N,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.AU3 U4.D3 U8.D3
+DDR_DQS1_P,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.AU1 U4.C3 U8.C3
+DDR_DQS2_N,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.E3 U3.D3 U7.D3
+DDR_DQS2_P,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.G5 U3.C3 U7.C3
+DDR_DQS3_N,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.C11 U2.D3 U6.D3
+DDR_DQS3_P,3,from the named source,S905X3 public datasheet; both 4-bit chips of the byte share its strobe,U1.A11 U2.C3 U6.C3
+DDR_ODT,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN4.2 RN18.8 U1.AJ5 U2.G1 U3.G1 U4.G1 U5.G1 U6.G1 U7.G1 U8.G1 U9.G1
+DDR_PVREF,2,from the named source,S905X3 public datasheet,C200.2 U1.AA11
+DDR_PZQ,2,from the named source,S905X3 public datasheet,R147.1 U1.AD11
+DDR_RAS_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN4.4 RN19.6 U1.R9 U2.F3 U3.F3 U4.F3 U5.F3 U6.F3 U7.F3 U8.F3 U9.F3
+DDR_RST_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,C199.2 R131.2 U1.V9 U2.N2 U3.N2 U4.N2 U5.N2 U6.N2 U7.N2 U8.N2 U9.N2
+DDR_WE_N,11,from the named source,S905X3 public datasheet; Micron 4Gb DDR3L datasheet,RN3.4 RN18.6 U1.AK11 U2.H3 U3.H3 U4.H3 U5.H3 U6.H3 U7.H3 U8.H3 U9.H3
+DISP_DIG1,2,partly ours,TM1650 datasheet; display pin order ours,DS1.1 U13.1
+DISP_DIG2,2,partly ours,TM1650 datasheet; display pin order ours,DS1.2 U13.5
+DISP_DIG3,2,partly ours,TM1650 datasheet; display pin order ours,DS1.3 U13.6
+DISP_DIG4,2,partly ours,TM1650 datasheet; display pin order ours,DS1.4 U13.7
+DISP_SEGA,2,partly ours,TM1650 datasheet; display pin order ours,DS1.5 U13.8
+DISP_SEGB,2,partly ours,TM1650 datasheet; display pin order ours,DS1.12 U13.9
+DISP_SEGC,2,partly ours,TM1650 datasheet; display pin order ours,DS1.11 U13.11
+DISP_SEGD,2,partly ours,TM1650 datasheet; display pin order ours,DS1.10 U13.12
+DISP_SEGDP,2,partly ours,TM1650 datasheet; display pin order ours,DS1.6 U13.16
+DISP_SEGE,2,partly ours,TM1650 datasheet; display pin order ours,DS1.9 U13.13
+DISP_SEGF,2,partly ours,TM1650 datasheet; display pin order ours,DS1.8 U13.14
+DISP_SEGG,2,partly ours,TM1650 datasheet; display pin order ours,DS1.7 U13.15
+EMMC_1V8,16,ours,our choice,C237.2 C263.1 C266.2 C284.1 C285.1 R171.2 R173.2 R174.1 TP1.1 U1.AW20 U10.C6 U10.M4 U10.N4 U10.P3 U10.P5 U21.5
+EMMC_CLK,2,from the named source,S905X3 public datasheet; 22 ohm in series,R163.2 U10.M6
+EMMC_CLK_S,2,from the named source,S905X3 public datasheet,R163.1 U1.BE23
+EMMC_CMD,3,from the named source,S905X3 public datasheet,R174.2 U1.BA23 U10.M5
+EMMC_D0,3,from the named source,S905X3 public datasheet,R173.1 U1.BE11 U10.A3
+EMMC_D1,2,from the named source,S905X3 public datasheet,U1.BA12 U10.A4
+EMMC_D2,2,from the named source,S905X3 public datasheet,U1.BA14 U10.A5
+EMMC_D3,2,from the named source,S905X3 public datasheet,U1.BC15 U10.B2
+EMMC_D4,2,from the named source,S905X3 public datasheet,U1.BA16 U10.B3
+EMMC_D5,2,from the named source,S905X3 public datasheet,U1.BC17 U10.B4
+EMMC_D6,2,from the named source,S905X3 public datasheet,U1.BC19 U10.B5
+EMMC_D7,2,from the named source,S905X3 public datasheet,U1.BE19 U10.B6
+EMMC_DS,3,from the named source,S905X3 public datasheet,R172.1 U1.BC21 U10.H5
+EMMC_RST_N,3,from the named source,Linux device tree,R171.1 U1.AU20 U10.K5
+EMMC_VDDI,2,from the named source,JEDEC eMMC,C264.2 U10.C2
+ENET_EXTRES,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R133.2 U1.J26
+EN_3V3,3,ours,our choice,C48.2 R25.2 U15.4
+EN_DDR,2,ours,our choice,R161.1 U19.4
+EN_EE,2,ours,our choice,R73.2 U17.4
+ETH_INT,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R64.2 U1.AR45
+ETH_MDC,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AR39 U11.13
+ETH_MDIO,3,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R138.1 U1.AR37 U11.14
+ETH_RST_N,4,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C72.2 R137.1 U1.AR43 U11.12
+ETH_RXC,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R63.1 U1.BC43
+ETH_RXD0,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),RN8.4 U1.AW45
+ETH_RXD1,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),RN8.3 U1.AY41
+ETH_RXD2,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),RN8.2 U1.BA43
+ETH_RXD3,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),RN8.1 U1.BA45
+ETH_RXDV,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R62.1 U1.BE45
+ETH_TXC,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R164.1 U1.AV41
+ETH_TXD0,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AT41 U11.18
+ETH_TXD1,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AM37 U11.17
+ETH_TXD2,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AM39 U11.16
+ETH_TXD3,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AM35 U11.15
+ETH_TXEN,2,from the named source,S905X3 public datasheet; Hardkernel ODROID-C4 rev 1.0 schematic (same chip),U1.AU43 U11.19
+FB_3V3,4,partly ours,"SY8113B datasheet, values ours",C65.1 R27.1 R28.1 U15.3
+FB_CPU,5,partly ours,"SY8113B datasheet, values ours",C132.2 R86.2 R87.2 R88.2 U18.3
+FB_DDR,4,partly ours,"SY8113B datasheet, values ours",C49.1 R44.1 R45.1 U19.3
+FB_EE,5,partly ours,"SY8113B datasheet, values ours",C110.2 R59.2 R71.2 R72.2 U17.3
+GND,635,ours,our choice,C1.1 C2.1 C3.1 C4.1 C5.1 C6.1 C7.2 C8.2 C9.2 C10.2 C11.2 C12.2 C13.2 C14.2 C15.2 C16.2 C17.2 C19.2 C20.2 C21.1 C22.2 C23.2 C24.2 C25.2 C26.2 C27.1 C28.2 C29.2 C30.2 C31.2 C32.1 C33.2 C34.1 C35.2 C36.2 C37.2 C38.2 C39.1 C40.1 C41.2 C42.1 C44.2 C45.2 C46.2 C47.1 C48.1 C50.2 C51.2 C52.2 C53.2 C54.2 C55.2 C56.1 C57.1 C61.1 C62.1 C63.2 C64.1 C66.2 C67.1 C68.2 C69.1 C70.2 C71.1 C72.1 C74.2 C75.2 C76.2 C77.2 C78.1 C79.1 C80.2 C81.1 C82.2 C83.1 C84.1 C85.2 C86.2 C87.1 C89.1 C90.2 C91.2 C92.1 C93.2 C94.2 C95.1 C96.2 C97.1 C98.2 C99.2 C100.2 C101.2 C102.1 C103.1 C104.1 C105.2 C106.1 C107.1 C108.2 C111.2 C112.2 C113.2 C114.2 C115.1 C116.2 C117.1 C118.1 C119.2 C120.2 C121.2 C122.2 C123.2 C124.1 C125.1 C126.2 C127.2 C128.2 C129.2 C130.2 C133.1 C134.2 C135.1 C136.1 C137.1 C138.1 C139.1 C140.1 C141.1 C142.2 C143.2 C144.1 C145.1 C146.1 C147.1 C148.2 C149.2 C150.1 C152.2 C153.1 C154.1 C155.1 C156.1 C157.2 C158.1 C159.2 C160.2 C161.2 C162.2 C163.2 C164.2 C165.1 C166.1 C168.1 C169.1 C170.2 C171.2 C173.2 C174.1 C175.1 C177.1 C178.2 C179.2 C180.2 C181.1 C183.1 C185.1 C186.2 C187.2 C188.2 C189.2 C190.2 C191.1 C194.1 C195.1 C197.2 C198.2 C199.1 C200.1 C201.1 C202.2 C203.1 C204.2 C205.2 C206.2 C207.1 C208.2 C209.1 C210.1 C211.1 C212.1 C213.1 C214.2 C216.2 C217.2 C218.1 C219.1 C220.2 C222.1 C223.1 C224.1 C225.1 C226.2 C227.1 C228.1 C229.2 C231.2 C232.1 C233.1 C234.1 C235.1 C236.2 C237.1 C238.2 C239.1 C240.1 C241.1 C243.2 C244.1 C245.1 C246.1 C247.2 C248.2 C249.2 C250.2 C251.1 C252.2 C253.2 C254.1 C255.1 C256.2 C257.1 C258.1 C259.1 C260.1 C261.2 C262.2 C263.2 C264.1 C265.2 C266.1 C267.1 C268.1 C269.1 C270.1 C271.2 C272.1 C273.1 C274.2 C275.2 C276.1 C277.1 C278.1 C279.1 C280.2 C281.1 C282.2 C283.1 C284.2 C285.2 C286.1 C287.1 C288.2 C289.2 C290.1 C291.2 C292.2 C293.2 C294.1 C295.2 C296.1 C297.1 C298.1 CE1.2 CE2.2 D1.3 D1.8 D2.3 D2.8 D3.2 D6.3 D6.8 J1.SH J2.2 J3.SH J3.2 J3.5 J3.8 J3.11 J3.17 J4.6 J4.SH J5.SH J5.4 J5.7 J6.SH J6.4 J7.SH J7.1 J8.4 J9.2 J9.3 J11.2 Q2.2 Q4.1 Q5.2 Q6.2 R12.1 R14.1 R19.2 R24.2 R28.2 R45.2 R47.1 R56.2 R57.2 R59.1 R67.1 R84.2 R87.1 R97.1 R106.1 R116.1 R131.1 R133.1 R134.2 R135.2 R142.2 R143.1 R146.1 R147.2 R148.1 R150.1 R151.2 R156.1 R162.1 R170.1 R172.2 R186.2 SW1.3 SW1.2 U1.A1 U1.A7 U1.E5 U1.G3 U1.J3 U1.J7 U1.J9 U1.L1 U1.R5 U1.W3 U1.A23 U1.A31 U1.A45 U1.AA3 U1.AC1 U1.AG5 U1.AJ3 U1.AK9 U1.AL3 U1.AN1 U1.AU5 U1.BA3 U1.BA7 U1.BC1 U1.BE5 U1.C15 U1.C17 U1.C19 U1.C21 U1.C33 U1.E11 U1.E17 U1.E27 U1.E35 U1.E39 U1.E43 U1.G11 U1.G17 U1.G35 U1.G45 U1.J11 U1.J17 U1.J35 U1.L17 U1.L20 U1.L37 U1.L39 U1.L41 U1.M11 U1.N20 U1.N23 U1.N26 U1.N29 U1.P17 U1.P35 U1.R11 U1.R20 U1.R23 U1.U13 U1.U20 U1.U23 U1.U29 U1.U31 U1.U35 U1.V11 U1.W20 U1.W23 U1.W26 U1.Y13 U1.Y17 U1.Y29 U1.Y31 U1.Y33 U1.Y35 U1.Y41 U1.AA20 U1.AA26 U1.AC13 U1.AC17 U1.AC20 U1.AC23 U1.AC26 U1.AC29 U1.AC31 U1.AC33 U1.AC37 U1.AE20 U1.AE23 U1.AE43 U1.AF13 U1.AF33 U1.AG23 U1.AJ13 U1.AJ17 U1.AJ33 U1.AL13 U1.AL26 U1.AL45 U1.AM15 U1.AM17 U1.AM29 U1.AM33 U1.AN19 U1.AN21 U1.AN26 U1.AN41 U1.AR14 U1.AR29 U1.AR32 U1.AU14 U1.AU29 U1.AU32 U1.AW14 U1.AW29 U1.AW43 U1.BA18 U1.BA39 U1.BC11 U1.BC13 U1.BC23 U1.BC25 U1.BC35 U1.BC37 U1.BC45 U1.BE15 U1.U41 U1.AC39 U2.A1 U2.A8 U2.B1 U2.D8 U2.F2 U2.F8 U2.J1 U2.J9 U2.L1 U2.L9 U2.N1 U2.N9 U2.B2 U2.B8 U2.C9 U2.D1 U2.D9 U3.A1 U3.A8 U3.B1 U3.D8 U3.F2 U3.F8 U3.J1 U3.J9 U3.L1 U3.L9 U3.N1 U3.N9 U3.B2 U3.B8 U3.C9 U3.D1 U3.D9 U4.A1 U4.A8 U4.B1 U4.D8 U4.F2 U4.F8 U4.J1 U4.J9 U4.L1 U4.L9 U4.N1 U4.N9 U4.B2 U4.B8 U4.C9 U4.D1 U4.D9 U5.A1 U5.A8 U5.B1 U5.D8 U5.F2 U5.F8 U5.J1 U5.J9 U5.L1 U5.L9 U5.N1 U5.N9 U5.B2 U5.B8 U5.C9 U5.D1 U5.D9 U6.A1 U6.A8 U6.B1 U6.D8 U6.F2 U6.F8 U6.J1 U6.J9 U6.L1 U6.L9 U6.N1 U6.N9 U6.B2 U6.B8 U6.C9 U6.D1 U6.D9 U7.A1 U7.A8 U7.B1 U7.D8 U7.F2 U7.F8 U7.J1 U7.J9 U7.L1 U7.L9 U7.N1 U7.N9 U7.B2 U7.B8 U7.C9 U7.D1 U7.D9 U8.A1 U8.A8 U8.B1 U8.D8 U8.F2 U8.F8 U8.J1 U8.J9 U8.L1 U8.L9 U8.N1 U8.N9 U8.B2 U8.B8 U8.C9 U8.D1 U8.D9 U9.A1 U9.A8 U9.B1 U9.D8 U9.F2 U9.F8 U9.J1 U9.J9 U9.L1 U9.L9 U9.N1 U9.N9 U9.B2 U9.B8 U9.C9 U9.D1 U9.D9 U10.A6 U10.E7 U10.K8 U10.G5 U10.H10 U10.J5 U10.C4 U10.N2 U10.N5 U10.P4 U10.P6 U11.41 U12.1 U12.3 U12.20 U12.31 U12.33 U12.36 U13.4 U14.2 U15.2 U16.2 U17.2 U18.2 U19.2 U20.2 U20.9 U21.2 Y1.2 Y1.4 Y2.2 Y2.4
+HDMI_0_N,4,from the named source,photos (traces) and S905X3 public datasheet,D2.2 D2.9 RN6.2 U1.J43
+HDMI_0_N_CON,2,from the named source,photos and the HDMI pin order,J3.9 RN6.7
+HDMI_0_P,4,from the named source,photos (traces) and S905X3 public datasheet,D2.1 D2.10 RN6.1 U1.J41
+HDMI_0_P_CON,2,from the named source,photos and the HDMI pin order,J3.7 RN6.8
+HDMI_1_N,4,from the named source,photos (traces) and S905X3 public datasheet,D1.5 D1.6 RN5.4 U1.G43
+HDMI_1_N_CON,2,from the named source,photos and the HDMI pin order,J3.6 RN5.5
+HDMI_1_P,4,from the named source,photos (traces) and S905X3 public datasheet,D1.4 D1.7 RN5.3 U1.E45
+HDMI_1_P_CON,2,from the named source,photos and the HDMI pin order,J3.4 RN5.6
+HDMI_2_N,4,from the named source,photos (traces) and S905X3 public datasheet,D1.2 D1.9 RN5.2 U1.C45
+HDMI_2_N_CON,2,from the named source,photos and the HDMI pin order,J3.3 RN5.7
+HDMI_2_P,4,from the named source,photos (traces) and S905X3 public datasheet,D1.1 D1.10 RN5.1 U1.C43
+HDMI_2_P_CON,2,from the named source,photos and the HDMI pin order,J3.1 RN5.8
+HDMI_5V,6,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C21.2 J3.18 Q3.1 R7.2 R9.2 R114.1
+HDMI_CEC,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R115.2 U1.N43
+HDMI_CEXT,2,from the named source,S905X3 public datasheet,C217.1 U1.J38
+HDMI_CK_N,4,from the named source,photos (traces) and S905X3 public datasheet,D2.5 D2.6 RN6.4 U1.L45
+HDMI_CK_N_CON,2,from the named source,photos and the HDMI pin order,J3.12 RN6.5
+HDMI_CK_P,4,from the named source,photos (traces) and S905X3 public datasheet,D2.4 D2.7 RN6.3 U1.L43
+HDMI_CK_P_CON,2,from the named source,photos and the HDMI pin order,J3.10 RN6.6
+HDMI_HPD,4,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C23.1 R11.1 R12.2 U1.R45
+HDMI_REXT,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R148.2 U1.G38
+HDMI_SCL,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R8.1 U1.N41
+HDMI_SDA,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R10.1 U1.R43
+HPD_CON,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),J3.19 R11.2
+IR_IN,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R196.2 U1.AR20 U14.1
+IR_VCC,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C296.2 R197.2 U14.3
+KEY_ADC,4,ours,our choice,C27.2 R17.2 SW1.1 U1.AC43
+LED1_A,2,ours,our choice,D4.1 R194.2
+LED1_K,3,ours,our choice,D4.2 J10.1 Q5.3
+LED2_A,2,ours,our choice,D5.1 R192.2
+LED2_K,3,ours,our choice,D5.2 J10.3 Q6.3
+LED_COM,2,ours,our choice,J10.2 R191.2
+LED_SCL,3,ours,our choice,R101.1 U1.J20 U13.2
+LED_SDA,3,ours,our choice,R100.1 U1.G20 U13.3
+LX_3V3,3,from the named source,SY8113B datasheet,C172.1 L1.1 U15.6
+LX_CPU,3,from the named source,SY8113B datasheet,C131.1 L3.1 U18.6
+LX_DDR,3,from the named source,SY8113B datasheet,C193.2 L4.1 U19.6
+LX_EE,3,from the named source,SY8113B datasheet,C109.2 L2.1 U17.6
+MCT0,2,from the named source,75 ohm common-mode termination,R121.2 T1.24
+MCT1,2,from the named source,75 ohm common-mode termination,R126.1 T1.21
+MCT2,2,from the named source,75 ohm common-mode termination,R127.1 T1.18
+MCT3,2,from the named source,75 ohm common-mode termination,R128.1 T1.15
+MDI0_N,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.11 U11.2
+MDI0_P,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.12 U11.1
+MDI1_N,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.8 U11.5
+MDI1_P,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.9 U11.4
+MDI2_N,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.5 U11.7
+MDI2_P,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.6 U11.6
+MDI3_N,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.2 U11.10
+MDI3_P,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip); pinning of the 24-pin GST5009 / H5007 family,T1.3 U11.9
+MDI_CT,6,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C186.1 C188.1 T1.1 T1.4 T1.7 T1.10
+OSC_IN,3,from the named source,S905X3 public datasheet,C246.2 U1.AL41 Y1.1
+OSC_OUT,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C104.2 R169.1 Y1.3
+OSC_XO,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R169.2 U1.AN43
+OTG_ID,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R150.2 U1.E41
+OTG_VBUS,4,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C214.1 R48.1 R135.1 U1.G32
+PHY_AVDD10,9,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C74.1 C173.1 C174.2 C187.1 C189.1 R52.1 U11.3 U11.8 U11.38
+PHY_AVDD33,10,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C67.2 C69.2 C70.1 C71.2 C76.1 C190.1 C191.2 R141.2 U11.11 U11.40
+PHY_DVDD10,5,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C96.1 C227.2 L5.2 R52.2 U11.21
+PHY_INT,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R64.1 R157.1 U11.31
+PHY_LED0,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R53.1 U11.32
+PHY_LED1,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R142.1 U11.33
+PHY_LED2,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R144.2 U11.34
+PHY_REG_OUT,2,from the named source,RTL8211F datasheet,L5.1 U11.30
+PHY_RSET,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R143.2 U11.39
+PHY_RXC,2,from the named source,photos: resistor beside the pins,R63.2 U11.27
+PHY_RXCTL,2,from the named source,photos: resistor beside the pins,R62.2 U11.26
+PHY_RXD0,3,from the named source,photos: array beside the pins,R156.2 RN8.5 U11.25
+PHY_RXD1,3,from the named source,photos: array beside the pins,R158.2 RN8.6 U11.24
+PHY_RXD2,3,from the named source,photos: array beside the pins,R139.1 RN8.7 U11.23
+PHY_RXD3,2,from the named source,photos: array beside the pins,RN8.8 U11.22
+PHY_TXC,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R164.2 U11.20
+PHY_XI,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C75.1 U11.36 Y2.1
+PHY_XO,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R65.1 U11.37
+PHY_XO_Y,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C77.1 R65.2 Y2.3
+PWM_CPU,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip) and the Linux device tree,R61.2 R89.2 U1.BC27
+PWM_CPU_F,3,partly ours,"Hardkernel ODROID-C4 rev 1.0 schematic (same chip), values ours",C112.1 R88.1 R89.1
+PWM_EE,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R60.1 U1.BE27
+PWM_EE_F,3,partly ours,"Hardkernel ODROID-C4 rev 1.0 schematic (same chip), values ours",C107.2 R60.2 R72.1
+PWR_LED,3,ours,our choice,Q6.1 R193.1 U1.AG43
+RESET_N,4,from the named source,S905X3 public datasheet; supervisor as on Khadas VIM3,C220.1 Q4.2 TP2.1 U1.AJ37
+SDIO_CLK,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,R165.2 U12.17
+SDIO_CLK_S,2,from the named source,S905X3 public datasheet,R165.1 U1.BE39
+SDIO_CMD,3,partly ours,S905X3 public datasheet; usual 44-pin module layout,R185.1 U1.BE41 U12.16
+SDIO_D0,3,partly ours,S905X3 public datasheet; usual 44-pin module layout,R183.1 U1.BA35 U12.18
+SDIO_D1,3,partly ours,S905X3 public datasheet; usual 44-pin module layout,R182.1 U1.BE35 U12.19
+SDIO_D2,3,partly ours,S905X3 public datasheet; usual 44-pin module layout,R92.1 U1.BA37 U12.14
+SDIO_D3,3,partly ours,S905X3 public datasheet; usual 44-pin module layout,R184.1 U1.BC39 U12.15
+SD_CD_N,3,from the named source,Linux device tree,J4.9 R78.2 U1.C25
+SD_CLK,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),J4.5 R132.1
+SD_CLK_S,2,from the named source,S905X3 public datasheet,R132.2 U1.E23
+SD_CMD,3,from the named source,S905X3 public datasheet,J4.3 R81.1 U1.E21
+SD_D0,3,from the named source,S905X3 public datasheet,J4.7 R80.2 U1.C23
+SD_D1,3,from the named source,S905X3 public datasheet,J4.8 R79.2 U1.E25
+SD_D2,3,from the named source,S905X3 public datasheet,J4.1 R95.2 U1.E19
+SD_D3,3,from the named source,S905X3 public datasheet,J4.2 R82.2 U1.A19
+SPDIF,2,from the named source,Everlight PLT133 pin order,J7.3 R5.1
+SPDIF_S,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R5.2 U1.AW17
+SPDIF_VCC,3,from the named source,Everlight PLT133 pin order,C20.1 J7.2 R109.2
+SS_RXN,4,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),D6.5 D6.6 J5.5 U1.C29
+SS_RXP,4,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),D6.4 D6.7 J5.6 U1.E30
+SS_TXN,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C192.2 U1.C31
+SS_TXN_CON,4,from the named source,USB 3.0 standard-A pin order,C192.1 D6.2 D6.9 J5.8
+SS_TXP,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C230.1 U1.E32
+SS_TXP_CON,4,from the named source,USB 3.0 standard-A pin order,C230.2 D6.1 D6.10 J5.9
+SYS_LED,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),Q5.1 R186.1 U1.AR17
+TRD0_N,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.2 J12.8 T1.14
+TRD0_P,2,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.1 T1.13
+TRD1_N,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.6 J12.6 T1.17
+TRD1_P,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.3 J12.7 T1.16
+TRD2_N,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.5 J12.3 T1.20
+TRD2_P,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.4 J12.4 T1.19
+TRD3_N,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.8 J12.1 T1.23
+TRD3_P,3,from the named source,TIA-568 pairs; pinning of the 24-pin GST5009 / H5007 family,J1.7 J12.2 T1.22
+UART_RX,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R94.1 R105.1 U1.AJ41
+UART_RX_CON,2,from the named source,board print V R T G,J8.2 R105.2
+UART_TX,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R96.1 U1.AJ43
+UART_TX_CON,2,from the named source,board print V R T G,J8.3 R96.2
+USB2_DM,2,from the named source,S905X3 public datasheet,J6.2 U1.C37
+USB2_DP,2,from the named source,S905X3 public datasheet,J6.3 U1.E37
+USB3_DM,2,from the named source,S905X3 public datasheet,J5.2 U1.A35
+USB3_DP,2,from the named source,S905X3 public datasheet,J5.3 U1.C35
+USB_PG,4,ours,our choice,C18.2 Q1.1 Q2.3 R107.2
+USB_PWR_EN,3,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip) (same pin),Q2.1 R110.2 U1.AE41
+USB_TXRTUNE,2,from the named source,Hardkernel ODROID-C4 rev 1.0 schematic (same chip),R134.1 U1.G26
+VBUS_USB2,4,ours,our choice,C34.2 J6.1 R23.2 R48.2
+VBUS_USB3,4,ours,our choice,C32.2 C33.1 J5.1 R145.1
+VDDAO_3V3,73,ours,our choice,C45.1 C63.1 C64.2 C65.2 C66.1 C91.1 C95.2 C97.2 C114.1 C134.1 C143.1 C170.1 C171.1 C185.2 C209.2 C213.2 C225.2 C229.1 C262.1 C265.1 C267.2 C268.2 C272.2 C274.1 C286.2 C287.2 C288.1 C289.1 C298.2 J4.4 J8.1 L1.2 Q4.3 R27.2 R53.2 R78.1 R79.1 R80.1 R81.2 R82.1 R94.2 R95.1 R100.2 R101.2 R109.1 R110.1 R113.2 R137.2 R141.1 R144.1 R157.2 R161.2 R191.1 R192.1 R193.2 R194.1 R196.1 R197.1 U1.L29 U1.G29 U1.L31 U1.J29 U10.E6 U10.K9 U10.F5 U10.J10 U11.29 U12.9 U13.10 U16.1 U16.3 U21.1 U21.3
+VDDCPU,24,ours,our choice,C108.1 C130.1 C132.1 C207.2 C238.1 C239.2 C240.2 C241.2 C247.1 C248.1 C269.2 C270.2 L3.2 R61.1 R86.1 U1.AG20 U1.AJ20 U1.AJ23 U1.AL20 U1.AL23 U1.AN23 U1.AR26 U1.AU26 U1.AW26
+VDDCPU_EN,3,ours,our choice,C68.1 U1.BA25 U18.4
+VDDIO_AO1V8,40,ours,our choice,C61.2 C62.2 C90.1 C105.1 C204.1 C208.1 C215.1 C218.2 C222.2 C224.2 C228.2 C243.1 C244.2 C245.2 C271.1 C273.2 C295.1 R17.1 R92.2 R138.2 R139.2 R158.1 R182.2 R183.2 R184.2 R185.2 U1.R31 U1.AA23 U1.AJ39 U1.N31 U1.R33 U1.L33 U1.N33 U1.J32 U1.L35 U1.AV37 U1.AV39 U11.28 U12.22 U16.5
+VDD_DDR,218,ours,our choice,C1.2 C2.2 C3.2 C4.2 C5.2 C6.2 C7.1 C8.1 C9.1 C10.1 C11.1 C12.1 C13.1 C14.1 C15.1 C16.1 C35.1 C36.1 C37.1 C38.1 C39.2 C42.2 C44.1 C49.2 C50.1 C53.1 C54.1 C55.1 C56.2 C57.2 C81.2 C82.1 C83.2 C84.2 C85.1 C89.2 C99.1 C102.2 C103.2 C117.2 C118.2 C119.1 C120.1 C121.1 C122.1 C123.1 C124.2 C127.1 C128.1 C129.1 C135.2 C136.2 C137.2 C138.2 C139.2 C141.2 C142.1 C144.2 C145.2 C146.2 C147.2 C148.1 C149.1 C155.2 C157.1 C163.1 C164.1 C168.2 C169.2 C178.1 C179.1 C180.1 C181.2 C183.2 C194.2 C195.2 C197.1 C198.1 C201.2 C203.2 C232.2 C233.2 C234.2 C235.2 C236.1 C252.1 C253.1 C258.2 C259.2 C260.2 C261.1 C280.1 C281.2 C282.1 C283.2 C292.1 C293.1 C294.2 L4.2 R44.2 R46.1 R66.2 R98.2 U1.G14 U1.J14 U1.L14 U1.P13 U1.P15 U1.U15 U1.Y15 U1.AF15 U1.AJ15 U1.AC15 U2.A2 U2.A9 U2.D7 U2.G2 U2.G8 U2.K1 U2.K9 U2.M1 U2.M9 U2.B9 U2.C1 U2.E2 U2.E9 U3.A2 U3.A9 U3.D7 U3.G2 U3.G8 U3.K1 U3.K9 U3.M1 U3.M9 U3.B9 U3.C1 U3.E2 U3.E9 U4.A2 U4.A9 U4.D7 U4.G2 U4.G8 U4.K1 U4.K9 U4.M1 U4.M9 U4.B9 U4.C1 U4.E2 U4.E9 U5.A2 U5.A9 U5.D7 U5.G2 U5.G8 U5.K1 U5.K9 U5.M1 U5.M9 U5.B9 U5.C1 U5.E2 U5.E9 U6.A2 U6.A9 U6.D7 U6.G2 U6.G8 U6.K1 U6.K9 U6.M1 U6.M9 U6.B9 U6.C1 U6.E2 U6.E9 U7.A2 U7.A9 U7.D7 U7.G2 U7.G8 U7.K1 U7.K9 U7.M1 U7.M9 U7.B9 U7.C1 U7.E2 U7.E9 U8.A2 U8.A9 U8.D7 U8.G2 U8.G8 U8.K1 U8.K9 U8.M1 U8.M9 U8.B9 U8.C1 U8.E2 U8.E9 U9.A2 U9.A9 U9.D7 U9.G2 U9.G8 U9.K1 U9.K9 U9.M1 U9.M9 U9.B9 U9.C1 U9.E2 U9.E9 U20.1
+VDD_EE,23,ours,our choice,C92.2 C106.2 C110.1 C202.1 C205.1 C206.1 C210.2 C249.1 L2.2 R71.1 R149.2 U1.U17 U1.U26 U1.AE26 U1.AF17 U1.AF29 U1.AF31 U1.AG26 U1.AJ26 U1.AJ29 U1.AJ31 U1.AM31 U1.R26
+VREF_B,17,from the named source,Micron datasheet; divider as in Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C87.2 C125.2 C126.1 C140.2 C256.1 C257.2 C279.2 R67.2 R98.1 U4.E1 U4.J8 U5.E1 U5.J8 U8.E1 U8.J8 U9.E1 U9.J8
+VREF_T,17,from the named source,Micron datasheet; divider as in Hardkernel ODROID-C4 rev 1.0 schematic (same chip),C40.2 C41.1 C86.1 C153.2 C154.2 C165.2 C166.2 R46.2 R47.2 U2.E1 U2.J8 U3.E1 U3.J8 U6.E1 U6.J8 U7.E1 U7.J8
+VTT,73,from the named source,RT9045 datasheet,C79.2 C150.2 C152.1 C160.1 C161.1 C162.1 C254.2 C255.2 C275.1 C276.2 C277.2 C278.2 C290.2 C291.1 RN1.5 RN1.6 RN1.7 RN1.8 RN2.5 RN2.6 RN2.7 RN2.8 RN3.5 RN3.6 RN3.7 RN3.8 RN4.5 RN4.6 RN4.7 RN4.8 RN7.5 RN7.6 RN7.7 RN7.1 RN7.8 RN9.4 RN9.3 RN9.2 RN9.8 RN9.1 RN10.4 RN10.3 RN10.2 RN10.1 RN11.4 RN11.3 RN11.2 RN11.1 RN12.4 RN12.3 RN12.2 RN12.1 RN13.8 RN13.7 RN13.6 RN13.5 RN14.8 RN14.7 RN14.6 RN14.5 RN17.1 RN17.2 RN17.3 RN17.4 RN18.1 RN18.2 RN18.3 RN18.4 RN19.1 RN19.2 RN19.3 RN19.4 U20.4
+VTT_REF,4,from the named source,RT9045 datasheet,C80.1 R66.1 R162.2 U20.3
+WIFI_32K,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BA33 U12.24
+WIFI_LX,2,partly ours,photos; usual 44-pin module layout,L6.1 U12.21
+WIFI_VIN_LDO,3,partly ours,photos; usual 44-pin module layout,C133.2 L6.2 U12.23
+WL_HOST_WAKE,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BC41 U12.13
+WL_REG_ON,2,partly ours,S905X3 public datasheet; usual 44-pin module layout,U1.BE43 U12.12
+ZQ_U2,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R24.1 U2.H8
+ZQ_U3,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R56.1 U3.H8
+ZQ_U4,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R84.1 U4.H8
+ZQ_U5,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R97.2 U5.H8
+ZQ_U6,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R106.2 U6.H8
+ZQ_U7,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R116.2 U7.H8
+ZQ_U8,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R146.2 U8.H8
+ZQ_U9,2,from the named source,Micron datasheet: 240 ohm 1% to ground,R170.2 U9.H8

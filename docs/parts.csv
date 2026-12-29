@@ -1,586 +1,589 @@
-ref,side,x_mm,y_mm,rotation_deg,footprint,value,marking,fitted,basis
-C1,top,-47.3,-16.9,-45.0,C_0402,C,,yes,Value not readable on the photos
-C2,top,-46.55,-17.65,-45.0,C_0402,C,,yes,Value not readable on the photos
-C3,top,-45.75,-18.4,-45.0,C_0402,C,,yes,Value not readable on the photos
-C4,top,-44.95,-19.2,-45.0,C_0402,C,,yes,Value not readable on the photos
-C5,top,-44.1,-21.9,0,C_0603,C,,yes,Value not readable on the photos
-C6,top,-44.1,-19.95,-45.0,C_0402,C,,yes,Value not readable on the photos
-C7,top,-42.4,-20.2,90,C_0402,C,,yes,Value not readable on the photos
-C8,top,-42.1,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C9,top,-41.0,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C10,top,-40.0,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C11,top,-38.95,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C12,top,-37.95,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C13,top,-36.9,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C14,top,-35.9,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C15,top,-34.85,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C16,top,-33.8,-22.5,90,C_0402,C,,yes,Value not readable on the photos
-C17,top,-30.65,-20.7,90,C_0402,C,,yes,Value not readable on the photos
-C18,top,-29.15,-20.3,90,C_0402,C,,yes,Value not readable on the photos
-C19,top,-26.15,-23.0,0,C_0603,C,,yes,Value not readable on the photos
-C20,top,-23.25,-23.0,0,C_0402,C,,yes,Value not readable on the photos
-C21,top,-1.8,-23.35,90,C_0402,C,,yes,Value not readable on the photos
-C22,top,-1.8,-21.3,90,C_0402,C,,yes,Value not readable on the photos
-C23,top,-0.15,-23.9,0,C_0402,C,,yes,Value not readable on the photos
-C24,top,1.95,-23.0,0,C_0402,C,,yes,Value not readable on the photos
-C25,top,1.95,-19.7,0,C_0402,C,,yes,Value not readable on the photos
-C26,top,4.05,-23.0,0,C_0402,C,,yes,Value not readable on the photos
-C27,top,4.05,-19.7,0,C_0402,C,,yes,Value not readable on the photos
-C28,top,12.3,-22.05,0,C_0402,C,,yes,Value not readable on the photos
-C29,top,12.35,-19.6,0,C_0402,C,,yes,Value not readable on the photos
-C30,top,12.35,-18.6,0,C_0402,C,,yes,Value not readable on the photos
-C31,top,12.35,-16.4,0,C_0402,C,,yes,Value not readable on the photos
-C32,top,36.5,-17.5,0,C_0402,C,,yes,Value not readable on the photos
-C33,top,41.2,-18.6,90,C_0805,C,,yes,Value not readable on the photos
-C34,top,42.65,-18.1,90,C_0402,C,,yes,Value not readable on the photos
-C35,top,-45.75,-9.2,90,C_0603,C,,yes,Value not readable on the photos
-C36,top,-44.1,-11.2,0,C_0402,C,,yes,Value not readable on the photos
-C37,top,-44.0,-12.7,0,C_0402,C,,yes,Value not readable on the photos
-C38,top,-42.75,-8.75,90,C_0402,C,,yes,Value not readable on the photos
-C39,top,-42.6,-11.0,90,C_0402,C,,yes,Value not readable on the photos
-C40,top,-38.4,-8.3,0,C_0402,C,,yes,Value not readable on the photos
-C41,top,-36.3,-8.3,0,C_0402,C,,yes,Value not readable on the photos
-C42,top,-32.4,-8.3,0,C_0402,C,,yes,Value not readable on the photos
-C43,top,-30.2,-8.3,0,C_0402,C,,yes,Value not readable on the photos
-C44,top,-27.75,-11.15,0,C_0402,C,,yes,Value not readable on the photos
-C45,top,0.25,-9.1,0,C_0805,C,,yes,Value not readable on the photos
-C46,top,4.3,-13.55,0,C_0402,C,,yes,Value not readable on the photos
-C47,top,5.0,-15.15,0,C_0805,C,,yes,Value not readable on the photos
-C48,top,6.95,-12.15,0,C_0402,C,,yes,Value not readable on the photos
-C49,top,-51.1,-3.6,90,C_0402,C,,yes,Value not readable on the photos
-C50,top,-48.6,-2.55,0,C_0805,C,,yes,Value not readable on the photos
-C51,top,-48.6,-0.75,0,C_0805,C,,yes,Value not readable on the photos
-C52,top,-48.45,-4.0,0,C_0402,C,,yes,Value not readable on the photos
-C53,top,-45.45,-6.6,0,C_0402,C,,yes,Value not readable on the photos
-C54,top,-45.45,-3.05,0,C_0402,C,,yes,Value not readable on the photos
-C55,top,-45.45,-2.0,0,C_0402,C,,yes,Value not readable on the photos
-C56,top,-43.6,-5.6,90,C_0402,C,,yes,Value not readable on the photos
-C57,top,-42.4,-5.6,90,C_0402,C,,yes,Value not readable on the photos
-C58,top,-28.95,-3.85,90,C_0402,C,,yes,Value not readable on the photos
-C59,top,-28.45,-7.1,90,C_0402,C,,yes,Value not readable on the photos
-C60,top,-27.45,-2.0,0,C_0402,C,,yes,Value not readable on the photos
-C61,top,-1.25,-4.75,0,C_0402,C,,yes,Value not readable on the photos
-C62,top,-1.1,-3.0,0,C_0603,C,,yes,Value not readable on the photos
-C63,top,0.1,-7.35,0,C_0603,C,,yes,Value not readable on the photos
-C64,top,3.55,-6.3,0,C_0603,C,,yes,Value not readable on the photos
-C65,top,6.95,-7.8,0,C_0402,C,,yes,Value not readable on the photos
-C66,top,9.25,-7.8,0,C_0402,C,,yes,Value not readable on the photos
-C67,top,13.2,-2.65,0,C_0603,C,,yes,Value not readable on the photos
-C68,top,13.25,-1.35,0,C_0402,C,,yes,Value not readable on the photos
-C69,top,15.8,-5.75,0,C_0603,C,,yes,Value not readable on the photos
-C70,top,15.9,-0.3,0,C_0603,C,,yes,Value not readable on the photos
-C71,top,18.5,-4.2,0,C_0402,C,,yes,Value not readable on the photos
-C72,top,18.5,-3.2,0,C_0402,C,,yes,Value not readable on the photos
-C73,top,18.5,-2.15,0,C_0402,C,,yes,Value not readable on the photos
-C74,top,27.7,-3.55,0,C_0402,C,,yes,Value not readable on the photos
-C75,top,27.7,-1.5,0,C_0402,C,,yes,Value not readable on the photos
-C76,top,28.25,-4.9,0,C_0603,C,,yes,Value not readable on the photos
-C77,top,29.45,-3.0,90,C_0402,C,,yes,Value not readable on the photos
-C78,top,-53.1,2.6,0,C_0402,C,,yes,Value not readable on the photos
-C79,top,-53.05,3.95,0,C_0805,C,,yes,Value not readable on the photos
-C80,top,-48.85,5.6,0,C_0402,C,,yes,Value not readable on the photos
-C81,top,-45.1,3.45,90,C_0402,C,,yes,Value not readable on the photos
-C82,top,-44.65,0.95,90,C_0603,C,,yes,Value not readable on the photos
-C83,top,-44.1,7.4,90,C_0603,C,,yes,Value not readable on the photos
-C84,top,-43.35,1.1,90,C_0402,C,,yes,Value not readable on the photos
-C85,top,-42.8,7.75,90,C_0402,C,,yes,Value not readable on the photos
-C86,top,-42.25,1.1,90,C_0402,C,,yes,Value not readable on the photos
-C87,top,-41.25,7.05,0,C_0402,C,,yes,Value not readable on the photos
-C88,top,-31.25,4.0,0,C_0402,C,,yes,Value not readable on the photos
-C89,top,-28.45,0.3,0,C_0402,C,,yes,Value not readable on the photos
-C90,top,-7.95,2.4,45.0,C_0402,C,,yes,Value not readable on the photos
-C91,top,-4.4,6.5,45.0,C_0402,C,,yes,Value not readable on the photos
-C92,top,1.5,6.6,0,C_0805,C,,yes,Value not readable on the photos
-C93,top,5.95,0.45,90,C_0805,C,,yes,Value not readable on the photos
-C94,top,7.85,0.45,90,C_0805,C,,yes,Value not readable on the photos
-C95,top,24.8,3.65,90,C_0603,C,,yes,Value not readable on the photos
-C96,top,31.0,2.35,90,C_0603,C,,yes,Value not readable on the photos
-C97,top,31.0,5.0,90,C_0402,C,,yes,Value not readable on the photos
-C98,top,-50.45,15.75,0,C_0603,C,,yes,Value not readable on the photos
-C99,top,-46.0,11.7,0,C_0402,C,,yes,Value not readable on the photos
-C100,top,-46.0,12.75,0,C_0402,C,,yes,Value not readable on the photos
-C101,top,-46.0,15.8,0,C_0402,C,,yes,Value not readable on the photos
-C102,top,-43.9,10.0,90,C_0402,C,,yes,Value not readable on the photos
-C103,top,-42.75,10.0,90,C_0402,C,,yes,Value not readable on the photos
-C104,top,-7.95,9.05,0,C_0402,C,,yes,Value not readable on the photos
-C105,top,-7.95,12.4,0,C_0402,C,,yes,Value not readable on the photos
-C106,top,1.5,8.35,0,C_0805,C,,yes,Value not readable on the photos
-C107,top,1.6,9.75,0,C_0402,C,,yes,Value not readable on the photos
-C108,top,1.6,15.95,0,C_0805,C,,yes,Value not readable on the photos
-C109,top,5.6,9.0,0,C_0402,C,,yes,Value not readable on the photos
-C110,top,9.6,8.5,90,C_0402,C,,yes,Value not readable on the photos
-C111,top,10.65,12.85,0,C_0402,C,,yes,Value not readable on the photos
-C112,top,10.65,15.3,0,C_0402,C,,yes,Value not readable on the photos
-C113,top,10.8,11.3,0,C_0805,C,,yes,Value not readable on the photos
-C114,top,39.25,12.4,0,C_0402,C,,yes,Value not readable on the photos
-C115,top,-52.9,16.65,90,C_0603,C,,yes,Value not readable on the photos
-C116,top,-50.45,17.6,0,C_0603,C,,yes,Value not readable on the photos
-C117,top,-46.35,20.15,90,C_0402,C,,yes,Value not readable on the photos
-C118,top,-45.4,23.4,90,C_0402,C,,yes,Value not readable on the photos
-C119,top,-45.35,21.25,90,C_0402,C,,yes,Value not readable on the photos
-C120,top,-45.2,17.85,0,C_0603,C,,yes,Value not readable on the photos
-C121,top,-43.8,16.0,90,C_0402,C,,yes,Value not readable on the photos
-C122,top,-43.75,21.95,0,C_0402,C,,yes,Value not readable on the photos
-C123,top,-42.65,16.0,90,C_0402,C,,yes,Value not readable on the photos
-C124,top,-42.65,18.25,90,C_0402,C,,yes,Value not readable on the photos
-C125,top,-38.55,18.85,0,C_0402,C,,yes,Value not readable on the photos
-C126,top,-36.5,18.85,0,C_0402,C,,yes,Value not readable on the photos
-C127,top,-32.2,18.85,0,C_0402,C,,yes,Value not readable on the photos
-C128,top,-30.1,18.85,0,C_0402,C,,yes,Value not readable on the photos
-C129,top,-28.8,17.2,90,C_0402,C,,yes,Value not readable on the photos
-C130,top,1.6,17.7,0,C_0805,C,,yes,Value not readable on the photos
-C131,top,5.3,18.45,0,C_0402,C,,yes,Value not readable on the photos
-C132,top,9.25,17.85,90,C_0402,C,,yes,Value not readable on the photos
-C133,top,19.7,21.9,90,C_0603,C,,yes,Value not readable on the photos
-C134,top,35.6,23.1,0,C_0402,C,,yes,Value not readable on the photos
-C135,top,-47.8,27.75,45.0,C_0402,C,,yes,Value not readable on the photos
-C136,top,-46.95,28.6,45.0,C_0402,C,,yes,Value not readable on the photos
-C137,top,-46.05,29.45,45.0,C_0402,C,,yes,Value not readable on the photos
-C138,top,-45.2,30.3,45.0,C_0402,C,,yes,Value not readable on the photos
-C139,top,-44.4,31.0,45.0,C_0402,C,,yes,Value not readable on the photos
-C140,top,-36.45,31.4,90,C_0402,C,,yes,Value not readable on the photos
-C141,top,-30.2,31.4,90,C_0402,C,,yes,Value not readable on the photos
-C142,top,-28.85,30.5,90,C_0402,C,,yes,Value not readable on the photos
-C143,top,37.0,29.4,0,C_0402,C,,yes,Value not readable on the photos
-C144,top,-41.55,33.5,90,C_0402,C,,yes,Value not readable on the photos
-C145,top,-40.45,33.5,90,C_0402,C,,yes,Value not readable on the photos
-C146,top,-39.4,33.5,90,C_0402,C,,yes,Value not readable on the photos
-C147,top,-38.2,33.6,90,C_0402,C,,yes,Value not readable on the photos
-C148,top,-33.2,33.5,90,C_0402,C,,yes,Value not readable on the photos
-C149,top,-31.95,33.5,90,C_0402,C,,yes,Value not readable on the photos
-C150,bottom,-45.5,-19.1,40.0,C_0603,C,,yes,Value not readable on the photos
-C151,bottom,-42.5,-18.6,90,C_0402,C,,yes,Value not readable on the photos
-C152,bottom,-42.25,-20.5,0,C_0603,C,,yes,Value not readable on the photos
-C153,bottom,-36.95,-20.6,90,C_0402,C,,yes,Value not readable on the photos
-C154,bottom,-34.3,-20.6,90,C_0402,C,,yes,Value not readable on the photos
-C155,bottom,-30.7,-20.5,90,C_0402,C,,yes,Value not readable on the photos
-C156,bottom,-29.55,-20.5,90,C_0402,C,,yes,Value not readable on the photos
-C157,bottom,-28.75,-16.7,90,C_0603,C,,yes,Value not readable on the photos
-C158,bottom,-26.5,-18.45,0,C_0402,C,,yes,Value not readable on the photos
-C159,bottom,-25.6,-19.8,0,C_0805,C,,yes,Value not readable on the photos
-C160,bottom,-46.0,-13.15,0,C_0402,C,,yes,Value not readable on the photos
-C161,bottom,-46.0,-11.4,0,C_0402,C,,yes,Value not readable on the photos
-C162,bottom,-46.0,-10.35,0,C_0402,C,,yes,Value not readable on the photos
-C163,bottom,-46.0,-9.0,0,C_0402,C,,yes,Value not readable on the photos
-C164,bottom,-38.7,-8.35,0,C_0402,C,,yes,Value not readable on the photos
-C165,bottom,-36.7,-8.35,0,C_0402,C,,yes,Value not readable on the photos
-C166,bottom,-32.6,-8.35,0,C_0402,C,,yes,Value not readable on the photos
-C167,bottom,-30.3,-8.35,0,C_0402,C,,yes,Value not readable on the photos
-C168,bottom,-29.05,-10.0,90,C_0402,C,,yes,Value not readable on the photos
-C169,bottom,-28.7,-13.95,90,C_0402,C,,yes,Value not readable on the photos
-C170,bottom,-13.3,-12.85,0,C_0402,C,,yes,Value not readable on the photos
-C171,bottom,-13.3,-11.85,0,C_0402,C,,yes,Value not readable on the photos
-C172,bottom,2.5,-10.85,90,C_0402,C,,yes,Value not readable on the photos
-C173,bottom,19.9,-10.45,0,C_0402,C,,yes,Value not readable on the photos
-C174,bottom,25.2,-10.45,0,C_0402,C,,yes,Value not readable on the photos
-C175,bottom,27.0,-13.0,0,C_1206,C,,yes,Value not readable on the photos
-C176,bottom,30.2,-15.4,0,C_1206,C,,yes,Value not readable on the photos
-C177,bottom,-48.45,-2.45,0,C_0603,C,,yes,Value not readable on the photos
-C178,bottom,-46.0,-7.3,0,C_0402,C,,yes,Value not readable on the photos
-C179,bottom,-46.0,-6.0,0,C_0402,C,,yes,Value not readable on the photos
-C180,bottom,-46.0,-4.6,0,C_0402,C,,yes,Value not readable on the photos
-C181,bottom,-45.0,-0.65,90,C_0402,C,,yes,Value not readable on the photos
-C182,bottom,-28.9,-5.0,90,C_0603,C,,yes,Value not readable on the photos
-C183,bottom,-28.8,-7.5,90,C_0402,C,,yes,Value not readable on the photos
-C184,bottom,-27.65,-2.8,0,C_0402,C,,yes,Value not readable on the photos
-C185,bottom,-16.25,-1.0,0,C_0402,C,,yes,Value not readable on the photos
-C186,bottom,16.85,-7.5,90,C_0402,C,,yes,Value not readable on the photos
-C187,bottom,22.05,-3.25,90,C_0402,C,,yes,Value not readable on the photos
-C188,bottom,22.95,-7.5,90,C_0402,C,,yes,Value not readable on the photos
-C189,bottom,24.1,-3.25,90,C_0402,C,,yes,Value not readable on the photos
-C190,bottom,25.5,-3.25,90,C_0402,C,,yes,Value not readable on the photos
-C191,bottom,37.55,-5.7,0,C_0805,C,,yes,Value not readable on the photos
-C192,bottom,38.4,-4.15,0,C_0402,C,,yes,Value not readable on the photos
-C193,bottom,-51.05,0.9,90,C_0402,C,,yes,Value not readable on the photos
-C194,bottom,-45.0,1.45,90,C_0402,C,,yes,Value not readable on the photos
-C195,bottom,-44.5,3.45,0,C_0402,C,,yes,Value not readable on the photos
-C196,bottom,-29.3,1.3,90,C_0402,C,,yes,Value not readable on the photos
-C197,bottom,-27.1,1.45,0,C_0603,C,,yes,Value not readable on the photos
-C198,bottom,-21.8,0.85,-40.0,C_0603,C,,yes,Value not readable on the photos
-C199,bottom,-21.75,3.5,0,C_0402,C,,yes,Value not readable on the photos
-C200,bottom,-21.35,4.9,90,C_0402,C,,yes,Value not readable on the photos
-C201,bottom,-20.2,6.0,90,C_0402,C,,yes,Value not readable on the photos
-C202,bottom,-20.2,7.8,90,C_0402,C,,yes,Value not readable on the photos
-C203,bottom,-20.1,3.75,90,C_0402,C,,yes,Value not readable on the photos
-C204,bottom,-19.2,6.25,90,C_0402,C,,yes,Value not readable on the photos
-C205,bottom,-18.6,3.7,0,C_0402,C,,yes,Value not readable on the photos
-C206,bottom,-18.6,4.75,0,C_0402,C,,yes,Value not readable on the photos
-C207,bottom,-18.6,7.9,0,C_0402,C,,yes,Value not readable on the photos
-C208,bottom,-18.15,6.25,90,C_0402,C,,yes,Value not readable on the photos
-C209,bottom,-17.8,0.75,90,C_0402,C,,yes,Value not readable on the photos
-C210,bottom,-17.15,6.2,90,C_0402,C,,yes,Value not readable on the photos
-C211,bottom,-16.6,3.5,0,C_0402,C,,yes,Value not readable on the photos
-C212,bottom,-16.5,4.65,0,C_0402,C,,yes,Value not readable on the photos
-C213,bottom,-16.25,0.15,0,C_0402,C,,yes,Value not readable on the photos
-C214,bottom,-16.1,1.6,0,C_0402,C,,yes,Value not readable on the photos
-C215,bottom,-15.95,6.6,90,C_0402,C,,yes,Value not readable on the photos
-C216,bottom,-14.65,6.0,90,C_0402,C,,yes,Value not readable on the photos
-C217,bottom,-14.4,2.6,0,C_0402,C,,yes,Value not readable on the photos
-C218,bottom,-14.4,3.6,0,C_0402,C,,yes,Value not readable on the photos
-C219,bottom,-14.3,0.05,90,C_0603,C,,yes,Value not readable on the photos
-C220,bottom,-14.25,7.6,0,C_0402,C,,yes,Value not readable on the photos
-C221,bottom,-11.55,4.55,0,C_0603,C,,yes,Value not readable on the photos
-C222,bottom,-11.55,6.5,90,C_0402,C,,yes,Value not readable on the photos
-C223,bottom,-11.1,3.0,0,C_0603,C,,yes,Value not readable on the photos
-C224,bottom,-9.1,6.5,90,C_0402,C,,yes,Value not readable on the photos
-C225,bottom,-5.15,5.5,90,C_0603,C,,yes,Value not readable on the photos
-C226,bottom,4.5,4.75,90,C_0402,C,,yes,Value not readable on the photos
-C227,bottom,20.95,0.6,90,C_0402,C,,yes,Value not readable on the photos
-C228,bottom,23.5,0.75,90,C_0402,C,,yes,Value not readable on the photos
-C229,bottom,24.75,3.55,90,C_0402,C,,yes,Value not readable on the photos
-C230,bottom,39.1,1.55,0,C_0402,C,,yes,Value not readable on the photos
-C231,bottom,-49.85,13.7,90,C_0402,C,,yes,Value not readable on the photos
-C232,bottom,-46.05,8.4,0,C_0402,C,,yes,Value not readable on the photos
-C233,bottom,-46.05,10.1,0,C_0402,C,,yes,Value not readable on the photos
-C234,bottom,-29.0,14.85,90,C_0603,C,,yes,Value not readable on the photos
-C235,bottom,-28.7,10.85,0,C_0402,C,,yes,Value not readable on the photos
-C236,bottom,-21.2,9.2,90,C_0402,C,,yes,Value not readable on the photos
-C237,bottom,-20.05,14.4,0,C_0402,C,,yes,Value not readable on the photos
-C238,bottom,-19.6,9.4,0,C_0402,C,,yes,Value not readable on the photos
-C239,bottom,-17.4,12.9,0,C_0402,C,,yes,Value not readable on the photos
-C240,bottom,-17.3,9.3,90,C_0402,C,,yes,Value not readable on the photos
-C241,bottom,-16.9,11.6,0,C_0603,C,,yes,Value not readable on the photos
-C242,bottom,-16.05,9.2,90,C_0603,C,,yes,Value not readable on the photos
-C243,bottom,-14.6,12.5,90,C_0402,C,,yes,Value not readable on the photos
-C244,bottom,-14.2,14.2,0,C_0402,C,,yes,Value not readable on the photos
-C245,bottom,-12.2,8.2,0,C_0402,C,,yes,Value not readable on the photos
-C246,bottom,-4.1,12.0,0,C_0402,C,,yes,Value not readable on the photos
-C247,bottom,0.9,13.8,0,C_0402,C,,yes,Value not readable on the photos
-C248,bottom,1.0,10.85,0,C_0402,C,,yes,Value not readable on the photos
-C249,bottom,1.1,8.2,0,C_0402,C,,yes,Value not readable on the photos
-C250,bottom,4.65,14.1,90,C_0402,C,,yes,Value not readable on the photos
-C251,bottom,7.45,12.4,90,C_0603,C,,yes,Value not readable on the photos
-C252,bottom,-45.8,16.4,0,C_0402,C,,yes,Value not readable on the photos
-C253,bottom,-45.8,18.2,0,C_0402,C,,yes,Value not readable on the photos
-C254,bottom,-45.65,20.6,0,C_0402,C,,yes,Value not readable on the photos
-C255,bottom,-45.4,23.2,90,C_0603,C,,yes,Value not readable on the photos
-C256,bottom,-38.6,19.1,0,C_0402,C,,yes,Value not readable on the photos
-C257,bottom,-36.5,19.1,0,C_0402,C,,yes,Value not readable on the photos
-C258,bottom,-32.2,19.1,0,C_0402,C,,yes,Value not readable on the photos
-C259,bottom,-30.2,19.1,0,C_0402,C,,yes,Value not readable on the photos
-C260,bottom,-29.1,17.45,90,C_0402,C,,yes,Value not readable on the photos
-C261,bottom,-28.95,22.25,90,C_0603,C,,yes,Value not readable on the photos
-C262,bottom,-22.3,20.6,0,C_0402,C,,yes,Value not readable on the photos
-C263,bottom,-22.3,22.85,0,C_0402,C,,yes,Value not readable on the photos
-C264,bottom,-22.25,18.3,0,C_0402,C,,yes,Value not readable on the photos
-C265,bottom,-21.3,19.6,0,C_0402,C,,yes,Value not readable on the photos
-C266,bottom,-20.05,18.6,0,C_0402,C,,yes,Value not readable on the photos
-C267,bottom,-17.85,20.3,0,C_0402,C,,yes,Value not readable on the photos
-C268,bottom,-17.3,21.6,0,C_0603,C,,yes,Value not readable on the photos
-C269,bottom,0.85,17.35,0,C_0603,C,,yes,Value not readable on the photos
-C270,bottom,0.9,16.0,0,C_0402,C,,yes,Value not readable on the photos
-C271,bottom,21.2,20.8,90,C_0402,C,,yes,Value not readable on the photos
-C272,bottom,23.0,21.4,90,C_0603,C,,yes,Value not readable on the photos
-C273,bottom,25.1,20.65,90,C_0402,C,,yes,Value not readable on the photos
-C274,bottom,32.65,23.4,0,C_0603,C,,yes,Value not readable on the photos
-C275,bottom,-45.1,29.85,-45.0,C_0603,C,,yes,Value not readable on the photos
-C276,bottom,-42.5,30.3,90,C_0603,C,,yes,Value not readable on the photos
-C277,bottom,-40.1,30.8,0,C_0402,C,,yes,Value not readable on the photos
-C278,bottom,-38.4,31.4,90,C_0402,C,,yes,Value not readable on the photos
-C279,bottom,-31.7,31.45,90,C_0402,C,,yes,Value not readable on the photos
-C280,bottom,-30.2,31.5,90,C_0402,C,,yes,Value not readable on the photos
-C281,bottom,-28.9,28.35,90,C_0603,C,,yes,Value not readable on the photos
-C282,bottom,-28.85,31.55,90,C_0402,C,,yes,Value not readable on the photos
-C283,bottom,-28.5,25.5,90,C_0402,C,,yes,Value not readable on the photos
-C284,bottom,-22.0,25.15,0,C_0603,C,,yes,Value not readable on the photos
-C285,bottom,-19.25,25.6,90,C_0603,C,,yes,Value not readable on the photos
-C286,bottom,-13.15,25.6,90,C_0603,C,,yes,Value not readable on the photos
-C287,bottom,-11.9,25.3,90,C_0402,C,,yes,Value not readable on the photos
-C288,bottom,-1.1,25.15,90,C_0603,C,,yes,Value not readable on the photos
-C289,bottom,0.25,24.9,90,C_0402,C,,yes,Value not readable on the photos
-C290,bottom,-40.7,32.0,0,C_0402,C,,yes,Value not readable on the photos
-C291,bottom,-36.5,33.75,90,C_0402,C,,yes,Value not readable on the photos
-C292,bottom,-35.5,33.75,90,C_0402,C,,yes,Value not readable on the photos
-C293,bottom,-34.4,33.75,90,C_0402,C,,yes,Value not readable on the photos
-C294,bottom,-32.2,33.6,0,C_0603,C,,yes,Value not readable on the photos
-C295,bottom,24.65,32.4,90,C_0402,C,,yes,Value not readable on the photos
-C296,bottom,27.45,32.0,90,C_0603,C,,yes,Value not readable on the photos
-CE1,top,-20.9,-16.15,180,CP_Elec_6.3,100 uF 10 V,CK 100 10V,yes,Marking read on the photo
-CE2,top,35.6,-11.6,0,CP_Elec_6.3,100 uF 10 V,CK 100 10V,yes,Marking read on the photo
-D1,top,-10.6,-20.7,0,ESD_DFN2510-10,HDMI ESD array,,yes,Marking not readable
-D2,top,-7.7,-20.7,0,ESD_DFN2510-10,HDMI ESD array,,yes,Marking not readable
-D3,bottom,-25.75,-21.85,0,SOD-123,Diode (unread),,yes,Marking partly readable; polarity not visible
-D4,top,-23.2,34.0,90,LED_0603,LED,,yes,Seen in photo
-D5,top,-24.55,34.0,90,LED_0603,LED,,yes,Seen in photo
-DS1,top,-0.4,31.2,0,LED_display_12pin,LED display module,,yes,Pin order not established
-FID1,top,-47.9,-28.5,0,FID_1.0,Fiducial,,no,Seen in photo
-FID2,top,-51.6,25.05,0,FID_1.0,Fiducial,,no,Seen in photo
-FID3,top,37.9,-33.4,0,FID_1.0,Fiducial,,no,Seen in photo
-FID4,top,49.6,28.5,0,FID_1.0,Fiducial,,no,Seen in photo
-FID5,bottom,38.2,-33.7,0,FID_1.0,Fiducial,,no,Seen in photo
-FID6,bottom,49.7,28.8,0,FID_1.0,Fiducial,,no,Seen in photo
-FID7,bottom,-51.2,25.2,0,FID_1.0,Fiducial,,no,Seen in photo
-FID8,bottom,-48.9,-29.5,0,FID_1.0,Fiducial,,no,Seen in photo
-H1,top,-30.99,-24.06,0,MH_2.6,Mounting hole,,no,Seen in photo
-H2,top,36.86,-24.01,0,MH_2.6,Mounting hole,,no,Seen in photo
-H3,top,40.14,24.04,0,MH_2.6,Mounting hole,,no,Seen in photo
-J1,top,24.75,-24.2,0,RJ45_cutout_8pin,RJ45,,yes,Seen in photo
-J2,top,10.6,-26.87,0,AV_jack_4pin,AV 3.5 mm,,yes,Pin order not established
-J3,top,-7.55,-29.85,0,HDMI_A_SMT_4post,HDMI type A,,yes,Seen in photo
-J4,top,48.2,13.65,0,microSD_9pin_P1.1,microSD socket,,yes,Contact order from the standard card geometry
-J5,top,44.95,-7.55,0,USB3_A_SMT_9pin,USB 3.0 type A,,yes,Signal contacts are surface pads; order not established
-J6,top,42.85,-23.55,-55.6,USB_A_THT_angled,USB 2.0 type A,,yes,Seen in photo
-J7,top,-23.52,-27.4,0,Toslink_TX_3pin,S/PDIF optical,,yes,Pin order not established
-J8,top,48.95,23.43,0,HDR_1x4,UART (V R T G),V R T G,no,Not fitted
-J9,top,-40.0,-26.55,0,DC_jack_3pin,DC 5 V jack,,yes,Which contact is which not established
-J10,top,-24.03,29.2,0,HDR_1x3,3-hole LED position,,no,"Not fitted, wired to D4 and D5 on the silkscreen"
-J11,top,42.05,29.4,0,ANT_2pad,Wi-Fi antenna cable,,yes,Seen in photo
-J12,top,22.5,-18.35,0,Alt_SOP_row_P1.27,Bare pads,,no,Seen in photo
-JP1,bottom,-1.15,12.4,0,LINK_2pad,Open link,,no,Seen in photo
-L1,top,-0.15,-12.2,0,L_4x4,4.7 uH,4R7,yes,Marking read on the photo
-L2,top,1.95,3.15,0,L_4x4,2.2 uH,2R2,yes,Marking read on the photo
-L3,top,0.95,12.65,0,L_4x4,2.2 uH,2R2,yes,Marking read on the photo
-L4,top,-48.85,2.45,0,L_4x4,2.2 uH,2R2,yes,Marking read on the photo
-L5,top,28.2,3.5,0,L_3x3,Coil (unmarked),,yes,PHY core supply coil
-L6,top,22.75,17.6,0,L_2520,3.3 uH,3R3,yes,Wi-Fi module coil
-Q1,top,-26.12,-20.35,0,SOT-23-3,SOT-23 (X1DV5?),X1DV5?,yes,Marking as read; type not identified
-Q2,bottom,-21.65,-20.9,90,SOT-23-3,SOT-23 (unread),,yes,Seen in photo
-Q3,bottom,-7.7,-20.7,0,SOT-23-3,SOT-23 (unread),,yes,Seen in photo
-Q4,bottom,-4.6,9.7,180,SOT-23-3,SOT-23 (unread),,yes,Seen in photo
-Q5,bottom,-18.1,30.85,0,SOT-23-3,SOT-23 (unread),,yes,Beside the display connector
-Q6,bottom,-18.1,34.0,0,SOT-23-3,SOT-23 (unread),,yes,Beside the display connector
-R1,top,-32.65,-20.3,90,R_0402,R,,yes,Value not readable on the photos
-R2,top,-31.6,-20.3,90,R_0402,R,,yes,Value not readable on the photos
-R3,top,-23.25,-22.1,0,R_0402,R,,yes,Value not readable on the photos
-R4,top,-20.95,-23.05,0,R_0402,Not fitted,,no,Empty position seen in photo
-R5,top,-20.95,-22.1,0,R_0402,R,,yes,Value not readable on the photos
-R6,top,-20.85,-21.05,0,R_0402,R,,yes,Value not readable on the photos
-R7,top,-5.1,-23.35,90,R_0402,R,,yes,Value not readable on the photos
-R8,top,-5.1,-21.3,90,R_0402,R,,yes,Value not readable on the photos
-R9,top,-4.0,-23.35,90,R_0402,R,,yes,Value not readable on the photos
-R10,top,-4.0,-21.3,90,R_0402,R,,yes,Value not readable on the photos
-R11,top,-2.9,-23.35,90,R_0402,R,,yes,Value not readable on the photos
-R12,top,-2.9,-21.3,90,R_0402,R,,yes,Value not readable on the photos
-R13,top,-0.1,-20.7,90,R_1206,R,,yes,Value not readable on the photos
-R14,top,1.95,-21.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R15,top,1.95,-20.7,0,R_0402,R,,yes,Value not readable on the photos
-R16,top,4.05,-21.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R17,top,4.05,-20.7,0,R_0402,R,,yes,Value not readable on the photos
-R18,top,12.3,-20.85,0,R_0603,R,,yes,Value not readable on the photos
-R19,top,12.35,-23.0,0,R_0402,Not fitted,,no,Empty position seen in photo
-R20,top,12.35,-17.35,0,R_0402,Not fitted,,no,Empty position seen in photo
-R21,top,36.0,-19.05,90,R_0402,R,,yes,Value not readable on the photos
-R22,top,37.05,-19.05,90,R_0402,R,,yes,Value not readable on the photos
-R23,top,39.45,-18.6,90,R_0805,0R link,0,yes,Marking read on the photo
-R24,top,-34.4,-8.3,0,R_0402,R,,yes,Value not readable on the photos
-R25,top,6.95,-13.25,0,R_0402,R,,yes,Value not readable on the photos
-R26,top,6.95,-11.0,0,R_0402,Not fitted,,no,Empty position seen in photo
-R27,top,6.95,-9.95,0,R_0402,R,,yes,Value not readable on the photos
-R28,top,6.95,-8.85,0,R_0402,R,,yes,Value not readable on the photos
-R29,top,9.05,-12.15,0,R_0402,R,,yes,Value not readable on the photos
-R30,top,9.05,-11.05,0,R_0402,R,,yes,Value not readable on the photos
-R31,top,9.05,-9.95,0,R_0402,R,,yes,Value not readable on the photos
-R32,top,9.05,-8.85,0,R_0402,R,,yes,Value not readable on the photos
-R33,top,11.2,-12.15,0,R_0402,R,,yes,Value not readable on the photos
-R34,top,11.2,-11.05,0,R_0402,R,,yes,Value not readable on the photos
-R35,top,11.2,-9.95,0,R_0402,R,,yes,Value not readable on the photos
-R36,top,11.2,-8.85,0,R_0402,R,,yes,Value not readable on the photos
-R37,top,12.35,-15.35,0,R_0402,R,,yes,Value not readable on the photos
-R38,top,13.35,-12.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R39,top,13.35,-11.05,0,R_0402,Not fitted,,no,Empty position seen in photo
-R40,top,13.35,-9.95,0,R_0402,Not fitted,,no,Empty position seen in photo
-R41,top,13.35,-8.85,0,R_0402,Not fitted,,no,Empty position seen in photo
-R42,top,35.95,-15.9,90,R_0402,Not fitted,,no,Empty position seen in photo
-R43,top,37.15,-15.9,90,R_0402,Not fitted,,no,Empty position seen in photo
-R44,top,-53.45,-3.6,90,R_0402,R,,yes,Value not readable on the photos
-R45,top,-52.25,-3.6,90,R_0402,R,,yes,Value not readable on the photos
-R46,top,-45.45,-5.2,0,R_0402,R,,yes,Value not readable on the photos
-R47,top,-45.45,-4.15,0,R_0402,R,,yes,Value not readable on the photos
-R48,top,-18.45,-2.55,90,R_0402,R,,yes,Value not readable on the photos
-R49,top,15.8,-4.2,0,R_0603,R,,yes,Value not readable on the photos
-R50,top,16.0,-2.75,0,R_0603,Not fitted,,no,Empty position seen in photo
-R51,top,16.0,-1.7,0,R_0603,R,,yes,Value not readable on the photos
-R52,top,27.7,-2.55,0,R_0402,R,,yes,Value not readable on the photos
-R53,top,27.7,-0.5,0,R_0402,R,,yes,Value not readable on the photos
-R54,top,36.9,-4.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R55,top,38.05,-4.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R56,top,-42.85,2.85,0,R_0402,R,,yes,Value not readable on the photos
-R57,top,-8.5,6.9,0,R_0402,R,,yes,Value not readable on the photos
-R58,top,-3.7,7.25,45.0,R_0402,R,,yes,Value not readable on the photos
-R59,top,5.6,7.85,0,R_0402,R,,yes,Value not readable on the photos
-R60,top,9.2,3.55,0,R_0402,R,,yes,Value not readable on the photos
-R61,top,9.2,4.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R62,top,22.3,3.3,90,R_0402,R,,yes,Value not readable on the photos
-R63,top,23.35,3.3,90,R_0402,R,,yes,Value not readable on the photos
-R64,top,27.7,0.45,0,R_0402,R,,yes,Value not readable on the photos
-R65,top,29.5,0.0,90,R_0402,R,,yes,Value not readable on the photos
-R66,top,-46.0,13.75,0,R_0402,R,,yes,Value not readable on the photos
-R67,top,-46.0,14.8,0,R_0402,R,,yes,Value not readable on the photos
-R68,top,-7.95,10.3,0,R_0402,Not fitted,,no,Empty position seen in photo
-R69,top,-7.95,11.3,0,R_0402,R,,yes,Value not readable on the photos
-R70,top,-6.35,14.7,-45.0,R_0402,R,,yes,Value not readable on the photos
-R71,top,7.3,8.5,90,R_0402,R,,yes,Value not readable on the photos
-R72,top,8.5,8.5,90,R_0402,R,,yes,Value not readable on the photos
-R73,top,10.65,14.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R74,top,10.75,8.5,90,R_0402,R,,yes,Value not readable on the photos
-R75,top,11.95,8.5,90,R_0402,R,,yes,Value not readable on the photos
-R76,top,36.8,11.25,0,R_0402,R,,yes,Value not readable on the photos
-R77,top,36.95,15.55,0,R_0402,Not fitted,,no,Empty position seen in photo
-R78,top,39.0,9.1,0,R_0402,Not fitted,,no,Empty position seen in photo
-R79,top,39.0,10.2,0,R_0402,Not fitted,,no,Empty position seen in photo
-R80,top,39.0,11.35,0,R_0402,Not fitted,,no,Empty position seen in photo
-R81,top,39.15,14.5,0,R_0402,Not fitted,,no,Empty position seen in photo
-R82,top,39.15,15.6,0,R_0402,Not fitted,,no,Empty position seen in photo
-R83,top,39.25,13.45,0,R_0402,Not fitted,,no,Empty position seen in photo
-R84,top,-34.3,18.85,0,R_0402,R,,yes,Value not readable on the photos
-R85,top,-10.3,16.5,-45,R_0402,R,,yes,Value not readable on the photos
-R86,top,5.3,17.35,0,R_0402,R,,yes,Value not readable on the photos
-R87,top,6.95,17.85,90,R_0402,R,,yes,Value not readable on the photos
-R88,top,8.05,17.85,90,R_0402,R,,yes,Value not readable on the photos
-R89,top,10.4,17.85,90,R_0402,R,,yes,Value not readable on the photos
-R90,top,11.6,17.85,90,R_0402,R,,yes,Value not readable on the photos
-R91,top,35.6,19.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R92,top,35.6,20.9,0,R_0402,R,,yes,Value not readable on the photos
-R93,top,35.6,22.05,0,R_0402,Not fitted,,no,Empty position seen in photo
-R94,top,36.95,17.85,0,R_0402,Not fitted,,no,Empty position seen in photo
-R95,top,39.15,16.8,0,R_0402,Not fitted,,no,Empty position seen in photo
-R96,top,39.3,17.85,0,R_0402,R,,yes,Value not readable on the photos
-R97,top,-34.9,31.5,90,R_0402,R,,yes,Value not readable on the photos
-R98,top,-32.7,31.4,90,R_0402,R,,yes,Value not readable on the photos
-R99,top,-31.6,31.4,90,R_0402,R,,yes,Value not readable on the photos
-R100,top,11.3,27.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R101,top,11.3,28.85,0,R_0402,Not fitted,,no,Empty position seen in photo
-R102,top,13.45,27.75,0,R_0402,Not fitted,,no,Empty position seen in photo
-R103,top,13.45,28.85,0,R_0402,Not fitted,,no,Empty position seen in photo
-R104,top,35.4,29.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R105,top,38.5,29.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R106,bottom,-35.9,-20.6,90,R_0402,R,,yes,Value not readable on the photos
-R107,bottom,-26.85,-23.4,0,R_0402,R,,yes,Value not readable on the photos
-R108,bottom,-26.5,-17.15,0,R_0402,R,,yes,Value not readable on the photos
-R109,bottom,-24.65,-23.4,0,R_0402,R,,yes,Value not readable on the photos
-R110,bottom,-22.4,-23.4,0,R_0402,R,,yes,Value not readable on the photos
-R111,bottom,-6.25,-23.75,90,R_0603,R,,yes,Value not readable on the photos
-R112,bottom,-5.05,-23.75,90,R_0603,R,,yes,Value not readable on the photos
-R113,bottom,-4.95,-20.1,90,R_0402,R,,yes,Value not readable on the photos
-R114,bottom,-3.9,-23.75,90,R_0603,R,,yes,Value not readable on the photos
-R115,bottom,-3.85,-20.1,90,R_0402,R,,yes,Value not readable on the photos
-R116,bottom,-34.6,-8.35,0,R_0402,R,,yes,Value not readable on the photos
-R117,bottom,-13.3,-15.05,0,R_0402,R,,yes,Value not readable on the photos
-R118,bottom,-13.3,-14.05,0,R_0402,R,,yes,Value not readable on the photos
-R119,bottom,17.15,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R120,bottom,18.45,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R121,bottom,18.5,-15.8,0,R_0603,Not fitted,,no,Empty position seen in photo
-R122,bottom,18.5,-8.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R123,bottom,19.75,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R124,bottom,21.0,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R125,bottom,21.4,-8.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R126,bottom,21.45,-15.8,0,R_0603,Not fitted,,no,Empty position seen in photo
-R127,bottom,22.3,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R128,bottom,23.65,-13.2,90,R_0603,R,,yes,Value not readable on the photos
-R129,bottom,24.6,-8.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R130,bottom,27.5,-8.15,0,R_0402,Not fitted,,no,Empty position seen in photo
-R131,bottom,-20.45,-1.15,90,R_0402,R,,yes,Value not readable on the photos
-R132,bottom,-20.15,-3.35,90,R_0402,R,,yes,Value not readable on the photos
-R133,bottom,-19.4,-1.2,90,R_0402,R,,yes,Value not readable on the photos
-R134,bottom,-18.55,-2.9,0,R_0402,R,,yes,Value not readable on the photos
-R135,bottom,-17.65,-1.4,90,R_0402,Not fitted,,no,Empty position seen in photo
-R136,bottom,18.5,-6.95,0,R_0402,Not fitted,,no,Empty position seen in photo
-R137,bottom,18.5,-3.05,0,R_0402,R,,yes,Value not readable on the photos
-R138,bottom,18.5,-1.9,0,R_0402,R,,yes,Value not readable on the photos
-R139,bottom,18.5,-0.75,0,R_0402,R,,yes,Value not readable on the photos
-R140,bottom,21.4,-6.95,0,R_0402,Not fitted,,no,Empty position seen in photo
-R141,bottom,24.6,-6.95,0,R_0402,Not fitted,,no,Empty position seen in photo
-R142,bottom,25.1,-0.85,0,R_0402,R,,yes,Value not readable on the photos
-R143,bottom,27.5,-6.95,0,R_0402,Not fitted,,no,Empty position seen in photo
-R144,bottom,27.65,-2.65,0,R_0402,R,,yes,Value not readable on the photos
-R145,bottom,37.5,-7.55,0,R_0805,0R link,0,yes,Marking read on the photo
-R146,bottom,-35.4,7.05,0,R_0402,R,,yes,Value not readable on the photos
-R147,bottom,-21.4,7.1,90,R_0402,R,,yes,Value not readable on the photos
-R148,bottom,-12.9,0.0,90,R_0402,R,,yes,Value not readable on the photos
-R149,bottom,-12.55,6.5,90,R_0402,R,,yes,Value not readable on the photos
-R150,bottom,-11.75,0.75,90,R_0402,Not fitted,,no,Empty position seen in photo
-R151,bottom,-10.5,6.5,90,R_0402,R,,yes,Value not readable on the photos
-R152,bottom,-8.9,4.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R153,bottom,-7.35,4.5,0,R_0402,Not fitted,,no,Empty position seen in photo
-R154,bottom,-6.8,6.1,90,R_0402,R,,yes,Value not readable on the photos
-R155,bottom,-5.0,7.7,0,R_0402,Not fitted,,no,Empty position seen in photo
-R156,bottom,21.4,2.4,0,R_0402,Not fitted,,no,Empty position seen in photo
-R157,bottom,21.4,3.45,0,R_0402,R,,yes,Value not readable on the photos
-R158,bottom,22.4,0.75,90,R_0402,R,,yes,Value not readable on the photos
-R159,bottom,38.65,0.0,90,R_0402,R,,yes,Value not readable on the photos
-R160,bottom,39.65,0.0,90,R_0402,R,,yes,Value not readable on the photos
-R161,bottom,-51.9,13.7,90,R_0402,R,,yes,Value not readable on the photos
-R162,bottom,-50.9,13.7,90,R_0402,R,,yes,Value not readable on the photos
-R163,bottom,-20.7,13.3,0,R_0402,R,,yes,Value not readable on the photos
-R164,bottom,-12.5,12.3,90,R_0402,R,,yes,Value not readable on the photos
-R165,bottom,-12.4,14.6,90,R_0402,Not fitted,,no,Empty position seen in photo
-R166,bottom,-10.1,12.75,-40.0,R_0402,R,,yes,Value not readable on the photos
-R167,bottom,-9.6,9.35,0,R_0402,R,,yes,Value not readable on the photos
-R168,bottom,-8.4,8.15,0,R_0402,R,,yes,Value not readable on the photos
-R169,bottom,-7.3,9.35,0,R_0402,R,,yes,Value not readable on the photos
-R170,bottom,-34.3,19.1,0,R_0402,R,,yes,Value not readable on the photos
-R171,bottom,-22.3,21.7,0,R_0402,R,,yes,Value not readable on the photos
-R172,bottom,-19.95,21.3,90,R_0402,R,,yes,Value not readable on the photos
-R173,bottom,-19.9,17.55,0,R_0402,Not fitted,,no,Empty position seen in photo
-R174,bottom,-19.2,23.0,0,R_0402,Not fitted,,no,Empty position seen in photo
-R175,bottom,-19.05,16.0,90,R_0402,Not fitted,,no,Empty position seen in photo
-R176,bottom,-17.95,16.75,90,R_0402,Not fitted,,no,Empty position seen in photo
-R177,bottom,-17.9,18.6,0,R_0402,R,,yes,Value not readable on the photos
-R178,bottom,-16.8,16.75,90,R_0402,Not fitted,,no,Empty position seen in photo
-R179,bottom,-15.25,19.2,90,R_0402,R,,yes,Value not readable on the photos
-R180,bottom,19.95,19.55,90,R_0402,R,,yes,Value not readable on the photos
-R181,bottom,20.0,21.2,0,R_0402,Not fitted,,no,Empty position seen in photo
-R182,bottom,26.35,20.6,90,R_0402,Not fitted,,no,Empty position seen in photo
-R183,bottom,28.15,20.6,90,R_0402,R,,yes,Value not readable on the photos
-R184,bottom,30.0,20.6,90,R_0402,Not fitted,,no,Empty position seen in photo
-R185,bottom,30.5,23.9,90,R_0402,R,,yes,Value not readable on the photos
-R186,bottom,-18.0,28.45,0,R_0402,R,,yes,Value not readable on the photos
-R187,bottom,-2.7,25.15,90,R_0603,0R link,0,yes,Marking read on the photo
-R188,bottom,21.5,25.7,0,R_0402,R,,yes,Value not readable on the photos
-R189,bottom,21.5,27.1,0,R_0402,Not fitted,,no,Empty position seen in photo
-R190,bottom,32.65,24.75,0,R_0603,0R link,0,yes,Marking read on the photo
-R191,bottom,-23.85,32.85,0,R_0402,Not fitted,,no,Empty position seen in photo
-R192,bottom,-23.85,33.9,0,R_0402,R,,yes,Value not readable on the photos
-R193,bottom,-21.7,32.85,0,R_0402,R,,yes,Value not readable on the photos
-R194,bottom,-21.7,33.9,0,R_0402,R,,yes,Value not readable on the photos
-R195,bottom,22.05,32.4,90,R_0402,Not fitted,,no,Empty position seen in photo
-R196,bottom,23.35,32.4,90,R_0402,R,,yes,Value not readable on the photos
-R197,bottom,25.95,32.4,90,R_0402,R,,yes,Value not readable on the photos
-RN1,top,-43.1,-17.65,45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN2,top,-40.4,-20.3,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-RN3,top,-37.75,-20.3,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-RN4,top,-35.0,-20.3,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-RN5,top,-10.65,-23.2,-0.0,RN_0402x4,2.2R x4,2R2,yes,Marking read on the photo
-RN6,top,-7.75,-23.2,-0.0,RN_0402x4,2.2R x4,2R2,yes,Marking read on the photo
-RN7,top,-45.1,-15.75,45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN8,top,20.5,3.3,-0.0,RN_0402x4,R x4,,yes,Value not readable on the photos
-RN9,top,-45.8,26.5,-45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN10,top,-43.7,28.6,-45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN11,top,-41.3,31.4,-0.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN12,top,-38.5,31.4,-0.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN13,bottom,-44.4,-17.0,45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN14,bottom,-39.3,-20.7,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-RN15,bottom,36.2,0.1,-0.0,RN_0402x4,R x4,,yes,Value not readable on the photos
-RN16,bottom,-8.85,11.35,45.0,RN_0402x4,R x4,,yes,Value not readable on the photos
-RN17,bottom,-44.3,27.8,-45.0,RN_0402x4,100R x4,101 (partly readable),yes,Marking read on the photo
-RN18,bottom,-36.5,31.5,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-RN19,bottom,-33.7,31.5,-0.0,RN_0402x4,100R x4,101,yes,Marking read on the photo
-SW1,top,8.3,-22.1,0,SW_THT_3pin,UP (update) button,,yes,Three through holes
-T1,top,22.6,-12.0,90,SOP-24_TFS5009,TFS5009,TFS5009 / 1945Z,yes,Marking read on the photo
-TP1,bottom,-15.2,20.85,0,TP_1.5,Test pad,,no,Seen in photo
-TP2,bottom,-14.5,22.35,0,TP_1.5,Test pad,,no,Seen in photo
-U1,top,-18.35,6.5,0,FCBGA-393_14x14_P0.3,S905X3,,yes,"Under the heatsink; part from the board name, balls from the public datasheet"
-U2,top,-36.0,-14.45,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 3LE27 / BN70,yes,D9PQL is the maker marking code for this part number
-U3,top,-36.0,-2.68,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 4WE77 / BX64,yes,D9PQL is the maker marking code for this part number
-U4,top,-36.0,13.0,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 4SE77 / 6742,yes,D9PQL is the maker marking code for this part number
-U5,top,-36.0,24.85,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 5EE77 / 0808,yes,D9PQL is the maker marking code for this part number
-U6,bottom,-36.0,-14.45,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 4TE77 / 6LL6,yes,D9PQL is the maker marking code for this part number
-U7,bottom,-36.0,-2.68,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 5FE77 / RH76,yes,D9PQL is the maker marking code for this part number
-U8,bottom,-36.0,13.0,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 4ME77 / Y1Y3,yes,D9PQL is the maker marking code for this part number
-U9,bottom,-36.0,24.85,-90,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,D9PQL / 3PE77 / XYJX,yes,D9PQL is the maker marking code for this part number
-U10,top,-19.4,20.6,0,LFBGA-153_11.5x13_P0.5,eMMC 128GB (JZ159),JZ159 / 9A912 / JXWL / 191230,yes,Full part number not confirmed
-U11,top,23.2,-1.6,-90,QFN-40_5x5_P0.4,RTL8211F,RTL8211F,yes,Pins from the maker datasheet
-U12,top,28.1,26.0,180,WiFi_44pin_12x12_P0.9,HS2735F module,HS2735F / L16E19 / 98HM,yes,"Pin names follow the common 44-pin AP6xxx layout; 3R3 coil, antenna and crystal positions agree"
-U13,bottom,6.45,26.2,-90,SOP-16_3.9x9.9_P1.27,FD6551,FD6551 / AFAVTXAA29,yes,LED display driver; no public pin list found
-U14,top,25.1,35.45,0,IR_3pin,IR receiver,,yes,Pin order not established
-U15,top,3.85,-10.85,90,SOT-23-6,Buck converter (unread),,yes,Marking not readable; role from the 4R7 coil beside it
-U16,top,3.55,-3.6,180,SOT-23-5,Regulator (unread),,yes,Marking not readable
-U17,top,6.35,4.7,90,SOT-23-6,Buck converter (unread),,yes,Marking not readable; role from the 2R2 coil beside it
-U18,top,6.65,14.3,90,SOT-23-6,Buck converter (unread),,yes,Marking not readable; role from the 2R2 coil beside it
-U19,top,-52.65,0.1,-90,SOT-23-6,Buck converter (unread),,yes,Marking not readable; role from the 2R2 coil beside it
-U20,top,-50.75,10.45,-90,SOP-8_3.9x4.9_P1.27,SOP-8 (unread),,yes,"Beside the memory termination resistors, so probably the termination supply; pin 1 end not certain"
-U21,bottom,-16.4,25.4,0,SOT-23-5,Regulator (unread),,yes,Marking not readable
-U22,bottom,37.8,4.0,0,DFN-10_empty_4.3x2,Not fitted,,no,Empty position
-Y1,top,-5.1,10.95,90,XTAL_3225,24 MHz,X24.00,yes,Marking read on the photo
-Y2,top,31.8,-1.6,90,XTAL_3225,25 MHz,X25.0,yes,Marking read on the photo
-Y3,top,33.3,16.85,0,XTAL_4pad_empty,Not fitted,,no,Wi-Fi module crystal position
+ref,side,x_mm,y_mm,rotation_deg,footprint,value,part_number,marking_in_the_photos,fitted,position,reason_for_the_value
+C1,top,-47.3,-16.9,-45.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C2,top,-46.55,-17.65,-45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C3,top,-45.75,-18.4,-45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C4,top,-44.95,-19.2,-45.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C5,top,-44.1,-21.9,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C6,top,-44.1,-19.95,-45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C7,top,-42.4,-20.2,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C8,top,-42.1,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C9,top,-41.0,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C10,top,-40.0,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C11,top,-38.95,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C12,top,-37.95,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C13,top,-36.9,-22.5,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C14,top,-35.9,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C15,top,-34.85,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C16,top,-33.8,-22.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C17,top,-30.65,-20.7,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C18,top,-29.15,-20.3,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,slows the switch-on
+C19,top,-26.15,-23.0,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,our choice
+C20,top,-23.25,-23.0,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Everlight PLT133 datasheet
+C21,top,-1.8,-23.35,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C22,top,-1.8,-21.3,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C23,top,-0.15,-23.9,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C24,top,1.95,-23.0,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C25,top,1.95,-19.7,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C26,top,4.05,-23.0,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,our choice
+C27,top,4.05,-19.7,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,our choice
+C28,top,12.3,-22.05,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,our choice
+C29,top,12.35,-19.6,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C30,top,12.35,-18.6,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C31,top,12.35,-16.4,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C32,top,36.5,-17.5,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,our choice
+C33,top,41.2,-18.6,90.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,our choice
+C34,top,42.65,-18.1,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,our choice
+C35,top,-45.75,-9.2,90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C36,top,-44.1,-11.2,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C37,top,-44.0,-12.7,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C38,top,-42.75,-8.75,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C39,top,-42.6,-11.0,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C40,top,-38.4,-8.3,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C41,top,-36.3,-8.3,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C42,top,-32.4,-8.3,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C43,top,-30.2,-8.3,0.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C44,top,-27.75,-11.15,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C45,top,0.25,-9.1,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C46,top,4.3,-13.55,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C47,top,5.0,-15.15,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet
+C48,top,6.95,-12.15,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,delays the 3.3 V rail until VDD_EE is up
+C49,top,-51.1,-3.6,90.0,C_0402,22pF,CL05C220JB5NNNC,,yes,seen in the photos,SY8113B datasheet
+C50,top,-48.6,-2.55,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C51,top,-48.6,-0.75,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet
+C52,top,-48.45,-4.0,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C53,top,-45.45,-6.6,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C54,top,-45.45,-3.05,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C55,top,-45.45,-2.0,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C56,top,-43.6,-5.6,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C57,top,-42.4,-5.6,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C58,top,-28.95,-3.85,90.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C59,top,-28.45,-7.1,90.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C60,top,-27.45,-2.0,0.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C61,top,-1.25,-4.75,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C62,top,-1.1,-3.0,0.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C63,top,0.1,-7.35,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C64,top,3.55,-6.3,0.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C65,top,6.95,-7.8,0.0,C_0402,22pF,CL05C220JB5NNNC,,yes,seen in the photos,SY8113B datasheet
+C66,top,9.25,-7.8,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C67,top,13.2,-2.65,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C68,top,13.25,-1.35,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C69,top,15.8,-5.75,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C70,top,15.9,-0.3,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C71,top,18.5,-4.2,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C72,top,18.5,-3.2,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C73,top,18.5,-2.15,0.0,C_0402,Not fitted,,,no,seen in the photos,decoupling of the nearest supply pins
+C74,top,27.7,-3.55,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C75,top,27.7,-1.5,0.0,C_0402,18pF,CL05C180JB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C76,top,28.25,-4.9,0.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C77,top,29.45,-3.0,90.0,C_0402,18pF,CL05C180JB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C78,top,-53.1,2.6,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C79,top,-53.05,3.95,0.0,C_0805,10uF,CL21A106KAYNNNE,,yes,seen in the photos,RT9045 datasheet
+C80,top,-48.85,5.6,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,RT9045 datasheet
+C81,top,-45.1,3.45,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C82,top,-46.2,4.05,90,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C83,top,-47.645,7.5,90,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,RT9045 datasheet
+C84,top,-43.35,0.35,90,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C85,top,-44.75,7.75,90,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C86,top,-41.65,-5.98,90,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C87,top,-41.65,16.3,90,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C88,top,-30.35,9.95,90,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C89,top,-28.45,0.3,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C90,top,-7.95,2.4,45.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C91,top,-4.4,6.5,45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,MAX809 datasheet
+C92,top,1.5,6.6,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C93,top,5.95,0.45,90.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet
+C94,top,7.85,0.45,90.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,decoupling of the nearest supply pins
+C95,top,24.8,3.65,90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C96,top,31.0,2.35,90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C97,top,31.0,5.0,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C98,top,-50.45,15.75,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C99,top,-46.0,11.7,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C100,top,-46.0,12.75,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C101,top,-46.0,15.8,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C102,top,-43.9,10.0,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C103,top,-42.75,10.0,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C104,top,-7.95,9.05,0.0,C_0402,18pF,CL05C180JB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C105,top,-7.95,12.4,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C106,top,1.5,8.35,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C107,top,1.6,9.75,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C108,top,1.6,15.95,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C109,top,5.6,9.0,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C110,top,9.6,8.5,90.0,C_0402,22pF,CL05C220JB5NNNC,,yes,seen in the photos,SY8113B datasheet
+C111,top,10.65,12.85,0.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C112,top,10.65,15.3,0.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C113,top,10.8,11.3,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet
+C114,top,39.25,12.4,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C115,top,-52.9,16.65,90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C116,top,-50.45,17.6,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C117,top,-46.35,20.15,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C118,top,-45.4,23.4,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C119,top,-45.35,21.25,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C120,top,-45.2,17.85,0.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C121,top,-43.8,16.0,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C122,top,-43.75,21.95,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C123,top,-42.65,16.0,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C124,top,-42.65,18.25,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C125,top,-38.55,18.85,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C126,top,-36.5,18.85,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C127,top,-32.2,18.85,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C128,top,-30.1,18.85,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C129,top,-28.8,17.2,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C130,top,1.6,17.7,0.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,SY8113B datasheet: more than 22 uF
+C131,top,5.3,18.45,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C132,top,9.25,17.85,90.0,C_0402,22pF,CL05C220JB5NNNC,,yes,seen in the photos,SY8113B datasheet
+C133,top,19.7,21.9,90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,usual 44-pin module layout
+C134,top,35.6,23.1,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,usual 44-pin module layout
+C135,top,-47.8,27.75,45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C136,top,-46.95,28.6,45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C137,top,-46.05,29.45,45.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C138,top,-45.2,30.3,45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C139,top,-44.4,31.0,45.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C140,top,-36.45,31.4,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C141,top,-30.2,31.4,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C142,top,-28.85,30.5,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C143,top,37.0,29.4,0.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C144,top,-41.55,33.5,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C145,top,-40.45,33.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C146,top,-39.4,33.5,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C147,top,-38.2,33.6,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C148,top,-33.2,33.5,90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C149,top,-31.95,33.5,90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C150,bottom,-45.5,-19.1,-140.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C151,bottom,-42.5,-18.6,-90.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C152,bottom,-42.25,-20.5,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C153,bottom,-36.95,-20.6,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C154,bottom,-34.3,-20.6,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C155,bottom,-30.7,-20.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C156,bottom,-29.55,-20.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C157,bottom,-28.75,-16.7,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C158,bottom,-26.5,-18.45,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C159,bottom,-25.6,-19.8,180.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,our choice
+C160,bottom,-46.0,-13.15,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C161,bottom,-46.0,-11.4,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C162,bottom,-46.0,-10.35,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C163,bottom,-46.0,-9.0,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C164,bottom,-38.7,-8.35,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C165,bottom,-36.7,-8.35,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C166,bottom,-32.6,-8.35,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C167,bottom,-30.3,-8.35,180.0,C_0402,Not fitted,,,no,seen in the photos,decoupling of the nearest supply pins
+C168,bottom,-29.05,-10.0,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C169,bottom,-28.7,-13.95,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C170,bottom,-13.3,-12.85,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C171,bottom,-13.3,-11.85,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C172,bottom,2.5,-10.85,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C173,bottom,19.9,-10.45,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C174,bottom,25.2,-10.45,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C175,bottom,27.0,-13.0,180.0,C_1206,1nF 2 kV,202R18W102KV4E,,yes,seen in the photos,common-mode termination
+C176,bottom,30.2,-15.4,180.0,C_1206,Not fitted,,,no,seen in the photos,"second position of the 2 kV capacitor, not needed"
+C177,bottom,-48.45,-2.45,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C178,bottom,-46.0,-7.3,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C179,bottom,-46.0,-6.0,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C180,bottom,-46.0,-4.6,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C181,bottom,-45.0,-0.65,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C182,bottom,-28.9,-5.0,-90.0,C_0603,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C183,bottom,-28.8,-7.5,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C184,bottom,-27.65,-2.8,180.0,C_0402,Not fitted,,,no,seen in the photos,no room left for a ground via between the memory lines
+C185,bottom,-16.25,-1.0,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C186,bottom,16.85,-7.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C187,bottom,22.05,-3.25,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C188,bottom,22.95,-7.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C189,bottom,24.1,-3.25,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C190,bottom,25.5,-3.25,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C191,bottom,37.55,-5.7,180.0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,decoupling of the nearest supply pins
+C192,bottom,38.4,-4.15,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,USB 3.0 AC coupling
+C193,bottom,-51.05,0.9,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C194,bottom,-45.0,1.45,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C195,bottom,-44.8,3.45,90,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C196,bottom,-30.35,0.37,90,C_0402,Not fitted,,,no,seen in the photos,AN5122
+C197,bottom,-27.1,0.55,0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C198,bottom,-21.8,0.85,140.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C199,bottom,-21.75,3.5,180.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C200,bottom,-21.35,4.9,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,S905X3 public datasheet
+C201,bottom,-20.2,6.0,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C202,bottom,-20.2,7.8,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C203,bottom,-20.1,3.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C204,bottom,-19.2,6.25,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C205,bottom,-18.6,3.7,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C206,bottom,-18.6,4.75,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C207,bottom,-18.6,7.9,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C208,bottom,-18.15,6.25,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C209,bottom,-17.8,0.75,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C210,bottom,-17.15,6.2,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C211,bottom,-16.6,3.5,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C212,bottom,-16.5,4.65,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C213,bottom,-16.25,0.15,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C214,bottom,-16.1,1.6,180.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C215,bottom,-15.95,6.6,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,our choice
+C216,bottom,-14.65,6.0,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,our choice
+C217,bottom,-14.4,2.6,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,S905X3 public datasheet
+C218,bottom,-14.4,3.6,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C219,bottom,-14.3,0.05,-90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C220,bottom,-14.25,7.6,180.0,C_0402,1nF,CL05B102KB5NNNC,,yes,seen in the photos,S905X3 public datasheet
+C221,bottom,-11.55,4.55,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,our choice
+C222,bottom,-11.55,6.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C223,bottom,-11.1,3.0,180.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C224,bottom,-9.1,6.5,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C225,bottom,-5.15,5.5,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C226,bottom,4.5,4.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C227,bottom,20.95,0.6,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C228,bottom,23.5,0.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C229,bottom,24.75,3.55,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C230,bottom,38.4,-3.1,0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,USB 3.0 AC coupling
+C231,bottom,-49.85,13.7,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,RT9045 datasheet
+C232,bottom,-46.05,8.4,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C233,bottom,-46.05,10.1,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C234,bottom,-29.0,14.85,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C235,bottom,-28.7,10.85,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C236,bottom,-21.2,9.2,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C237,bottom,-20.05,14.4,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C238,bottom,-19.6,9.4,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C239,bottom,-17.4,12.9,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C240,bottom,-17.3,9.3,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C241,bottom,-16.9,11.6,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C242,bottom,-16.05,9.2,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,our choice
+C243,bottom,-14.6,12.5,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C244,bottom,-14.2,14.2,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C245,bottom,-12.2,8.2,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C246,bottom,-4.1,12.0,180.0,C_0402,18pF,CL05C180JB5NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C247,bottom,0.9,13.8,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C248,bottom,1.0,10.85,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C249,bottom,1.1,8.2,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C250,bottom,4.65,14.1,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,SY8113B datasheet
+C251,bottom,7.45,12.4,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C252,bottom,-45.8,16.4,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C253,bottom,-45.8,18.2,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C254,bottom,-45.65,20.6,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C255,bottom,-45.4,23.2,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C256,bottom,-38.6,19.1,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C257,bottom,-36.5,19.1,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C258,bottom,-32.2,19.1,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C259,bottom,-30.2,19.1,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C260,bottom,-29.1,17.45,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C261,bottom,-28.95,22.25,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C262,bottom,-22.3,20.6,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C263,bottom,-22.3,22.85,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C264,bottom,-22.25,18.5,0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,JEDEC eMMC
+C265,bottom,-21.3,19.6,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C266,bottom,-20.05,18.6,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C267,bottom,-17.85,20.3,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C268,bottom,-17.3,21.6,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C269,bottom,0.85,17.35,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C270,bottom,0.9,16.0,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C271,bottom,21.2,20.8,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C272,bottom,23.0,21.4,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,our choice
+C273,bottom,25.1,20.65,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,usual 44-pin module layout
+C274,bottom,32.65,23.4,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,usual 44-pin module layout
+C275,bottom,-45.1,29.85,135.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C276,bottom,-42.5,30.3,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C277,bottom,-40.1,30.8,180.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C278,bottom,-38.4,31.4,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C279,bottom,-31.7,31.45,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,AN5122
+C280,bottom,-30.2,31.5,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C281,bottom,-28.9,28.35,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C282,bottom,-28.85,31.55,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C283,bottom,-28.5,25.5,-90.0,C_0402,1uF,CL05A105KA5NQNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C284,bottom,-22.0,25.15,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C285,bottom,-19.25,25.6,-90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C286,bottom,-13.15,25.6,-90.0,C_0603,4.7uF,CL10A475KO8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C287,bottom,-11.9,25.3,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C288,bottom,-1.1,25.15,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,TM1650 datasheet
+C289,bottom,0.25,24.9,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,TM1650 datasheet
+C290,bottom,-40.7,32.0,180.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C291,bottom,-36.5,33.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C292,bottom,-35.5,33.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C293,bottom,-34.4,33.75,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C294,bottom,-32.2,33.6,180.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C295,bottom,24.65,32.4,-90.0,C_0402,100nF,CL05B104KO5NNNC,,yes,seen in the photos,decoupling of the nearest supply pins
+C296,bottom,27.45,32.0,-90.0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+C297,top,-37.2,-24.4,0,C_0805,22uF,CL21A226MAQNNNE,,yes,seen in the photos,input capacitor right at the DC jack
+C298,bottom,43.6,15.6,0,C_0603,10uF,CL10A106KP8NNNC,,yes,seen in the photos,supply capacitor at the microSD socket
+CE1,top,-20.9,-16.15,180.0,CP_Elec_6.3,100uF 10V,EEE1AA101WP,CK 100 10V,yes,seen in the photos,Marking read on the photo
+CE2,top,35.6,-11.6,0.0,CP_Elec_6.3,100uF 10V,EEE1AA101WP,CK 100 10V,yes,seen in the photos,Marking read on the photo
+D1,top,-10.6,-20.7,0.0,ESD_DFN2510-10,TPD4E05U06,TPD4E05U06DQAR,,yes,seen in the photos,Marking not readable
+D2,top,-7.7,-20.7,0.0,ESD_DFN2510-10,TPD4E05U06,TPD4E05U06DQAR,,yes,seen in the photos,Marking not readable
+D3,bottom,-25.75,-21.85,180.0,SOD-123,SMF5.0A,SMF5.0A,,yes,seen in the photos,Marking partly readable; polarity not visible
+D4,top,-23.2,34.0,90.0,LED_0603,LED red,LTST-C190KRKT,,yes,seen in the photos,Seen in photo
+D5,top,-24.55,34.0,90.0,LED_0603,LED blue,LTST-C193TBKT-5A,,yes,seen in the photos,Seen in photo
+D6,top,39.38,-5.55,90,ESD_DFN2510-10,TPD4E05U06,TPD4E05U06DQAR,,yes,seen in the photos,Added by this design
+DS1,top,-0.4,31.2,0.0,LED_display_12pin,LED display module,,,yes,seen in the photos,Pin order not established
+FID1,top,-47.9,-28.5,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID2,top,-51.6,25.05,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID3,top,37.9,-33.4,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID4,top,49.6,28.5,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID5,bottom,38.2,-33.7,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID6,bottom,49.7,28.8,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID7,bottom,-51.2,25.2,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+FID8,bottom,-48.9,-29.5,0.0,FID_1.0,Fiducial,,,no,seen in the photos,Seen in photo
+H1,top,-30.99,-24.06,0.0,MH_2.6,Mounting hole,,,no,seen in the photos,Seen in photo
+H2,top,36.86,-24.01,0.0,MH_2.6,Mounting hole,,,no,seen in the photos,Seen in photo
+H3,top,40.14,24.04,0.0,MH_2.6,Mounting hole,,,no,seen in the photos,Seen in photo
+J1,top,24.75,-24.2,0.0,RJ45_cutout_8pin,RJ45,,,yes,seen in the photos,Seen in photo
+J2,top,10.6,-26.87,0.0,AV_jack_4pin,AV 3.5 mm,,,yes,seen in the photos,Pin order not established
+J3,top,-7.55,-29.85,0.0,HDMI_A_SMT_4post,HDMI type A,,,yes,seen in the photos,Seen in photo
+J4,top,48.2,13.65,0.0,microSD_9pin_P1.1,microSD socket,,,yes,seen in the photos,Contact order from the standard card geometry
+J5,top,44.95,-7.55,0.0,USB3_A_SMT_9pin,USB 3.0 type A,,,yes,seen in the photos,Signal contacts are surface pads; order not established
+J6,top,42.85,-23.55,-55.6,USB_A_THT_angled,USB 2.0 type A,,,yes,seen in the photos,Seen in photo
+J7,top,-23.52,-27.4,0.0,Toslink_TX_3pin,S/PDIF optical,,,yes,seen in the photos,Pin order not established
+J8,top,48.95,23.43,0.0,HDR_1x4,Not fitted,,V R T G,no,seen in the photos,no role given to this position
+J9,top,-40.0,-26.55,0.0,DC_jack_3pin,DC 5 V jack,,,yes,seen in the photos,Which contact is which not established
+J10,top,-24.03,29.2,0.0,HDR_1x3,Not fitted,,,no,seen in the photos,no role given to this position
+J11,top,42.05,29.4,0.0,ANT_2pad,Wi-Fi antenna cable,,,yes,seen in the photos,Seen in photo
+J12,top,22.5,-18.35,0.0,Alt_SOP_row_P1.27,Not fitted,,,no,seen in the photos,no role given to this position
+JP1,bottom,-1.15,12.4,180.0,LINK_2pad,Not fitted,,,no,seen in the photos,Seen in photo
+L1,top,-0.15,-12.2,0.0,L_4x4,4.7uH,SWPA4030S4R7MT,4R7,yes,seen in the photos,Marking read on the photo
+L2,top,1.95,3.15,0.0,L_4x4,2.2uH,SWPA4030S2R2MT,2R2,yes,seen in the photos,Marking read on the photo
+L3,top,0.95,12.65,0.0,L_4x4,2.2uH,SWPA4030S2R2MT,2R2,yes,seen in the photos,Marking read on the photo
+L4,top,-48.85,2.45,0.0,L_4x4,2.2uH,SWPA4030S2R2MT,2R2,yes,seen in the photos,Marking read on the photo
+L5,top,28.2,3.5,0.0,L_3x3,2.2uH,SWPA3015S2R2MT,,yes,seen in the photos,PHY core supply coil
+L6,top,22.75,17.6,0.0,L_2520,3.3uH,LQM2HPN3R3MG0L,3R3,yes,seen in the photos,Wi-Fi module coil
+Q1,top,-26.12,-20.35,0.0,SOT-23-3,AO3401A,AO3401A,X1DV5?,yes,seen in the photos,Marking as read; type not identified
+Q2,bottom,-21.65,-20.9,-90.0,SOT-23-3,2N7002,2N7002,,yes,seen in the photos,Seen in photo
+Q3,bottom,-7.7,-20.7,180.0,SOT-23-3,2N7002,2N7002,,yes,seen in the photos,Seen in photo
+Q4,bottom,-4.6,9.7,0.0,SOT-23-3,MAX809REUR,MAX809REUR,,yes,seen in the photos,Seen in photo
+Q5,bottom,-18.1,30.85,180.0,SOT-23-3,2N7002,2N7002,,yes,seen in the photos,Beside the display connector
+Q6,bottom,-18.1,34.0,180.0,SOT-23-3,2N7002,2N7002,,yes,seen in the photos,Beside the display connector
+R1,top,-32.65,-20.3,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R2,top,-31.6,-20.3,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R3,top,-23.25,-22.1,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R4,top,-20.95,-23.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R5,top,-20.95,-22.1,0.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,our choice
+R6,top,-20.85,-21.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R7,top,-5.1,-23.35,90.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R8,top,-5.1,-21.3,90.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R9,top,-4.0,-23.35,90.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R10,top,-4.0,-21.3,90.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R11,top,-2.9,-23.35,90.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R12,top,-2.9,-21.3,90.0,R_0402,100k,RC0402FR-07100KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R13,top,-0.1,-20.7,90.0,R_1206,Not fitted,,,no,seen in the photos,no role given to this position
+R14,top,1.95,-21.75,0.0,R_0402,22k,RC0402FR-0722KL,,yes,seen in the photos,our choice
+R15,top,1.95,-20.7,0.0,R_0402,470,RC0402FR-07470RL,,yes,seen in the photos,our choice
+R16,top,4.05,-21.75,0.0,R_0402,0,RC0402JR-070RL,,yes,seen in the photos,our choice
+R17,top,4.05,-20.7,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,our choice
+R18,top,12.3,-20.85,0.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R19,top,12.35,-23.0,0.0,R_0402,22k,RC0402FR-0722KL,,yes,seen in the photos,our choice
+R20,top,12.35,-17.35,0.0,R_0402,470,RC0402FR-07470RL,,yes,seen in the photos,our choice
+R21,top,36.0,-19.05,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R22,top,37.05,-19.05,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R23,top,39.45,-18.6,90.0,R_0805,1.1 A hold PPTC,0805L110SLYR,0,yes,seen in the photos,USB current limit in the 0R link position
+R24,top,-34.4,-8.3,0.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R25,top,6.95,-13.25,0.0,R_0402,100k,RC0402FR-07100KL,,yes,seen in the photos,delays the 3.3 V rail until VDD_EE is up
+R26,top,6.95,-11.0,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R27,top,6.95,-9.95,0.0,R_0402,100k 1%,RC0402FR-07100KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R28,top,6.95,-8.85,0.0,R_0402,22k 1%,RC0402FR-0722KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R29,top,9.05,-12.15,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R30,top,9.05,-11.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R31,top,9.05,-9.95,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R32,top,9.05,-8.85,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R33,top,11.2,-12.15,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R34,top,11.2,-11.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R35,top,11.2,-9.95,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R36,top,11.2,-8.85,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R37,top,12.35,-15.35,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R38,top,13.35,-12.15,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R39,top,13.35,-11.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R40,top,13.35,-9.95,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R41,top,13.35,-8.85,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R42,top,35.95,-15.9,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R43,top,37.15,-15.9,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R44,top,-53.45,-3.6,90.0,R_0402,100k 1%,RC0402FR-07100KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R45,top,-52.25,-3.6,90.0,R_0402,80.6k 1%,RC0402FR-0780K6L,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R46,top,-45.45,-5.2,0.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,AN5122
+R47,top,-45.45,-4.15,0.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,AN5122
+R48,top,-18.45,-2.55,90.0,R_0402,10k 1%,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R49,top,15.8,-4.2,0.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R50,top,16.0,-2.75,0.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R51,top,16.0,-1.7,0.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R52,top,27.7,-2.55,0.0,R_0402,120 at 100 MHz bead,BLM15AG121SN1D,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R53,top,27.7,-0.5,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip): outside 1.8 V
+R54,top,36.9,-4.0,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R55,top,37.85,-4.0,90,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R56,top,-30.35,-0.28,90,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R57,top,-8.5,6.9,0.0,R_0402,75 1%,RC0402FR-0775RL,,yes,seen in the photos,Khadas VIM3 V15
+R58,top,-3.7,7.25,45.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R59,top,5.6,7.85,0.0,R_0402,137k 1%,RC0402FR-07137KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R60,top,9.2,3.55,0.0,R_0402,162k 1%,RC0402FR-07162KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R61,top,9.2,4.75,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R62,top,22.3,3.3,90.0,R_0402,22,RC0402FR-0722RL,,yes,seen in the photos,Value not readable on the photos
+R63,top,23.35,3.3,90.0,R_0402,22,RC0402FR-0722RL,,yes,seen in the photos,Value not readable on the photos
+R64,top,27.7,0.45,0.0,R_0402,33,RC0402FR-0733RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R65,top,29.5,0.0,90.0,R_0402,22,RC0402FR-0722RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R66,top,-46.0,13.75,0.0,R_0402,10k 1%,RC0402FR-0710KL,,yes,seen in the photos,VTT is half of VDD_DDR
+R67,top,-46.0,14.8,0.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,AN5122
+R68,top,-7.95,10.3,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R69,top,-7.95,11.3,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R70,top,-6.35,14.7,-45.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R71,top,7.3,8.5,90.0,R_0402,51k 1%,RC0402FR-0751KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R72,top,8.5,8.5,90.0,R_0402,301k 1%,RC0402FR-07301KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R73,top,10.65,14.15,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,first rail up
+R74,top,10.75,8.5,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R75,top,11.95,8.5,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R76,top,36.8,11.25,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R77,top,36.95,15.55,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R78,top,39.0,9.1,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,the chip must not see this pin low without a card
+R79,top,39.0,10.2,0.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SD standard pull-up
+R80,top,39.0,11.35,0.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SD standard pull-up
+R81,top,39.15,14.5,0.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R82,top,39.15,15.6,0.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SD standard pull-up
+R83,top,39.25,13.45,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R84,top,-34.3,18.85,0.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R85,top,-10.3,16.5,-45.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R86,top,5.3,17.35,0.0,R_0402,68k 1%,RC0402FR-0768KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R87,top,6.95,17.85,90.0,R_0402,124k 1%,RC0402FR-07124KL,,yes,seen in the photos,SY8113B datasheet: Vout = 0.6 V x (1 + R1/R2)
+R88,top,8.05,17.85,90.0,R_0402,294k 1%,RC0402FR-07294KL,,yes,seen in the photos,"0.69 to 1.05 V, the range in the Linux device tree"
+R89,top,10.4,17.85,90.0,R_0402,47k 1%,RC0402FR-0747KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R90,top,11.6,17.85,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R91,top,35.6,19.75,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R92,top,35.6,20.9,0.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SDIO standard pull-up
+R93,top,35.6,22.05,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R94,top,36.95,17.85,0.0,R_0402,100k,RC0402FR-07100KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R95,top,39.15,16.8,0.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SD standard pull-up
+R96,top,39.3,17.85,0.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,our choice
+R97,top,-34.9,31.5,90.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R98,top,-32.7,31.4,90.0,R_0402,2k 1%,RC0402FR-072KL,,yes,seen in the photos,AN5122
+R99,top,-31.6,31.4,90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R100,top,11.3,27.75,0.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,our choice
+R101,top,11.3,28.85,0.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,our choice
+R102,top,13.45,27.75,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R103,top,13.45,28.85,0.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R104,top,35.4,29.0,90.0,R_0402,0,RC0402JR-070RL,,yes,seen in the photos,matching position
+R105,top,38.5,29.0,90.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,our choice
+R106,bottom,-35.9,-20.6,-90.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R107,bottom,-26.85,-23.4,180.0,R_0402,100k,RC0402FR-07100KL,,yes,seen in the photos,our choice
+R108,bottom,-26.5,-17.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R109,bottom,-24.65,-23.4,180.0,R_0402,10,RC0402FR-0710RL,,yes,seen in the photos,our choice
+R110,bottom,-22.4,-23.4,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,USB power is on by default
+R111,bottom,-6.25,-23.75,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R112,bottom,-5.05,-23.75,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R113,bottom,-4.95,-20.1,-90.0,R_0402,27k 1%,RC0402FR-0727KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R114,bottom,-3.9,-23.75,-90.0,R_0603,200 mA PPTC,0603L020YR,,yes,seen in the photos,protects the HDMI 5 V pin
+R115,bottom,-3.85,-20.1,-90.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R116,bottom,-34.6,-8.35,180.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R117,bottom,-13.3,-15.05,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R118,bottom,-13.3,-14.05,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R119,bottom,17.15,-13.2,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R120,bottom,18.45,-13.2,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R121,bottom,18.5,-15.8,180.0,R_0603,75,RC0603FR-0775RL,,yes,seen in the photos,common-mode termination
+R122,bottom,18.5,-8.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R123,bottom,19.75,-13.2,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R124,bottom,21.0,-13.2,-90.0,R_0603,Not fitted,,,no,seen in the photos,no role given to this position
+R125,bottom,21.4,-8.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R126,bottom,21.45,-15.8,180.0,R_0603,75,RC0603FR-0775RL,,yes,seen in the photos,common-mode termination
+R127,bottom,22.3,-13.2,-90.0,R_0603,75,RC0603FR-0775RL,,yes,seen in the photos,common-mode termination
+R128,bottom,23.65,-13.2,-90.0,R_0603,75,RC0603FR-0775RL,,yes,seen in the photos,common-mode termination
+R129,bottom,24.6,-8.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R130,bottom,27.5,-8.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R131,bottom,-20.45,-1.15,-90.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,AN5122
+R132,bottom,-20.15,-3.35,-90.0,R_0402,33,RC0402FR-0733RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R133,bottom,-19.4,-1.2,-90.0,R_0402,2.26k 1%,RC0402FR-072K26L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R134,bottom,-18.55,-2.9,180.0,R_0402,10k 1%,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R135,bottom,-17.65,-1.4,-90.0,R_0402,5.6k 1%,RC0402FR-075K6L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R136,bottom,18.5,-6.95,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R137,bottom,18.5,-3.05,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R138,bottom,18.5,-1.9,180.0,R_0402,1k,RC0402FR-071KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R139,bottom,18.5,-0.75,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R140,bottom,21.4,-6.95,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R141,bottom,24.6,-6.95,180.0,R_0402,120 at 100 MHz bead,BLM15AG121SN1D,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R142,bottom,25.1,-0.85,180.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip): 1.8 V RGMII
+R143,bottom,27.5,-6.95,180.0,R_0402,2.49k 1%,RC0402FR-072K49L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R144,bottom,27.65,-2.65,180.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip): 1.8 V RGMII
+R145,bottom,37.5,-7.55,180.0,R_0805,1.1 A hold PPTC,0805L110SLYR,0,yes,seen in the photos,USB current limit in the 0R link position
+R146,bottom,-42.2,10.15,0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R147,bottom,-21.4,7.1,-90.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,S905X3 public datasheet
+R148,bottom,-12.9,0.0,-90.0,R_0402,1.3k 1%,RC0402FR-071K3L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R149,bottom,-12.55,6.5,-90.0,R_0402,1k at 100 MHz bead,BLM15AG102SN1D,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R150,bottom,-11.75,0.75,-90.0,R_0402,1k,RC0402FR-071KL,,yes,seen in the photos,type A port: host by default
+R151,bottom,-10.5,6.5,-90.0,R_0402,562 1%,RC0402FR-07562RL,,yes,seen in the photos,Khadas VIM3 V15
+R152,bottom,-8.9,4.0,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R153,bottom,-7.35,4.5,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R154,bottom,-6.8,6.1,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R155,bottom,-5.0,7.7,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R156,bottom,21.4,2.4,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip): no receive delay
+R157,bottom,21.4,3.45,180.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R158,bottom,22.4,0.75,-90.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,"transmit delay on, as Linux uses for this kind of box"
+R159,bottom,38.65,0.0,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R160,bottom,39.65,0.0,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R161,bottom,-51.9,13.7,-90.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R162,bottom,-50.9,13.7,-90.0,R_0402,10k 1%,RC0402FR-0710KL,,yes,seen in the photos,VTT is half of VDD_DDR
+R163,bottom,-20.7,13.3,180.0,R_0402,22,RC0402FR-0722RL,,yes,seen in the photos,our choice
+R164,bottom,-12.5,12.3,-90.0,R_0402,33,RC0402FR-0733RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R165,bottom,-12.4,14.6,-90.0,R_0402,33,RC0402FR-0733RL,,yes,seen in the photos,our choice
+R166,bottom,-10.1,12.75,140.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R167,bottom,-9.6,9.35,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R168,bottom,-8.4,8.15,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R169,bottom,-7.3,9.35,180.0,R_0402,33,RC0402FR-0733RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R170,bottom,-34.3,19.1,180.0,R_0402,240 1%,RC0402FR-07240RL,,yes,seen in the photos,Micron datasheet
+R171,bottom,-22.3,21.7,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,out of reset by default
+R172,bottom,-19.95,21.3,-90.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R173,bottom,-21.05,16.2,0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R174,bottom,-19.2,23.0,180.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R175,bottom,-19.05,16.0,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R176,bottom,-17.95,16.75,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R177,bottom,-17.9,18.6,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R178,bottom,-16.8,16.75,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R179,bottom,-15.25,19.2,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R180,bottom,19.95,19.55,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R181,bottom,20.0,21.2,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R182,bottom,26.35,20.6,-90.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SDIO standard pull-up
+R183,bottom,28.15,20.6,-90.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SDIO standard pull-up
+R184,bottom,30.0,20.6,-90.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SDIO standard pull-up
+R185,bottom,30.5,23.9,-90.0,R_0402,47k,RC0402FR-0747KL,,yes,seen in the photos,SDIO standard pull-up
+R186,bottom,-18.0,28.45,180.0,R_0402,100k,RC0402FR-07100KL,,yes,seen in the photos,our choice
+R187,bottom,-2.7,25.15,-90.0,R_0603,Not fitted,,0,no,seen in the photos,no role given to this position
+R188,bottom,21.5,25.7,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R189,bottom,21.5,27.1,180.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R190,bottom,32.65,24.75,180.0,R_0603,Not fitted,,0,no,seen in the photos,no role given to this position
+R191,bottom,-23.85,32.85,180.0,R_0402,1k,RC0402FR-071KL,,yes,seen in the photos,our choice
+R192,bottom,-23.85,33.9,180.0,R_0402,1k,RC0402FR-071KL,,yes,seen in the photos,our choice
+R193,bottom,-21.7,32.85,180.0,R_0402,10k,RC0402FR-0710KL,,yes,seen in the photos,power light on by default
+R194,bottom,-21.7,33.9,180.0,R_0402,1k,RC0402FR-071KL,,yes,seen in the photos,our choice
+R195,bottom,22.05,32.4,-90.0,R_0402,Not fitted,,,no,seen in the photos,no role given to this position
+R196,bottom,23.35,32.4,-90.0,R_0402,4.7k,RC0402FR-074K7L,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+R197,bottom,25.95,32.4,-90.0,R_0402,100,RC0402FR-07100RL,,yes,seen in the photos,Hardkernel ODROID-C4 rev 1.0 schematic (same chip)
+RN1,top,-43.1,-17.65,45.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN2,top,-40.4,-20.3,0.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+RN3,top,-37.75,-20.3,0.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+RN4,top,-35.0,-20.3,0.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+RN5,top,-10.65,-23.2,0.0,RN_0402x4,2.2 x4,YC124-JR-072R2L,2R2,yes,seen in the photos,Marking read on the photo
+RN6,top,-7.75,-23.2,0.0,RN_0402x4,2.2 x4,YC124-JR-072R2L,2R2,yes,seen in the photos,Marking read on the photo
+RN7,top,-45.1,-15.75,45.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN8,top,20.5,3.3,0.0,RN_0402x4,22 x4,YC124-JR-0722RL,,yes,seen in the photos,Value not readable on the photos
+RN9,top,-45.8,26.5,-45.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN10,top,-43.7,28.6,-45.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN11,top,-41.3,31.4,0.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN12,top,-38.5,31.4,0.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN13,bottom,-44.4,-17.0,-135.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN14,bottom,-39.3,-20.7,180.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+RN15,bottom,36.2,0.1,180.0,RN_0402x4,Not fitted,,,no,seen in the photos,no role given to this position
+RN16,bottom,-8.85,11.35,-135.0,RN_0402x4,Not fitted,,,no,seen in the photos,no role given to this position
+RN17,bottom,-44.3,27.8,135.0,RN_0402x4,100 x4,YC124-JR-07100RL,101 (partly readable),yes,seen in the photos,Marking read on the photo
+RN18,bottom,-36.5,31.5,180.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+RN19,bottom,-33.7,31.5,180.0,RN_0402x4,100 x4,YC124-JR-07100RL,101,yes,seen in the photos,Marking read on the photo
+SW1,top,8.3,-22.1,0.0,SW_THT_3pin,UP (update) button,,,yes,seen in the photos,Three through holes
+T1,top,22.6,-12.0,90.0,SOP-24_TFS5009,TFS5009 (GST5009),TFS5009,TFS5009 / 1945Z,yes,seen in the photos,Marking read on the photo
+TP1,bottom,-15.2,20.85,0.0,TP_1.5,Not fitted,,,no,seen in the photos,no role given to this position
+TP2,bottom,-14.5,22.35,0.0,TP_1.5,Not fitted,,,no,seen in the photos,no role given to this position
+U1,top,-18.35,6.5,0.0,FCBGA-393_14x14_P0.3,S905X3,S905X3,,yes,seen in the photos,"Under the heatsink; part from the board name, balls from the public datasheet"
+U2,top,-36.0,-14.45,-90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 3LE27 / BN70,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U3,top,-36.0,-2.68,-90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 4WE77 / BX64,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U4,top,-36.0,13.0,-90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 4SE77 / 6742,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U5,top,-36.0,24.85,-90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 5EE77 / 0808,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U6,bottom,-36.0,-14.45,90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 4TE77 / 6LL6,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U7,bottom,-36.0,-2.68,90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 5FE77 / RH76,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U8,bottom,-36.0,13.0,90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 4ME77 / Y1Y3,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U9,bottom,-36.0,24.85,90.0,FBGA-78_9x10.5_P0.8,MT41K1G4RH-125:E,MT41K1G4RH-125:E,D9PQL / 3PE77 / XYJX,yes,seen in the photos,D9PQL is the maker marking code for this part number
+U10,top,-19.4,20.6,0.0,LFBGA-153_11.5x13_P0.5,"eMMC 5.1, 153-ball",KLMBG2JETD-B041,JZ159 / 9A912 / JXWL / 191230,yes,seen in the photos,Full part number not confirmed
+U11,top,23.2,-1.6,-90.0,QFN-40_5x5_P0.4,RTL8211F-CG,RTL8211F-CG,RTL8211F,yes,seen in the photos,Pins from the maker datasheet
+U12,top,28.1,26.0,180.0,WiFi_44pin_12x12_P0.9,HS2735F Wi-Fi/BT module,HS2735F,HS2735F / L16E19 / 98HM,yes,seen in the photos,"Pin names follow the common 44-pin AP6xxx layout; 3R3 coil, antenna and crystal positions agree"
+U13,bottom,6.45,26.2,90.0,SOP-16_3.9x9.9_P1.27,TM1650,TM1650,FD6551 / AFAVTXAA29,yes,seen in the photos,LED display driver; no public pin list found
+U14,top,25.1,35.45,0.0,IR_3pin,IR receiver,,,yes,seen in the photos,Pin order not established
+U15,top,3.85,-10.85,90.0,SOT-23-6,SY8113BADC,SY8113BADC,,yes,seen in the photos,Marking not readable; role from the 4R7 coil beside it
+U16,top,3.55,-3.6,180.0,SOT-23-5,RT9013-18GB,RT9013-18GB,,yes,seen in the photos,Marking not readable
+U17,top,6.35,4.7,90.0,SOT-23-6,SY8113BADC,SY8113BADC,,yes,seen in the photos,Marking not readable; role from the 2R2 coil beside it
+U18,top,6.65,14.3,90.0,SOT-23-6,SY8113BADC,SY8113BADC,,yes,seen in the photos,Marking not readable; role from the 2R2 coil beside it
+U19,top,-52.65,0.1,-90.0,SOT-23-6,SY8113BADC,SY8113BADC,,yes,seen in the photos,Marking not readable; role from the 2R2 coil beside it
+U20,top,-50.75,10.45,-90.0,SOP-8-EP_3.9x4.9_P1.27,RT9045GSP,RT9045GSP,,yes,seen in the photos,"Beside the memory termination resistors, so probably the termination supply; pin 1 end not certain"
+U21,bottom,-16.4,25.4,180.0,SOT-23-5,RT9013-18GB,RT9013-18GB,,yes,seen in the photos,Marking not readable
+U22,bottom,37.8,4.0,180.0,DFN-10_empty_4.3x2,Not fitted,,,no,seen in the photos,no role given to this position
+Y1,top,-5.1,10.95,90.0,XTAL_3225,24MHz,,X24.00,yes,seen in the photos,Marking read on the photo
+Y2,top,31.8,-1.6,90.0,XTAL_3225,25MHz,,X25.0,yes,seen in the photos,Marking read on the photo
+Y3,top,33.3,16.85,0.0,XTAL_4pad_empty,Not fitted,,,no,seen in the photos,no role given to this position

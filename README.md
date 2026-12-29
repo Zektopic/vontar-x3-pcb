@@ -1,41 +1,91 @@
-# Vontar X3 board (`HK1_S905X3_4BIT_V11`), rebuilt from photos at 1:1
+# Vontar X3 board, six-layer design on the photographed layout
 
-A KiCad project, a FreeCAD model and factory files for the main board of the Vontar X3 / HK1 Box TV box
-(Amlogic S905X3, 4 GB DDR3L, gigabit Ethernet), measured from the photos in
-[ophub/amlogic-s9xxx-armbian issue 1006](https://github.com/ophub/amlogic-s9xxx-armbian/issues/1006).
+A complete KiCad 10 design, a FreeCAD model and JLCPCB factory files for a board the size and shape of the main board in the Vontar X3 / HK1 Box
+TV box: Amlogic S905X3, 4 GB DDR3L, eMMC, gigabit Ethernet, Wi-Fi, HDMI, USB 3.0.
 
-![Model, rear connectors](docs/images/model-rear.png)
+<!-- hero -->
 
-> **This is not a board you can order and power up.** Photos show the two outer surfaces and nothing else.
-> The part positions, pads, outline, holes and printing are there. Most of the wiring is not:
-> 465 links between pins that belong together are still open, about 1,800 pins have no established connection, and the
-> two inner layers cannot be seen. The Gerber files are a true export of this KiCad board, so a board made from
-> them would fit the case and the parts, but it would not work.
+> **This is our own circuit and our own wiring, not the maker's.** The outline, connectors and part positions come from the photos in
+> [ophub/amlogic-s9xxx-armbian issue 1006](https://github.com/ophub/amlogic-s9xxx-armbian/issues/1006). Photos show no inner layers and almost no values, so every
+> connection, value and inner layer here was designed from datasheets and published schematics of related boards. Do not use it to repair a real box.
+>
+> **Nobody has built or simulated it.** It passes KiCad's checks against JLCPCB's limits, which does not prove that it starts up. See [Before you order](#before-you-order).
 
-Good uses: case and heatsink design, finding a part or a test point, repair notes, and a starting point for tracing the real circuit.
+Looking for only what the photos show, with nothing invented? That is commit
+[`dcafcbc`](https://github.com/Zektopic/vontar-x3-pcb/tree/dcafcbccb677d4896d95458817ca7a15d5845d24).
+
+## State of the design
+
+| Check | Result |
+| :-- | :-- |
+| Schematic (ERC) | 0 errors, 0 warnings |
+| Board (DRC, JLCPCB limits) | 0 errors, 0 open links, 307 warnings: 301 about crowded silkscreen, 6 short track or via ends in the memory wiring |
+| Schematic against board | no differences |
+| Connections | 312, all routed: 208 follow a named source, 72 partly, 32 are our own choice |
+| Lines with a length limit | 159, all inside their window |
+| Memory pins against the standard ball map | 624 of 624 agree |
+
+Goals that were missed, and what fixing them would take, are in [docs/high-speed.md](docs/high-speed.md).
+
+## Before you order
+
+I would not order this as a finished product. As a trial of a few boards it is reasonable, once these points are settled:
+
+1. **Memory strobes.** Each strobe pair serves two four-bit chips, as the photographed chips force. Whether the S905X3 reads that reliably is not documented anywhere we could find. This is the largest risk.
+2. **Memory address timing.** The lines reach single chips up to 41 ps early or late. It should work at 1600 MT/s on paper. Start slower.
+3. **Pin orders to check against the parts you buy:** RJ45 `J1`, AV jack `J2`, DC jack `J9`, optical socket `J7`, LED display `DS1`, transformer `T1` and the 44-pin Wi-Fi module `U12`. Their footprints were measured from photos.
+4. **JLCPCB's review.** 155 spots leave 0.17 to 0.20 mm between a via hole and a track on the outer layers, mostly under the processor and memory. JLCPCB lists 0.2 mm. The board also uses 0.15 mm vias, some of them in pads, so choose filled and capped vias. Ask them before you pay.
+5. **Isolation.** The network lines run through the bare pads `J12` between transformer and jack. No surge or safety test was done.
+6. **A second pair of eyes** on the supplies and memory, ideally with a signal simulation.
+
+Software is not part of this. The board needs a boot loader with memory settings for this layout and a device tree for the changed display driver.
 
 ## What is in here
 
 | Folder | Content |
 | :-- | :-- |
-| `kicad/` | KiCad 10 project: overview and ten schematic sheets, board, and its own symbol and footprint library in `lib/` |
+| `kicad/` | KiCad 10 project: overview and ten sheets, six-layer board, rules file, symbol and footprint library |
+| `gerbers/` | Gerber and drill files for six layers, all in `vontar-x3-pcb-gerbers.zip` |
 | `freecad/` | `vontar-x3-pcb.FCStd` (FreeCAD 1.1) and `vontar-x3-pcb.step`, every part a named body |
-| `gerbers/` | Gerber layers, drill files, and all of them in `vontar-x3-pcb-gerbers.zip` |
 | `docs/schematic.pdf` | The schematic as a PDF |
-| `docs/parts.csv` | All 585 part positions: side, x, y, rotation, package, marking, and what each is based on |
-| `docs/bom.csv` | Parts list, grouped |
-| `docs/connections.csv` | All 107 named connections with the source of each |
-| `docs/pick-and-place.csv` | KiCad position file for the 503 fitted parts |
+| `docs/high-speed.md` | Stack-up, impedance, goals and results for every fast group, voltage loss in the supplies |
+| `docs/connections.csv` | All 312 connections: source of each, and whether it is ours |
+| `docs/changes.csv` | Every part moved, added, changed or left out against the photos, and why |
+| `docs/bom.csv` | Parts list with values and part numbers |
+| `docs/parts.csv` | All 588 positions with side, place, value and the reason for the value |
+| `docs/pick-and-place.csv` | Position file for the 473 fitted parts |
 
-| Top | Bottom |
-| :-: | :-: |
-| ![Top](docs/images/model-top.png) | ![Bottom](docs/images/model-bottom.png) |
+## Ordering settings for JLCPCB
 
-## How to read the labels
+| Setting | Value |
+| :-- | :-- |
+| Layers, thickness | 6, stack-up `JLC06161H-3313F`, 1.6 mm |
+| Copper | 1 oz outside, 0.5 oz inside |
+| Smallest track and gap | 0.10 / 0.09 mm |
+| Smallest via | 0.15 mm hole, 0.25 mm pad |
+| Vias in pads | filled and capped |
+| Impedance control | yes, ±10 % |
+| Surface | ENIG |
 
-- **Seen**: visible in the photos.
-- **Datasheet**: from a public datasheet or a published standard, named below.
-- **Estimated**: a usual value or a judgement. Check it before you depend on it.
+Limits read on 29 December 2026 on [JLCPCB's capabilities page](https://jlcpcb.com/capabilities/pcb-capabilities).
+
+## Layers
+
+![All six copper layers](docs/images/layers.png)
+
+## Circuit in short
+
+| Block | What it does |
+| :-- | :-- |
+| Input | 5 V jack, surge diode, 5 V to four step-down regulators SY8113B |
+| Supplies | 3.3 V, 1.35 V memory, processor cores 0.69 to 1.05 V and logic 0.69 to 0.89 V set by the processor, 1.8 V twice, 0.67 V memory termination |
+| Memory | Eight MT41K1G4RH-125:E, 32 bit wide, one rank, 100 ohm to the termination supply at both ends of every address line |
+| Storage | 8-bit eMMC at 1.8 V, 4-bit microSD at 3.3 V. Boot order eMMC, then card, then USB |
+| Network | RTL8211F with 2 ns transmit delay set in the chip, TFS5009 transformer, RJ45 |
+| Wi-Fi | HS2735F module on 4-bit SDIO and a serial port for Bluetooth |
+| Video, audio | HDMI with static protection, composite video and stereo on the AV jack, optical S/PDIF |
+| USB | One 3.0 and one 2.0 socket, 5 V switched by the processor, one resettable fuse each |
+| Other | TM1650 display driver, infrared receiver, two LEDs, update button, serial header |
 
 ## Dimensions
 
@@ -48,7 +98,7 @@ In KiCad the board centre sits at (150, 100). In FreeCAD y points up and the boa
 | Corner radius | 15.1 mm | Seen |
 | Side curve | left and right sides bulge 2.7 mm, top and bottom about 1.0 mm | Seen |
 | Thickness | 1.6 mm | **Estimated** |
-| Layers | 4 | **Estimated**, usual for this kind of board |
+| Layers | 6 | Our choice, asked for. The real count cannot be seen in the photos |
 | RJ45 cut-out | x 17.2 to 31.8, from the edge to y = -26.7, inner corner radius 0.8 mm | Seen |
 | Mounting holes, 2.6 mm | (-30.99, -24.06), (36.86, -24.01), (40.14, 24.04) | Seen |
 | Hole to hole | 67.9 mm across the top, 48.2 mm down the right side | Seen |
@@ -75,7 +125,7 @@ photo and two front photos together. It rests on 2.54 mm hole rows (display, ser
 | RTL8211F `U11` | 5 x 5 x 0.85, 40 pins, 0.4 pitch | Datasheet |
 | Wi-Fi module `U12` | 12 x 12 x 1.7, 44 pads | Outline seen, height **estimated** |
 | TFS5009 `T1` | 15.9 x 7.2 x 5.0, 24 pins, 1.0 pitch | Seen, height **estimated** |
-| FD6551 `U13` | 9.9 x 3.9 x 1.55, 16 pins, 1.27 pitch | Standard package |
+| Display driver `U13` | 9.9 x 3.9 x 1.55, 16 pins, 1.27 pitch | Standard package |
 | HDMI `J3` | 15 x 11 x 6.1 | Outline seen, height **estimated** |
 | RJ45 `J1` | 15.9 x 16 x 10.5, sits 4.6 below the board top | Outline seen, heights **estimated** |
 | USB 3.0 `J5` | 13.4 x 13.1 x 6.9 | Outline seen, height **estimated** |
@@ -87,7 +137,7 @@ photo and two front photos together. It rests on 2.54 mm hole rows (display, ser
 | Display `DS1` | 38.5 x 7.4 x 7.2 | Outline seen, height **estimated** |
 | Heatsink | 15.6 x 14.4 x 6.0, 8 fins | Outline seen, height and fin shape **estimated** |
 
-## Main parts and markings
+## Main parts and markings on the photographed board
 
 | Name in FreeCAD | Ref | Side | Part | Marking read |
 | :-- | :-- | :-- | :-- | :-- |
@@ -98,7 +148,7 @@ photo and two front photos together. It rests on 2.54 mm hole rows (display, ser
 | `WiFi_Module` | U12 | top | HS2735F Wi-Fi and Bluetooth | `HS2735F`, `L16E19`, `98HM` |
 | `Ethernet_PHY_RTL8211F` | U11 | top | Realtek RTL8211F | `RTL8211F`, `J9A90P2`, `GJ41` |
 | `Ethernet_Magnetics_TFS5009` | T1 | top | Gigabit transformer | `TFS5009`, `1945Z` |
-| `Display_Driver_FD6551` | U13 | bottom | LED display driver | `FD6551`, `AFAVTXAA29` |
+| `Display_Driver_TM1650` | U13 | bottom | LED display driver, a TM1650 in our design | `FD6551`, `AFAVTXAA29` |
 | `Power_Chips` | U15 to U21 | both | Regulators | Not readable |
 | `Coils` | L1 to L6 | top | 4.7 µH, three 2.2 µH, one unmarked, 3.3 µH | `4R7`, `2R2`, `3R3` |
 | `Crystals` | Y1, Y2 | top | 24 MHz, 25 MHz | `X24.00`, `X25.0` |
@@ -109,8 +159,7 @@ photo and two front photos together. It rests on 2.54 mm hole rows (display, ser
 | `UART_Header` | J8 | top | Four empty holes, 2.54 mm pitch | Board text `V R T G` |
 | `Mounting_Holes` | H1 to H3, FID1 to FID8 | both | Holes and alignment marks | |
 
-There are also 296 capacitors, 134 resistors and 19 resistor arrays, each its own body, for example `C12_C_0402`. Their
-size and place are seen. Their values are not, apart from the arrays marked `2R2` and `101` and the `0` links.
+The small parts are bodies of their own too, for example `C12_C_0402`. Their size and place are seen, their values in this design are ours.
 
 Board text: `HK1_S905X3_4BIT_V11`, `2019-11-05`, `NCSD`, `1952`, `A0_`, `HDMI`, `SPDIF`, `UP`, `RJ45`, `USB2.0_update`, `USB3.0`,
 `TF_CARD`, `V R T G`, `IR`. Sticker on the back: `5QC2 4+128+2735F C01`.
@@ -125,37 +174,13 @@ and do not copy any logo. `NCSD` is plain text.
 ### Serial header `J8`
 
 From left to right, as printed: `V`, `R`, `T`, `G`. R is the box's receive pin, T its transmit pin, and G is ground. The holes are at y = 23.43 and
-x = 45.14, 47.68, 50.22 and 52.76. The schematic
-puts `V` on the 3.3 V standby supply, which is usual for these boxes but was not measured. Measure it before you connect an adapter, and leave `V` unconnected.
+x = 45.14, 47.68, 50.22 and 52.76. In this design `V` is 3.3 V.
+On a real box measure it before you connect an adapter, and leave `V` unconnected.
 
-## Schematic: what is known
+## Changes against the photos
 
-Each label on the schematic has a source in `docs/connections.csv`. **A cross on a pin means "not established", not "unused".**
-
-| Part of the board | State |
-| :-- | :-- |
-| HDMI | Complete from the SoC to the connector for the four fast pairs: traces seen, pins from the datasheet |
-| SoC and Ethernet chip | RGMII bus named at both ends through the series parts |
-| SoC and Wi-Fi module | SDIO bus and power enable named; module pins follow the usual 44-pin layout |
-| eMMC and microSD | Data, clock and command named |
-| DDR3L | Address, command and clock lines named, one rank assumed. Data lines left open: photos cannot show which chip has which bits |
-| Supplies | Rails named at the SoC. Regulator types and pin use not established |
-| Audio, S/PDIF, USB, display, IR | Parts and positions only, for the most part |
-
-## Board layers
-
-| Top copper and printing | Bottom copper and printing |
-| :-: | :-: |
-| ![Bare board, top](docs/images/board-top.png) | ![Bare board, bottom](docs/images/board-bottom.png) |
-
-| Layer | Content | Basis |
-| :-- | :-- | :-- |
-| Top and bottom | Pads, the visible track bundles, 64 visible vias, ground fill | Seen. Tracks with an unclear end carry no net name |
-| Inner 1 | Ground plane | **Estimated** |
-| Inner 2 | Empty on purpose | Cannot be seen |
-
-KiCad's checks on these files: the schematic has no errors or warnings, and the board and schematic match. The board has no rule errors, the 465 open links described above, and
-446 warnings, from track ends that leave view (178) and silkscreen crowding (268), which the real board has too.
+16 parts moved, 3 added (`C297`, `C298`, `D6`), 63 left out and 30 bare positions now fitted. The display driver is a TM1650 because no public pin list for the FD6551 was found.
+The two core regulators swap roles so that each supply reaches the processor without crossing the other. Each change with its reason is in `docs/changes.csv`.
 
 ## Sources
 
@@ -164,12 +189,13 @@ KiCad's checks on these files: the schematic has no errors or warnings, and the 
 - RTL8211F pins: Realtek datasheet. Memory pins: DDR3L x4 78-ball standard layout.
 - `D9PQL` = MT41K1G4RH-125:E: the maker's marking code.
 - Rails, resets, card detect and Wi-Fi enable: Linux device tree `meson-sm1-ac2xx.dtsi`, for boards of this family.
+- Circuit: Hardkernel ODROID-C4 schematic rev 1.0 (same chip family), Khadas VIM3 schematic V15, and the datasheets of the parts in `docs/bom.csv`. They are not copied here.
+- Memory layout rules: TI application report SPRABI1 and ST application note AN5122.
+- `docs/connections.csv` names the source line by line.
 
 ## What would improve it most
 
-The photographed box has 128 GB of storage. Other versions can carry other memory, Wi-Fi modules and codes. With a real board in hand, these help most:
-
 1. Caliper length, width and thickness of the bare board, and the distances between the three mounting holes.
 2. Straight-on photos of both sides in even light, and one with the heatsink off.
-3. Close-ups of the small power chips `U15` to `U21`, and of the eMMC marking.
-4. A meter check, with the power off, from the coils `L1` to `L4` to the large capacitors, to settle the supplies.
+3. A signal simulation of the memory lines, or a layout with four eight-bit chips.
+4. The exact connectors, so that their footprints can be replaced by the makers' drawings.

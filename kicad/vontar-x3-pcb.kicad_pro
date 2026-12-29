@@ -1,49 +1,988 @@
 {
+ "board": {
+  "3dviewports": [],
+  "design_settings": {
+   "defaults": {
+    "board_outline_line_width": 0.05,
+    "copper_line_width": 0.1,
+    "silk_line_width": 0.15,
+    "silk_text_size_h": 1.0,
+    "silk_text_size_v": 1.0,
+    "silk_text_thickness": 0.15
+   },
+   "diff_pair_dimensions": [],
+   "drc_exclusions": [],
+   "meta": {
+    "version": 2
+   },
+   "rule_severities": {
+    "clearance": "error",
+    "unconnected_items": "error",
+    "shorting_items": "error",
+    "tracks_crossing": "error",
+    "copper_edge_clearance": "error",
+    "hole_clearance": "error",
+    "hole_to_hole": "error",
+    "track_width": "error",
+    "via_diameter": "error",
+    "annular_width": "error",
+    "drill_out_of_range": "error",
+    "net_conflict": "error",
+    "missing_footprint": "error",
+    "extra_footprint": "error",
+    "footprint_symbol_mismatch": "error",
+    "items_not_allowed": "error",
+    "courtyards_overlap": "error",
+    "malformed_courtyard": "error",
+    "invalid_outline": "error",
+    "length_out_of_range": "error",
+    "skew_out_of_range": "error",
+    "diff_pair_gap_out_of_range": "error",
+    "diff_pair_uncoupled_length_too_long": "error",
+    "silk_overlap": "warning",
+    "silk_over_copper": "warning",
+    "silk_edge_clearance": "warning",
+    "text_height": "warning",
+    "lib_footprint_issues": "warning",
+    "lib_footprint_mismatch": "warning",
+    "npth_inside_courtyard": "warning",
+    "pth_inside_courtyard": "warning",
+    "track_dangling": "warning",
+    "via_dangling": "warning",
+    "isolated_copper": "warning",
+    "starved_thermal": "warning",
+    "solder_mask_bridge": "error"
+   },
+   "rules": {
+    "max_error": 0.005,
+    "min_clearance": 0.09,
+    "min_connection": 0,
+    "min_copper_edge_clearance": 0.2,
+    "min_hole_clearance": 0.14,
+    "min_hole_to_hole": 0.2,
+    "min_microvia_diameter": 0.2,
+    "min_microvia_drill": 0.1,
+    "min_resolved_spokes": 1,
+    "min_silk_clearance": 0,
+    "min_text_height": 0.4,
+    "min_text_thickness": 0.06,
+    "min_through_hole_diameter": 0.15,
+    "min_track_width": 0.1,
+    "min_via_annular_width": 0.05,
+    "min_via_diameter": 0.25,
+    "solder_mask_to_copper_clearance": 0,
+    "use_height_for_length_calcs": true
+   },
+   "track_widths": [
+    0,
+    0.1,
+    0.13,
+    0.15,
+    0.2,
+    0.3
+   ],
+   "via_dimensions": [
+    {
+     "diameter": 0,
+     "drill": 0
+    },
+    {
+     "diameter": 0.25,
+     "drill": 0.15
+    },
+    {
+     "diameter": 0.35,
+     "drill": 0.2
+    }
+   ],
+   "zones_allow_external_fillets": false
+  },
+  "ipc2581": {},
+  "layer_pairs": [],
+  "layer_presets": [],
+  "viewports": []
+ },
+ "boards": [],
+ "cvpcb": {
+  "equivalence_files": []
+ },
+ "libraries": {
+  "pinned_footprint_libs": [],
+  "pinned_symbol_libs": []
+ },
  "meta": {
   "filename": "vontar-x3-pcb.kicad_pro",
   "version": 3
- },
- "board": {
-  "design_settings": {
-   "rules": {
-    "min_clearance": 0.08,
-    "min_track_width": 0.1,
-    "min_via_diameter": 0.4,
-    "min_through_hole_diameter": 0.2,
-    "min_copper_edge_clearance": 0.2,
-    "min_hole_clearance": 0.1,
-    "min_hole_to_hole": 0.2,
-    "min_via_annular_width": 0.1,
-    "min_text_height": 0.4,
-    "min_text_thickness": 0.06,
-    "solder_mask_to_copper_clearance": 0.0
-   },
-   "rule_severities": {}
-  }
  },
  "net_settings": {
   "classes": [
    {
     "name": "Default",
-    "clearance": 0.08,
-    "track_width": 0.12,
-    "via_diameter": 0.4,
+    "clearance": 0.09,
+    "track_width": 0.15,
+    "via_diameter": 0.35,
     "via_drill": 0.2,
     "microvia_diameter": 0.3,
     "microvia_drill": 0.1,
-    "diff_pair_gap": 0.18,
     "diff_pair_width": 0.12,
+    "diff_pair_gap": 0.2,
     "diff_pair_via_gap": 0.25,
     "bus_width": 12,
     "wire_width": 6,
     "line_style": 0,
     "pcb_color": "rgba(0, 0, 0, 0.000)",
     "schematic_color": "rgba(0, 0, 0, 0.000)",
-    "priority": 2147483647
+    "priority": 2147483647,
+    "tuning_profile": ""
+   },
+   {
+    "name": "Supply",
+    "clearance": 0.09,
+    "track_width": 0.3,
+    "via_diameter": 0.35,
+    "via_drill": 0.2,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "diff_pair_width": 0.12,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "priority": 0,
+    "tuning_profile": ""
+   },
+   {
+    "name": "DDR",
+    "clearance": 0.09,
+    "track_width": 0.15,
+    "via_diameter": 0.35,
+    "via_drill": 0.2,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "diff_pair_width": 0.12,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "priority": 1,
+    "tuning_profile": ""
+   },
+   {
+    "name": "Pair100",
+    "clearance": 0.09,
+    "track_width": 0.15,
+    "via_diameter": 0.35,
+    "via_drill": 0.2,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "diff_pair_width": 0.12,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "priority": 2,
+    "tuning_profile": ""
+   },
+   {
+    "name": "Pair90",
+    "clearance": 0.09,
+    "track_width": 0.15,
+    "via_diameter": 0.35,
+    "via_drill": 0.2,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "diff_pair_width": 0.15,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "priority": 3,
+    "tuning_profile": ""
+   },
+   {
+    "name": "HighSpeed",
+    "clearance": 0.09,
+    "track_width": 0.15,
+    "via_diameter": 0.35,
+    "via_drill": 0.2,
+    "microvia_diameter": 0.3,
+    "microvia_drill": 0.1,
+    "diff_pair_width": 0.12,
+    "diff_pair_gap": 0.2,
+    "diff_pair_via_gap": 0.25,
+    "bus_width": 12,
+    "wire_width": 6,
+    "line_style": 0,
+    "pcb_color": "rgba(0, 0, 0, 0.000)",
+    "schematic_color": "rgba(0, 0, 0, 0.000)",
+    "priority": 4,
+    "tuning_profile": ""
    }
   ],
   "meta": {
-   "version": 4
-  }
- }
+   "version": 5
+  },
+  "net_colors": null,
+  "netclass_assignments": null,
+  "netclass_patterns": [
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_CKE"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_CS_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_CAS_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_BA2"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A7"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A5"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A10"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_WE_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A0"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A2"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A9"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A13"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A14"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A11"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_CK_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_CK_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A6"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A4"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A1"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A8"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_BA1"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A15"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_RAS_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A12"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_A3"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_BA0"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_ODT"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_RST_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS3_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS3_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DM3"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ24"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ25"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ26"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ27"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ28"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ29"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ30"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ31"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS2_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS2_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DM2"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ16"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ17"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ18"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ19"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ20"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ21"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ22"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ23"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS1_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS1_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DM1"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ8"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ9"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ10"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ11"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ12"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ13"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ14"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ15"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS0_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "DDR_DQS0_N"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DM0"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ0"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ1"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ2"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ3"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ4"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ5"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ6"
+   },
+   {
+    "netclass": "DDR",
+    "pattern": "DDR_DQ7"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VDD_DDR"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "GND"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VDDCPU"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VDD_EE"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VDDIO_AO1V8"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "AVDD0V8_HDMI"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VDDAO_3V3"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "EMMC_1V8"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "DC_5V"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "LX_3V3"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "LX_CPU"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "LX_EE"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "LX_DDR"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VTT"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "5V_USB"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D4"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D5"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D6"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_D7"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_CLK_S"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_CLK"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_CMD"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "EMMC_DS"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_D0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_D1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_D2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_D3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_CLK_S"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_CLK"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_CMD"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SD_CD_N"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXC"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXDV"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXD0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXD1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXD2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_RXD3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXC"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXEN"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXD0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXD1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXD2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "ETH_TXD3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_TXC"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXD3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXD2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXD1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXD0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXC"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "PHY_RXCTL"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "PHY_AVDD33"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "PHY_REG_OUT"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "PHY_DVDD10"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "PHY_AVDD10"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI0_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI0_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD0_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD0_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI1_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI1_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD1_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD1_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI2_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI2_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD2_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD2_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI3_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "MDI3_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD3_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "TRD3_N"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "CHASSIS_CT"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_2_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_2_P_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_2_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_2_N_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_1_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_1_P_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_1_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_1_N_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_0_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_0_P_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_0_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_0_N_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_CK_P"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_CK_P_CON"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_CK_N"
+   },
+   {
+    "netclass": "Pair100",
+    "pattern": "HDMI_CK_N_CON"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "HDMI_5V"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "USB3_DM"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "USB3_DP"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_RXN"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_RXP"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_TXN"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_TXP"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_TXN_CON"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "SS_TXP_CON"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "USB2_DM"
+   },
+   {
+    "netclass": "Pair90",
+    "pattern": "USB2_DP"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VBUS_USB3"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "VBUS_USB2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_D0"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_D1"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_D2"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_D3"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_CMD"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_CLK_S"
+   },
+   {
+    "netclass": "HighSpeed",
+    "pattern": "SDIO_CLK"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "WIFI_LX"
+   },
+   {
+    "netclass": "Supply",
+    "pattern": "WIFI_VIN_LDO"
+   }
+  ]
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [],
+ "text_variables": {}
 }
