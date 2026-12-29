@@ -3,7 +3,9 @@
 A complete KiCad 10 design, a FreeCAD model and JLCPCB factory files for a board the size and shape of the main board in the Vontar X3 / HK1 Box
 TV box: Amlogic S905X3, 4 GB DDR3L, eMMC, gigabit Ethernet, Wi-Fi, HDMI, USB 3.0.
 
-<!-- hero -->
+![Render of the board, rear connectors](docs/images/render-connectors.png)
+
+*Pictures of the board in this repository are renders of the 3D model, not photos.*
 
 > **This is our own circuit and our own wiring, not the maker's.** The outline, connectors and part positions come from the photos in
 > [ophub/amlogic-s9xxx-armbian issue 1006](https://github.com/ophub/amlogic-s9xxx-armbian/issues/1006). Photos show no inner layers and almost no values, so every
@@ -29,7 +31,7 @@ Goals that were missed, and what fixing them would take, are in [docs/high-speed
 
 ## Before you order
 
-I would not order this as a finished product. As a trial of a few boards it is reasonable, once these points are settled:
+This is not ready to order as a finished product. As a trial of a few boards it is reasonable, once these points are settled:
 
 1. **Memory strobes.** Each strobe pair serves two four-bit chips, as the photographed chips force. Whether the S905X3 reads that reliably is not documented anywhere we could find. This is the largest risk.
 2. **Memory address timing.** The lines reach single chips up to 41 ps early or late. It should work at 1600 MT/s on paper. Start slower.
@@ -46,7 +48,7 @@ Software is not part of this. The board needs a boot loader with memory settings
 | :-- | :-- |
 | `kicad/` | KiCad 10 project: overview and ten sheets, six-layer board, rules file, symbol and footprint library |
 | `gerbers/` | Gerber and drill files for six layers, all in `vontar-x3-pcb-gerbers.zip` |
-| `freecad/` | `vontar-x3-pcb.FCStd` (FreeCAD 1.1) and `vontar-x3-pcb.step`, every part a named body |
+| `freecad/` | `vontar-x3-pcb.FCStd` (FreeCAD 1.1) and `vontar-x3-pcb.step`, every part a named body. The STEP file leaves out the copper under the solder mask to stay small |
 | `docs/schematic.pdf` | The schematic as a PDF |
 | `docs/high-speed.md` | Stack-up, impedance, goals and results for every fast group, voltage loss in the supplies |
 | `docs/connections.csv` | All 312 connections: source of each, and whether it is ours |
@@ -54,6 +56,14 @@ Software is not part of this. The board needs a boot loader with memory settings
 | `docs/bom.csv` | Parts list with values and part numbers |
 | `docs/parts.csv` | All 588 positions with side, place, value and the reason for the value |
 | `docs/pick-and-place.csv` | Position file for the 473 fitted parts |
+
+| Top | Bottom |
+| :-: | :-: |
+| ![Render, top](docs/images/render-top.png) | ![Render, bottom](docs/images/render-bottom.png) |
+
+![Render, memory and processor side](docs/images/render-memory.png)
+
+The renders were made with [SolidCraft](https://github.com/tangency-labs/solidcraft) 0.77 from `freecad/vontar-x3-pcb.FCStd`, with the real tracks and planes under the solder mask.
 
 ## Ordering settings for JLCPCB
 
