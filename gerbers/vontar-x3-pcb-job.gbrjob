@@ -3,19 +3,19 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.2+dfsg-1"
+      "Version": "10.0.9"
     },
-    "CreationDate": "2026-12-28T16:40:52+00:00"
+    "CreationDate": "2026-12-29T11:25:43+00:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "vontar-x3-pcb",
       "GUID": "766f6e74-6172-42d7-9833-2d7063622e6b",
-      "Revision": "V11 (1:1 RE Rev 1.0)"
+      "Revision": "rev?"
     },
     "Size": {
-      "X": 110.1,
-      "Y": 72.6
+      "X": 111.3662,
+      "Y": 74.0991
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6,
@@ -24,20 +24,20 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.12,
-      "PadToTrack": 0.12,
-      "TrackToTrack": 0.12,
-      "MinLineWidth": 0.13,
-      "TrackToRegion": 0.25,
-      "RegionToRegion": 0.25
+      "PadToPad": 0.08,
+      "PadToTrack": 0.08,
+      "TrackToTrack": 0.08,
+      "MinLineWidth": 0.12,
+      "TrackToRegion": 0.15,
+      "RegionToRegion": 0.15
     },
     {
       "Layers": "Inner",
-      "PadToPad": 0.12,
-      "PadToTrack": 0.12,
-      "TrackToTrack": 0.12,
-      "TrackToRegion": 0.25,
-      "RegionToRegion": 0.25
+      "PadToPad": 0.08,
+      "PadToTrack": 0.08,
+      "TrackToTrack": 0.08,
+      "TrackToRegion": 0.2,
+      "RegionToRegion": 0.2
     }
   ],
   "FilesAttributes": [
@@ -48,12 +48,12 @@
     },
     {
       "Path": "vontar-x3-pcb-In1_Cu.g1",
-      "FileFunction": "Copper,L5,Inr",
+      "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
       "Path": "vontar-x3-pcb-In2_Cu.g2",
-      "FileFunction": "Copper,L7,Inr",
+      "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
