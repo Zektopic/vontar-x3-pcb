@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
-%TF.CreationDate,2026-12-29T14:43:04+00:00*%
-%TF.ProjectId,vontar-x3-pcb,766f6e74-6172-42d7-9833-2d7063622e6b,3.0*%
+%TF.CreationDate,2026-12-29T17:04:19+00:00*%
+%TF.ProjectId,vontar-x3-pcb,766f6e74-6172-42d7-9833-2d7063622e6b,3.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Drillmap*%
 %TF.FilePolarity,Positive*%
 %FSLAX45Y45*%
 G04 Gerber Fmt 4.5, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-29 14:43:04*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-29 17:04:19*
 %MOMM*%
 %LPD*%
 G01*

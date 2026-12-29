@@ -21,7 +21,7 @@ Looking for only what the photos show, with nothing invented? That is commit
 | Check | Result |
 | :-- | :-- |
 | Schematic (ERC) | 0 errors, 0 warnings |
-| Board (DRC, JLCPCB limits) | 0 errors, 0 open links, 307 warnings: 301 about crowded silkscreen, 6 short track or via ends in the memory wiring |
+| Board (DRC, JLCPCB's listed limits) | 0 errors, 0 open links, 309 warnings: 303 about crowded silkscreen (KiCad stops counting one kind at 199, so there are more) and 6 short track or via ends in the memory wiring |
 | Schematic against board | no differences |
 | Connections | 312, all routed: 208 follow a named source, 72 partly, 32 are our own choice |
 | Lines with a length limit | 159, all inside their window |
@@ -36,7 +36,7 @@ This is not ready to order as a finished product. As a trial of a few boards it 
 1. **Memory strobes.** Each strobe pair serves two four-bit chips, as the photographed chips force. Whether the S905X3 reads that reliably is not documented anywhere we could find. This is the largest risk.
 2. **Memory address timing.** The lines reach single chips up to 41 ps early or late. It should work at 1600 MT/s on paper. Start slower.
 3. **Pin orders to check against the parts you buy:** RJ45 `J1`, AV jack `J2`, DC jack `J9`, optical socket `J7`, LED display `DS1`, transformer `T1` and the 44-pin Wi-Fi module `U12`. Their footprints were measured from photos.
-4. **JLCPCB's review.** 155 spots leave 0.17 to 0.20 mm between a via hole and a track on the outer layers, mostly under the processor and memory. JLCPCB lists 0.2 mm. The board also uses 0.15 mm vias, some of them in pads, so choose filled and capped vias. Ask them before you pay.
+4. **JLCPCB's review.** The KiCad rules hold JLCPCB's listed figures, and [three points](#where-the-list-and-the-board-differ) remain to ask them about. The board also uses 0.15 mm vias, some of them in pads, so choose filled and capped vias. Ask them before you pay.
 5. **Isolation.** The network lines run through the bare pads `J12` between transformer and jack. No surge or safety test was done.
 6. **A second pair of eyes** on the supplies and memory, ideally with a signal simulation.
 
@@ -78,6 +78,15 @@ The renders were made with [SolidCraft](https://github.com/tangency-labs/solidcr
 | Surface | ENIG |
 
 Limits read on 29 December 2026 on [JLCPCB's capabilities page](https://jlcpcb.com/capabilities/pcb-capabilities).
+
+### Where the list and the board differ
+
+KiCad checks 0.2 mm from via holes to tracks, planes and other vias, 0.28 mm (outside) and 0.3 mm (inside) from plated part holes, 0.45 mm between part holes,
+0.1 mm from pads to tracks (0.09 mm at the ball grids) and 0.15 mm between surface pads. It finds nothing below these figures. It cannot check, or JLCPCB does not list, the following:
+
+- **Lines beside themselves.** JLCPCB lists 0.25 mm between tracks of the same line. In 79 short places, mostly length-matching bends of `DDR_A0` and `DDR_A15`, the gap is smaller, usually 0.18 or 0.20 mm.
+- **Via hole beside a pad of another line, outer layers.** JLCPCB gives no figure. The rule file uses 0.14 mm, and 377 places are between 0.14 and 0.2 mm, mostly at the ball grids.
+- **Narrow pads.** JLCPCB lists 0.25 x 0.25 mm as the smallest surface pad. The 40 pads of the network chip `U11` are 0.22 mm wide, the usual size for its 0.4 mm pitch package.
 
 ## Layers
 
@@ -189,7 +198,7 @@ On a real box measure it before you connect an adapter, and leave `V` unconnecte
 
 ## Changes against the photos
 
-16 parts moved, 3 added (`C297`, `C298`, `D6`), 63 left out and 30 bare positions now fitted. The display driver is a TM1650 because no public pin list for the FD6551 was found.
+17 parts moved (one of them by 0.03 mm), 3 added (`C297`, `C298`, `D6`), 63 left out and 30 bare positions now fitted. The display driver is a TM1650 because no public pin list for the FD6551 was found.
 The two core regulators swap roles so that each supply reaches the processor without crossing the other. Each change with its reason is in `docs/changes.csv`.
 
 ## Sources
